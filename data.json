@@ -1,8 +1,57 @@
 {
-  "updated": "2026-11-29T02:52:46Z",
+  "updated": "2026-11-29T20:45:12Z",
   "markets": {
     "kr": {
-      "news": [],
+      "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“공매도 금지” 코스피 반토막에 촛불 든 개미들",
+          "src": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhRXVWaGZUc2wtS3lPRURHNmxhTVI1c25TdlAtZnJmOEkycmtLSHNrT1FCa3hNNGlfSDE3Q3dzaHA0SjUzM2N5SDh3eU15LVc5?oc=5",
+          "time": "11/29 11:55"
+        },
+        {
+          "cat": "sector",
+          "catn": "업종",
+          "t": "\"바닥 맞히려 말고 긴 호흡 투자를… 로봇·바이오 주목\"",
+          "src": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1JlV0RsVzUwRElQQU9LYkk1V2QzeWtVcGxvSzh6dEhQZGFrdFE5VzA5bUROSW8tWHZJTXl2TlhDNmJXSk5tX3U4UUJOMmJPaDFkYU9lXzNIYUdHY05mdW44V3gtanVsX3BDOVVWb2MyaUQxSGtySUllSG5ZVHh5NmZLdnJCTVpGVmQ0WEVB?oc=5",
+          "time": "11/30 00:37"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "주식시장과 대통령 국정수행 평가[이택수의 여론읽기]",
+          "src": "m.edaily.co.kr",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oUjFHMzFQNUpYdzhoNnNoNEIxc0NTUTY4VFVnMWlyT2RCbGEwNGFJTjNha2xrSFJlZ2pQbVg5NWhJeTd6RUstcHRNN1ZHZDJOTWhlWnVjRWMtek42TXRydkxOaUhfS0QyQWxwamItTVZ6SjJvbUpVSk54aw?oc=5",
+          "time": "11/30 05:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“내년이 더 걱정”…역대급 폭락 코스피, 아직 끝이 아니다? [머니+]",
+          "src": "에너지경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aa1NMNnRGd3dNanpmQjh5dnQ1SW16T3dLQUZCdVJtb1ZLX1RfWEpQY3BxOG9fUUx2MkxnT1Jsa0ZNTDlfS3dUdTRncGFGbkZSMnZ1MG43d1h4V0E?oc=5",
+          "time": "11/29 11:29"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "'반토막 코스피'에 개미들 촛불 들었다 … \"1000만 국민, 주식으로 고통 받아\"",
+          "src": "뉴데일리 경제",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CZmlZWGg4WmYwOUZBOURnSFNxenFGWkFTcFI1c1B1MDNsY0JaNjFCNXBwNHlqaWJlV0tycEhEUmprT1F5ZDROcnVjQVIyYkhrTUYtSGYwcnNudFZqNXBQbS1EdkQzaTF4YWYwMjd1RHZMdWVNSmNseDAySdIBgAFBVV95cUxPMUJTVzJMcEtVeE0wREJWdzlFSGRYSTdIaGhSRXY0NVdxa3FDVm9jNEtvU3FPR3J0THVaQTJlcVF3OVZjQXQyNktCaXVQLS1LYjM4bWZGMURTa0ZIbW5LdXgyaWtZUzBEMm5VZkVFRE9rNXJLZGdiZlR5OVpTOGJ6aw?oc=5",
+          "time": "11/29 11:01"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "반등해도 장 막판 ‘털썩’…매수세 실종된 코스피",
+          "src": "진일보 | 전남일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02bVBPUWdET0hzS3M4LXRhY0ZLQUJaRlJlbEdqNHNGS2R2MFhkZDZ2UUwzUXVBRkJWOU45VDhKNW5adkc5VzlrWHJVdGtxYWpoaFhNNFBId211X2ozRWtsRWpnMnJLY3ZrMVpmVmNzdw?oc=5",
+          "time": "11/29 14:46"
+        }
+      ],
       "indices": [
         {
           "name": "코스피",
@@ -19,13 +68,62 @@
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1333.9,
-          "pct": -0.72
+          "value": 1332.98,
+          "pct": -0.79
         }
       ]
     },
     "us": {
-      "news": [],
+      "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Nasdaq to expand trading hours. What does that mean?",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVFduREFCYUc3TjZ1UEVidVhQRm9tNXZDaWVHSEtNUXg0eG5pcExLRXk1U3RiUXljMW9uWDhMa09adG1wb1RPMVdVaVotdWxTWnFNSFlxLV93NkVLd1UyNnB0QWZVLVloVUx4bjRfa0JGVzU1SWZQQVlvVjNLbU43a1JCTnZ1UzFuZy1qVFJJVXhQbzdYd1Ryb2wyWk82dw?oc=5",
+          "time": "11/30 01:16"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
+          "src": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ055YlZpN292dWVKMEI2TVJ3dnNLQmxLNjhzVGVoMlBpN2NSc05ZR1ZSOVBZcWRaMkV3ZHg3Vmg2MlRUd0NiRTJoZjFWZFJLa2VrYktDZkRlYlFZRTF5QzRtdXByM1JzbTdXMnpPZkh2WDNCRTBWdTNmWUg1ZFQ3YWtiMWEwdEFYN09CTklpX0hWdnBaZmRFMGVDWlB2cm1URE1jZGRtU2ljOXE5alJTcVRVX0ZpUHFadGlHcU52bnRrR1RqVnRV?oc=5",
+          "time": "11/29 20:36"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next",
+          "src": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5",
+          "time": "11/30 03:05"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Jordi Visser Expects a \"V Bottom\" for Stocks, Not a Long Slump",
+          "src": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRGVXckZJd0tpQTliYmRkMjBjNm53U3k1V0ZLVldBSzA4MHgtanBIaFZYVG5PZkVYMGVDS2JUZDVnRERSbEZhZlY4MWxmbVhEYUdsQmdvY3h0Q0sxSXBVck9PZTZZTEw2NzBQNWtpNWRpczNPNkR5WENyWXpMdDBWSFBhS1lvLXJIUEhQbktFWWhXd3hTYjRqOGg0QXdlc1g2Unk4TVlB?oc=5",
+          "time": "11/30 02:17"
+        },
+        {
+          "cat": "macro",
+          "catn": "연준",
+          "t": "Wall Street Week Ahead: When Good Jobs News Becomes Bad News for Stocks",
+          "src": "The Dark Side Of The Boom",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYWRPalRFLW0xSFN1Y25rdF9kWkVWUFVrUE5xNzFOWVptNkdyak0wbFIxQ1EwQXM2NWMtNllqTWNDRWd5Nk1QUE42Q2NiZG5hbENRaWNhTFpEVnRkMl9GMkM5OGZRQ21PNzJ5aVc3eDVMaGRiaWFreFVDUElYU1NpZWJ3?oc=5",
+          "time": "11/29 15:30"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "ASX set to rise as AI trade comes alive on Wall Street",
+          "src": "SMH.com.au",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGJDaml1OWtrZXFCUUhHaXFudkNuQU1HNUlXMVhqNTFWZ1FsblJQSUh5bXMzQXQ0SlFQR25UZmx2eF9ybDU0S2sxbllEZ0NNYlV1YmhUMFFwWmt5SFNLZV9aTF8wT2haNnl5dXJIbldTRGl1bmhfMzQzMnVtd1hWNWltTFplbmtNdWlKa1R1TmZ5U0NTeDk4d2w0ZGplcnd5ZktSTV84X0xhUQ?oc=5",
+          "time": "11/30 03:18"
+        }
+      ],
       "indices": [
         {
           "name": "S&P 500",
