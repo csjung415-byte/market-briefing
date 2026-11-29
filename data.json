@@ -1,57 +1,8 @@
 {
-  "updated": "2026-11-28T20:25:08Z",
+  "updated": "2026-11-29T02:52:46Z",
   "markets": {
     "kr": {
-      "news": [
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "'폭락장'에 촛불든 투자자들…\"증시 정상화 대책 마련해야\"",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11aWJ1MEJQcUd0dlNTVm04dEdlTE1hUnlnZzkyUzJpdE52WHRFR2l6b09hMzdDM0F2elhxYWs2R3RRQnRBRl9ieEFDeU9fS21tWV9Mb0RPbGRTTUXSAWBBVV95cUxQUUVCRHBPeVpKSjB1eWtLdHE2WExMUzA1RXlVTTU1anc5Sjk4Yk43OE5EbEdvMm5pSjQyemRXTVpITDFTdXNyMFF5UkxZeWRFWld6MXJHc1pYM19FSEl1NEQ?oc=5",
-          "time": "11/28 19:46"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "\"코스피 1만, 어렵지 않다\"…증시 전문가가 김용범에 주목한 이유",
-          "src": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tVHI1RTZkU0F4NVRxT25qRjRqa3BPMzdBRDJ3LWU5QXJob1p5Y1FTRG9ubThOblNHLUUwZmJ4V3p1RHVOMTZ4S2I2ZndteUpONVdfSGRTQWJseGdwMTBaYdIBeEFVX3lxTE9XbElSRDlZSGptRjJxeWhkWnFoUng1R0h1WTVxaE9uS0czc0NwVkpqdEJmbTI4NjNYbWx1anhUVkNYNU96Vm9rMTY3Nlc3OEdERVNUZkp6WGJsXy1yUUNBanFqYXl3OTlWR25jYmdhR2Nib2UtSXRtSg?oc=5",
-          "time": "11/29 00:00"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ2RHQXRwOWxGTTI2WnhWUnQ3dHgyaE5oN2VPOHBLdnAtc1VpV2lQV2FFdGpFeUV6WDk0c2RLYnNyRnhtUVkxMGxqWW5UZGFZclE?oc=5",
-          "time": "11/28 17:39"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "\"주식으로 고통받는 국민 1천만명\"…한투연, 정부에 대책 촉구",
-          "src": "진일보 | 전남일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0SWRuMFhCUkxOQnpZYmJmOFBXNkk4cm9Rc0FWSzJyT0FONGIwd3RBalprTlBVSTlaakNvOEZ5c3Z0ZlZWZmJ4RW5SWlhrMTNJSThGMXVVckRsTkxzM3V2S1ZtUXhXU1kyM0FrOWVyQQ?oc=5",
-          "time": "11/28 20:20"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DT0F3M0dRY1h4UmNtSUhvZnRscFFnTnJZQlFaejg1T0tSUUxpXy1iQXZLakZXUHZNWFY1XzhYY09wX3QxYjZia2hPS1FJN1JGenp5NXZBOExhZw?oc=5",
-          "time": "11/28 21:51"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "\"계좌 녹아\" 개미 10명 중 7명 물렸지만…\"곧 오를 것\" 희망회로 켰다 - 머니투데이",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hTUpkOFRFcUNPTW1XNFUxbElTOUUtZy0yb2tldGt4NnUyNVNZZGo2aDZ2RXp5SmFmN29YOUwtTmpjaUNNaW1PTW5yUTdTMUtER0lPWlA4eXVFVEVuZE41d2oxMUhxeGxhb3Mw0gFwQVVfeXFMTXNjVzRZWWxnQlVmVHFyX1JxSzV2Y3pKbVhKUU93OXB4VDRvRlp1QlhYalB0Q1ZBMDdQTXJlNDNyTEdIYlZuVnRMVlpHSkYtN1lfTFJ0SlVnT0ZJS0lmZEVOQ2RrdzJnSkRreWVGcnpCUA?oc=5",
-          "time": "11/29 03:27"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "코스피",
@@ -74,56 +25,7 @@
       ]
     },
     "us": {
-      "news": [
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Nasdaq Turns Red For The Year",
-          "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RaUhWLVdDQi05aHVLU1hiMkdFRnIyYmNObm9fNV93R3Z5ZEt1b0QzTHdUSmVJOWZaNGlheDdnckJWNWNKcW5zNkMtOUJHWmg3Q1hNUkFyTUwxSFNlMUVacV95dGllbkM1MlUxV2FlUVl3YmRMdXpjdWxWemV1Zw?oc=5",
-          "time": "11/29 01:30"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Trump Just Proposed Another Round of Tariffs. Why the Timing Couldn't Be Worse for Wall Street.",
-          "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLVQxUXk5ZEw4dlJrRy03Qk43TEg3NGlyOHBVMEFlcUpaRE9VM1pCZklQTENBSGsyMGlEUUJOR1JYTmNZa21FLVVPckJNQXRXSDFYYm1yRU5OVHZHZmhtejc3WDBlOWtGX1pHSkxGMEVvaW1USFVjZ0g0cGpHYjZubzR1TWhaUG9EYnZ2cTVYVmFBZzJCLVlrbGZYNWhJOWFVMUkxTXhRY20yLS1wc2t6Q19HVDJLTWRPdjN2QTVwa3ZOQ1BuMkJxV3lMeVdrM0dzNFE?oc=5",
-          "time": "11/29 04:12"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzhoVzE0b3pzelI5M0ZIVTU2RDY1eDZRWV90UzhDTmhsUEI3T3NEcUFOR2pfYlFja0VNbjduUXRXZFQwZTZYTXp3TG9pQ3V3V1ZnMnNxRFBaVUlfNlpDRFYtNFFUS3lFZHpYSUZQelhXWGFOS0xkVDc2NlAzQ2R2cXo4cG1vcnRKMHBGTEg4RW1zOXRSaFRLX1VWdmFaSExnVVVMZkc5RVpRWGhZUzJEeDZDWXVzRmFubU9kNEFxanlIUTNjME50SG5BOXJFUHQyekpudHNXcVE2djhSU0dHUWNsb0dibzQ?oc=5",
-          "time": "11/28 21:05"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously",
-          "src": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWFQzR0hnampkRFpKQi1ZQ0ZLRlFBQ2JHVFVrWHBkdmNjcTFobzhrU3Q1d1habFNBR2tuMndSeGFoOVdSOTFaTmZ2cUtMRERCeU9BMzhpODl2Z29OSjZ4ZWwtRGM5aVJhWW9FVWtTMExzdUVJaEtrVHRhMk0tc20zb2Ruc0o2NU5pY0gzeU1BOUcxdDNiR09KMjA4eU5EeVZYTHFWQ0Y3NERQRl9KRXY2M3FnczluVGp3LXZFVTF3TDI4YXZWTDV0cG9IN0tQaktacGxLRFd2XzFMTDVsVHBPWTdVOURpZG5Kc0lPOFMwZUZWZw?oc=5",
-          "time": "11/28 23:35"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Stocks rise and keep Wall Street on track to close out an erratic week with big gains",
-          "src": "Anchorage Daily News",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVWNZMDRBZGNiWjhfcEQtdFM2QkFINHZrOEtRZzNHU3J1UEIwaGJ4VVdhT1FQQXhyZU1aU1BCR3gyOWNEZUxnUll5bG5aNnAzNDBTZ2tYWHAwSWFzY19aNjc0U3l2Q0RNLXBtUEc0bjZ5T3EydENmR2tzTHRpV2FQY1ZlNk5HVTkzS1lFODkwanNuandEV1FySndCYk9INEs2Wi02eVdYYmprUnhMemNHclpkQTdaX3oxRjl0cmg3OXdRbGFQSW0wNUhLVlY4Nmc?oc=5",
-          "time": "11/28 18:31"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnVxZG44c3RLMWlSWnJ6TGtPR3EycUswV0pvSHhBVXN1bFgxejJoZjMtdWlPTmN1emhzdkpnMmIxT25uQVN6R1VfTFl5ZkZGSzl0RzB0UHkxWG1ZSk9jRkpMU0ZXMlY3Q0NpYzFaN0lrUUt2QjNKRVdGV05fLUZBd2VfZFlhMUMxTjJxY0JjZEhGSmZvcEJLZmpkeUpSYW9TZ3Qxa1Z4T0tFVkpiVGt0ZEtMRENZODV4Vm9wdA?oc=5",
-          "time": "11/29 01:03"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "S&P 500",
