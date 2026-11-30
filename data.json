@@ -1,75 +1,75 @@
 {
-  "updated": "2026-11-29T20:45:12Z",
+  "updated": "2026-11-30T03:11:23Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "“공매도 금지” 코스피 반토막에 촛불 든 개미들",
-          "src": "문화일보",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhRXVWaGZUc2wtS3lPRURHNmxhTVI1c25TdlAtZnJmOEkycmtLSHNrT1FCa3hNNGlfSDE3Q3dzaHA0SjUzM2N5SDh3eU15LVc5?oc=5",
-          "time": "11/29 11:55"
-        },
-        {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "\"바닥 맞히려 말고 긴 호흡 투자를… 로봇·바이오 주목\"",
-          "src": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1JlV0RsVzUwRElQQU9LYkk1V2QzeWtVcGxvSzh6dEhQZGFrdFE5VzA5bUROSW8tWHZJTXl2TlhDNmJXSk5tX3U4UUJOMmJPaDFkYU9lXzNIYUdHY05mdW44V3gtanVsX3BDOVVWb2MyaUQxSGtySUllSG5ZVHh5NmZLdnJCTVpGVmQ0WEVB?oc=5",
-          "time": "11/30 00:37"
+          "t": "코스피·코스닥, 상승 출발...'증시안정펀드' 기대감",
+          "src": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42ZzJIbXYycW1mMUVwV3o0QTZXTWc1OUw3TmhZM1VsUVBhcXFzaUYxYkpSS3hidFVrZWJ1aFpEQlFaY0ZDVkxMYklqd0ZXNGY0dnQ5ajZLaG10RGlwdEZRQjItV2tZSmgxNWZrWVhxek0yMFFYVmc?oc=5",
+          "time": "11/30 09:29"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "주식시장과 대통령 국정수행 평가[이택수의 여론읽기]",
-          "src": "m.edaily.co.kr",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oUjFHMzFQNUpYdzhoNnNoNEIxc0NTUTY4VFVnMWlyT2RCbGEwNGFJTjNha2xrSFJlZ2pQbVg5NWhJeTd6RUstcHRNN1ZHZDJOTWhlWnVjRWMtek42TXRydkxOaUhfS0QyQWxwamItTVZ6SjJvbUpVSk54aw?oc=5",
-          "time": "11/30 05:00"
+          "t": "블룸버그도 놀란 코스피 폭등락…닷컴버블 붕괴 때보다 큰 수익률 변동폭",
+          "src": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16aWZ3V3dhYTlDSm5pOXRYVGpSV1hfM2Q3dm42QjZCOWZtOTMxM0pfX2M3UldKejNLVFIyOW9MYXVwdF85YzNIOW1oYU1QRnRvcUE?oc=5",
+          "time": "11/30 10:01"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "“내년이 더 걱정”…역대급 폭락 코스피, 아직 끝이 아니다? [머니+]",
-          "src": "에너지경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aa1NMNnRGd3dNanpmQjh5dnQ1SW16T3dLQUZCdVJtb1ZLX1RfWEpQY3BxOG9fUUx2MkxnT1Jsa0ZNTDlfS3dUdTRncGFGbkZSMnZ1MG43d1h4V0E?oc=5",
-          "time": "11/29 11:29"
+          "t": "[이슈 톡톡] 10명 중 7명 \"주식계좌 녹았다\" 코스피 상승 기대는 여전",
+          "src": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1vRXc0bWN4QWpBdGtpU3B5WUhCbkF1R3loT3BKeE13N3A3NGN0ZGpqeHJ0a2hJNGlPcDZob0pSQXNqcTRwUG1OTi1jTkxvX0RLNnByNXc1Q0pSb3VvbExVUnNrYW53OUxYWlF3c3RvWHpPT1VYM25zY2t30gF6QVVfeXFMTW9FdzRtY3hBakF0a2lTcHlZSEJuQXVHeWhPcEp4TXc3cDc0Y3Rkamp4cnRraEk0aU9wNmhvSlJBc2pxNHBQbU5OLWNOTG9fREs2cHI1dzVDSlJvdW9sTFVSc2thbnc5TFhaUXdzdG9Yek9PVVgzbnNja3c?oc=5",
+          "time": "11/30 07:25"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "코스피, 외인 7100억 순매수에 5100선 근접",
+          "src": "스트레이트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWQmtCa2VhT0NmdXo3UFROcXo1bm5TRElmOFBYd2NUa1dDcWNjOGtPZlJlWWVRLXk2Q0hXMFB6S3g3dmdYOERSZ0ZrRUc4TTMxUUFtYWwtclctZmpPY2JndnJZYWc4MzFFSnA2OF85dGdSMTTSAXdBVV95cUxQR0NBNjRVYnJDeXhteVA0bl9zSjJ6YUZ2TXZMcWpUOEU0MDdIZ1o3c0k1NkdqdEVoYWxESzJsRU9jM21iaUotYkZTLVlEeHFTNGkwVVpPbzNfTEZJZ0pPdU9WOXRWQlY3T2tBd2JaQVFCamZBUGxIMA?oc=5",
+          "time": "11/30 10:42"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "'반토막 코스피'에 개미들 촛불 들었다 … \"1000만 국민, 주식으로 고통 받아\"",
-          "src": "뉴데일리 경제",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5CZmlZWGg4WmYwOUZBOURnSFNxenFGWkFTcFI1c1B1MDNsY0JaNjFCNXBwNHlqaWJlV0tycEhEUmprT1F5ZDROcnVjQVIyYkhrTUYtSGYwcnNudFZqNXBQbS1EdkQzaTF4YWYwMjd1RHZMdWVNSmNseDAySdIBgAFBVV95cUxPMUJTVzJMcEtVeE0wREJWdzlFSGRYSTdIaGhSRXY0NVdxa3FDVm9jNEtvU3FPR3J0THVaQTJlcVF3OVZjQXQyNktCaXVQLS1LYjM4bWZGMURTa0ZIbW5LdXgyaWtZUzBEMm5VZkVFRE9rNXJLZGdiZlR5OVpTOGJ6aw?oc=5",
-          "time": "11/29 11:01"
+          "t": "개미 10명 중 7명 손실 폭탄 맞고도…“1년 뒤엔 오른다” 반등 기대감",
+          "src": "경기일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBONDZZT2taTDBBRThJamRwaERGczlWMUJ1SjdvemtwQ0xPbjMzV3JRay1IRWdYdDNLaERoV0FIeWs1R2Y0UnVZNjhwZWFYeXNMTUc0U3FoSDEwalk?oc=5",
+          "time": "11/30 06:41"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "반등해도 장 막판 ‘털썩’…매수세 실종된 코스피",
-          "src": "진일보 | 전남일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02bVBPUWdET0hzS3M4LXRhY0ZLQUJaRlJlbEdqNHNGS2R2MFhkZDZ2UUwzUXVBRkJWOU45VDhKNW5adkc5VzlrWHJVdGtxYWpoaFhNNFBId211X2ozRWtsRWpnMnJLY3ZrMVpmVmNzdw?oc=5",
-          "time": "11/29 14:46"
+          "t": "\"정말 끔찍한 한 해\"…닷컴버블보다 심한 코스피, 삼전·닉스 적정주가는 어디",
+          "src": "Investing.com 한국어",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OQXR4Z0tTVDF6S2dfaG1TSl9fcnl5bUR3VVJFUi1NTkVFbmZ3M0lwUFhMQ3Voa0ozU3V0NW84cVdacUk0UlZUdXFvM1YzN0ZWbXJlWUs5b1ZGcDN3aXI4aUhjXzRnalIxM1hpMjMzUXY?oc=5",
+          "time": "11/30 11:02"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 4915.68,
-          "pct": 4.34
+          "value": 5096.3,
+          "pct": 3.67
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 708.99,
-          "pct": 8.13
+          "value": 733.38,
+          "pct": 3.44
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1332.98,
-          "pct": -0.79
+          "value": 1333.38,
+          "pct": -0.76
         }
       ]
     },
@@ -78,10 +78,34 @@
         {
           "cat": "macro",
           "catn": "시황",
+          "t": "Wall Street to Go 23-Hour From December 6: What This Could Mean for Crypto",
+          "src": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPb29lbDJpTVFvbGVaTEtaVDdjenppOTFtYTR6TFhfbFJfc3hvYmNTdWZfR0pXbUFaREZPZDNSRVFCb0g1OGtnODZHZWtHcWJYZ2ttSGRuUExVV1pwNGJWQjZjM2VWaUo0QzF0VnFRdTJJeWNHVURtdlZoXy1vZHdSVVAycFUxTWc0dWNUUnIyb19xdG9sTGJHMUVCTTlOODlvZmFnbmF3TkRtYXROX1pZS3FnM3NfVWxzSmlhcmt1SUN2ZHRZcWdmWVFLZw?oc=5",
+          "time": "11/29 23:45"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Word on Wall Street: Stock Market Corrections Are A Normal Occurrence In A Bull Market | Wyncote Wealth Management Group",
+          "src": "Around Ambler",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLTVZbXhzVkhJRXVPU0FtcHRzUDBBcHdTM2FkWDhFM2FFbm9iZGcwclU3WUFiUzV1UzdVR0stYkQ5WDlmbXgxVXJjYUxsNVRLRWxtQU9UTlhOajBGR2c4endnYmFQQnkxYWtpaUNOb01GM1NQMEF6MTlUajhNUmI3SkZmaFlLOVpnbDdtMXlzRHZUNHVSTmxja2VIb0NaX3V6TGZwcmdCZFQ4VFg1eE9WT3FMbDRvYTh6Z3oxRG1FdFFMVXVZSWNfUVRVek1hN3oweTl3aHp4MFpRSzQ?oc=5",
+          "time": "11/30 08:37"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
           "t": "Nasdaq to expand trading hours. What does that mean?",
           "src": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVFduREFCYUc3TjZ1UEVidVhQRm9tNXZDaWVHSEtNUXg0eG5pcExLRXk1U3RiUXljMW9uWDhMa09adG1wb1RPMVdVaVotdWxTWnFNSFlxLV93NkVLd1UyNnB0QWZVLVloVUx4bjRfa0JGVzU1SWZQQVlvVjNLbU43a1JCTnZ1UzFuZy1qVFJJVXhQbzdYd1Ryb2wyWk82dw?oc=5",
           "time": "11/30 01:16"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "The Morning Catch-Up: ASX set to extend recovery as Wall Street’s AI rally gathers pace",
+          "src": "Proactive financial news",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNHozemExR0U2dVlPd09ncFFJTWExbnpoU2NvUHNjeHN2WjF3N0tYLUtlTHZmdXRMMXphcnZSLWY3dmo0NHVXclpmZ2pldFJ4V1FfVVlnUGlYdWVvb21TMk1fY2UzbTlwUVZjV1JILWlpLWhGOU5PZ1hndl9TcFR0WG1FTVJqVzJhX2lYN0ZqN05Wbi1xbUhIY3ZVa3daYnMzVXZ4Tk9wM3hhTUJQWUxNMFk5cDB0aDY1MjVzcE9HcmZ5TW8zS0M2c2h1V3Fkb3JlRnAyMFFDTGFaN281b3l3a0JxZjE3dl9TOGc2dWVR?oc=5",
+          "time": "11/30 07:34"
         },
         {
           "cat": "macro",
@@ -94,34 +118,10 @@
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next",
-          "src": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5",
-          "time": "11/30 03:05"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Jordi Visser Expects a \"V Bottom\" for Stocks, Not a Long Slump",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRGVXckZJd0tpQTliYmRkMjBjNm53U3k1V0ZLVldBSzA4MHgtanBIaFZYVG5PZkVYMGVDS2JUZDVnRERSbEZhZlY4MWxmbVhEYUdsQmdvY3h0Q0sxSXBVck9PZTZZTEw2NzBQNWtpNWRpczNPNkR5WENyWXpMdDBWSFBhS1lvLXJIUEhQbktFWWhXd3hTYjRqOGg0QXdlc1g2Unk4TVlB?oc=5",
-          "time": "11/30 02:17"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Wall Street Week Ahead: When Good Jobs News Becomes Bad News for Stocks",
-          "src": "The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYWRPalRFLW0xSFN1Y25rdF9kWkVWUFVrUE5xNzFOWVptNkdyak0wbFIxQ1EwQXM2NWMtNllqTWNDRWd5Nk1QUE42Q2NiZG5hbENRaWNhTFpEVnRkMl9GMkM5OGZRQ21PNzJ5aVc3eDVMaGRiaWFreFVDUElYU1NpZWJ3?oc=5",
-          "time": "11/29 15:30"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "ASX set to rise as AI trade comes alive on Wall Street",
-          "src": "SMH.com.au",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGJDaml1OWtrZXFCUUhHaXFudkNuQU1HNUlXMVhqNTFWZ1FsblJQSUh5bXMzQXQ0SlFQR25UZmx2eF9ybDU0S2sxbllEZ0NNYlV1YmhUMFFwWmt5SFNLZV9aTF8wT2haNnl5dXJIbldTRGl1bmhfMzQzMnVtd1hWNWltTFplbmtNdWlKa1R1TmZ5U0NTeDk4d2w0ZGplcnd5ZktSTV84X0xhUQ?oc=5",
-          "time": "11/30 03:18"
+          "t": "(LEAD) Seoul stocks open higher on Wall Street gains, market stabilization hopes",
+          "src": "Yonhap News Agency",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52Ym9MNy04M05lNEtiZmh2ZHFSM3d4SFA5S0hfWVV1VWZ4Nk5EcDlHLWlGNW5mUzliUWRiXzU2WEdLMVM5TnBIOHJTclZYUUE3ZmhkMks5Y3V4UQ?oc=5",
+          "time": "11/30 09:19"
         }
       ],
       "indices": [
