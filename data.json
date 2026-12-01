@@ -1,80 +1,39 @@
 {
-  "updated": "2026-12-01T02:48:45Z",
+  "updated": "2026-12-01T10:27:23Z",
   "markets": {
     "kr": {
-      "news": [
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[개장시황] 美 기술주 강세에 코스피·코스닥 상승 출발",
-          "src": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sMk9xXy1sSWZ4dTZJWjdGMVNTcEVfb1d6NlEzNTVzdnRxeklvME1uaWtpSDlSSG8zbjFJVTM2S09ha2phbFo3Nl9mSHFRb1BpdXpqZ0tleHhJV2J5?oc=5",
-          "time": "12/01 09:36"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피, 장 초반 5,320선 돌파 후 상승폭 축소…보합권 등락",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnaUlZN0NQQ0FZTVNkVHhNa040X3o0R082WFlRWnpDbHUzTERIUWQ0M25GMHUtNEJ3QWY5d011ZnRMb1JIZkpKODVMMXpXUVg1YjRsSUZuX202cnFkMWg5NkpaRUU1Z0Y3R252UlR1bUPSAXRBVV95cUxQemR3ckhxVFJneFVmdzlvdUh3UXlzTUpaS2RoMk1PeVRLYVJFdks2Qy1fclUtOTc1N1BFcUlwbEh1RzhUWTRFLWp6eWp0UmZyTk1KVzZ5a0NWNjFsSjVzQ3hjZWd4cDlEUkdtc3RVeGR2ektXSw?oc=5",
-          "time": "12/01 09:43"
-        },
-        {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "[2027 증시전망] 삼성證 \"코스피 상단 8,500…2분기 반도체 증설이 변곡점\"",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QeDRxR0FWbFRRaDA0SU9oZjJVNFk2R0tDelFkamx5d0VDdFBNZ3ZiMm1ZTGMwREs0Vy1ydnhEbW43WTY3dmxxUTktVmtvQnpYYmVOb3I5YlpDWlI0NXpRVms3ekYyZFRhZW9JYklBZ3U?oc=5",
-          "time": "12/01 10:19"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "9000피 간다더니 7000으로…모건스탠리 \"그래도 K주식 사라\"",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiLWVvTUFWcXNwZmdWYkQ4ZVlIUktreExwOFpGV3h2V1ZCVS13OVNFNUQzekNxNU9qeHU1cXlzR25BSFFkQTRxNmhtQjNSbUVvSGg1Tjh0S05GeHRaNS1aWDN1Z3k5T2tS0gFuQVVfeXFMTTNtbFQ1Z2RRVTBYcFRBUGt3UHJyT2d3emZOWERfLXBWRXpzODdqY3U3UDluSGhNX0l4ZC16eXExenhTamRVb1Vqc0VFMTAySzRMTS0zbE9VbGJDQWFEU1prbk9wV1NKOFlIR3JYdHc?oc=5",
-          "time": "12/01 08:36"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "10조 원 펀드로 코스피를 받칠 수 있을까",
-          "src": "네이버 프리미엄콘텐츠",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeEs2Wi14Y3owS3NIZEdOemNPamZhTGQxWmRRZEtrd3BFR3psYi1JUVZuYkVNNlVZaWM1RmZtby1rX3B2R2h5OTd6LXhwdTdCczFrYnBmM2tJVVZQblRTOWw5amJNSlZSUmRieE9xOHUtSEIySjVDVi1EclBuMkZScnczR3hkdHQzTk1xd3hiZTNpUQ?oc=5",
-          "time": "12/01 08:46"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피 5300선 회복…증안펀드가 바닥 받쳐도 외국인 귀환은 ‘물음표’",
-          "src": "중앙일보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44Y2ZONWxTanVENHVFcmwweHBCM3p3bXlqcV9Ldm8wZ2NINzZIa2hPOFNPY0hKMGtmeDNsM00yRU5wZ1gwejJoMUYya2toVTNkaUVfNTZ3?oc=5",
-          "time": "12/01 10:28"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5369.16,
-          "pct": 2.83
+          "value": 5284.58,
+          "pct": 1.21
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 745.64,
-          "pct": 1.23
+          "value": 731.72,
+          "pct": -0.66
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1324.35,
-          "pct": -0.53
+          "value": 1325.92,
+          "pct": -0.42
         }
       ]
     },
     "us": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Americans Are More Exposed to the Stock Market Than Ever Before",
+          "src": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+          "time": "12/01 17:06"
+        },
         {
           "cat": "earn",
           "catn": "빅테크",
@@ -84,12 +43,20 @@
           "time": "12/01 08:51"
         },
         {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
+          "src": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONkJHa3FqckF4Y0Z4WWgtSE5ZLWpER1pVS1hXQ213bG5TQzI1TlJTTVY1cUVrVFVRUVNkODc4VlZQTVVJLV8zN09qM3RDazA5Z2lLTnl0QV81X0NUQ2J5YXNpY2w2TVRneWxrdWxFR010TDBVT1Fsa1plMUVlZUJwbzlFWVYxV3FLUWR4RVJaTXAwZ0dDdE5hd2tYREdBU3Z6Zm1BR2ZJX1ZCUG1sTTFHZTU2aTNpck5hYl8wd2R1bk82MWNQejlsVlF5alVHYkpqSV9mN1M1cjJtdkxqeEpVNjJ6MUc3OUtIUUgwcTQ5T0NsVHBvTk5DazM4MWlnWDdI?oc=5",
+          "time": "12/01 16:30"
+        },
+        {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
-          "src": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XMml6U0RhN2pxY3lnQnVUQk54T0JWTk83Q3pVWWtOU083N0hEenlaRHFjSzZFZDAza0NaZEQ3YUk5cUg1eTZwSTk5YkdwbDJBX3VpS2xKcXduMUtDektGV0xCVTBoWV9naVZnc2trSGpRSTd1bzFkdFNITFA5LUE?oc=5",
-          "time": "12/01 06:05"
+          "t": "Tech stock gains send Wall Street to winning streak - Northwest Arkansas Democrat-Gazette",
+          "src": "Northwest Arkansas Democrat-Gazette",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGF4M1p1amVidHdqMW5fQTVnLW9Obm9PbXJVdmpndE55ZTM1UUx6bnlyTldMRTExMEtjWDJMY2Rha1NTdUZmajZxRGljd1NKUzNJMmpjcDA1WHV1T3N5RHFULWNQNXZXVGZfbHpnYnA1OGFaUldpNTlGcDZMXy02WFQ5RVUyelZveVU3MDdLZzNlLXowZ3lSWUFoalk1dw?oc=5",
+          "time": "12/01 17:15"
         },
         {
           "cat": "macro",
@@ -102,26 +69,10 @@
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks",
-          "src": "LancasterOnline",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPalBpTEl6TGtQMDNoSkRJeGVRQ1dWMFRSdzBqWVhGTExsSFB4Rm5XclkzSUQxMm9vOVlCWVpxaWx2dmcyZHFRbWl3b1BEQlZvbWducFBqY0RWT2VGTTlrSGpsWTh6a25Kc3VRLWFYRm1RaGU4NjFXdVJ0UUtMaFVBek1Ta0t6dWN6azBFa2tPeDh2ZDRvWTZhQ1FJTDFBUkNYVVg1d0xWa3NwTVZfSDNGdG1FSWpncmpTNXdKYWxFdEZ2TTJIdng0MkFYZE94Qk44NHBnUy1IcV8ycVFLVkRrYnp5S05iTFQ4b2dTX0dtb3J4a1BOLW5Rbnd6YlJCb19HVzVXdlBCV00?oc=5",
-          "time": "12/01 06:02"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "One key stat to remember as you read about Wall Street’s 2027 stock market targets 🧮",
-          "src": "TKer by Sam Ro",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ETDZFdEdmZk9YT2VWNDlhZ3p6WUFzZDJDNllpYlV4eGdvaE1fTFB1dzVFSWloTW5zR3g4RUVDMTRvcGVOSUJaeU9qd1hUbU43NnZsWVBHV2owanl2VWl4eTdTOGRLVFo4R0FBRw?oc=5",
-          "time": "12/01 05:24"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Asia stock market open: Wall Street's tech rally fails to inspire much cheer for now",
-          "src": "investingLive",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMHBkQlBsaDdha1FnNEFjRkk0T0llb2p1OEpuNkFmRkRHWjBBaklZZzhwUjJKQkFpTk91clJYNnZLZk9sdnFDQ1JyTkhydFRaWFB1WXN2MGt0ZUxzWV9VbGpNcC1wOG1ZSXYwMkFfQ2ZRbGhtc2Z4aU1ZY1lYeF9ENEdOVTdCeFpva0E1a1JJOHluZVU2ZnZrY2xoZkQ1QloySjhLNlpqZ0dmbkRQTjU2R2pkNkp4Y0dx?oc=5",
-          "time": "12/01 09:33"
+          "t": "Asian shares are mixed after technology stocks led gains on Wall Street",
+          "src": "The Herald Journal",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdklnVk1UNFN4TlRBMUVSam1UX25JM0YxZ1dxYUlQOWFqZEpaMU4yakpsa014VjJLZEdNczBMRzhIZnRnRmd3Zng3cVJLQ0RPM21yb3JHVzFQQlJFWXVDLUpyd2RYajN2NWpZbjM1WUNpVDUzdTdiTUc2WXQwYUFpTTNsckh2X0UwTjhYblYwUkF1TXZmZWhjWno2MGhKYi03eEF1RklOSmFWZzRjMEVsOFdaazU1c1dWMnBhcklSUlhBS0lodGxzNlI0aFYzZUZ0NFFFc0RnQ3VQTzQxeFM5SVFmMW45WEF1OVEtU3ZpRQ?oc=5",
+          "time": "12/01 16:26"
         }
       ],
       "indices": [
