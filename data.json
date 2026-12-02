@@ -1,98 +1,147 @@
 {
-  "updated": "2026-12-01T10:27:23Z",
+  "updated": "2026-12-02T11:02:23Z",
   "markets": {
     "kr": {
-      "news": [],
+      "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "'이번엔 개미 꼬시기 아니겠지'…코스피 9300 전망에 두근두근 [분석+]",
+          "src": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWlVNdlp3OVBaN3o3RWVUaTBIMzMwWXJyR24xa2QtaW1YeThnTnNMRW9iclRxTnRUbGpUdGdMMkNlZlFreDh4UUgtUURxd01OZnVBZHhNZnJGZw?oc=5",
+          "time": "12/02 15:19"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "증시 회복하는데 주식 팔아치우는 개미들...나흘 동안 7조원 내던졌다",
+          "src": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3h6Z1NCTHhJd2hiMVo5ZHBCN1VwTVVuS052OXdkeEh6ajBZdE9ScC15U2tDUEhLRHgyWnJ2bUdXSFNzRDBmMGVpVGVuTnBYUl9pV2RNWFhoU2RDZGFuTVdMT1VKam00aDNWVktGZW5CRzhqY1h2QXIzZkd4blFEQw?oc=5",
+          "time": "12/02 08:52"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "올해 증시 구원투수는 '기업'‥코스피 79조 원 순매수",
+          "src": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xRXlUXzdockZrTDR4QzJnUVVMbVlQd2h5M2NPaDRhNVVaQ0NqdmktSHc5RzBSU1JRd1M5RzQ3VjdRNUdfQ2FNQWVFVlhWa0Z4X3ZkNUVjWU1UX3dJLTdlV180a2NlRDBQWlB6YUxuTjUxT3py0gF0QVVfeXFMTlBlVTNodmd4VklRRmJiYzNGd2ZETEFFcnhQRXFBMVVlZGxhY3ZjckNCZHpxUEZnZy12MGs3ckRtZ2l4alBBdTRhaERhMTQ4ZzJKdTZDQ0dYTjFQM2dVbm1EX3NhYlk2WHZsQi1GSC1nN2hNVmw?oc=5",
+          "time": "12/02 16:30"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "코스피, 외국인 9570억 순매수에 5일째 상승…5348.86 마감",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdDRBMDJOdG45ajEwZzRWdGhsVkg3Nl9vQWlYc0J5SklCQ3dpcXRwYUMtZElZUjhRclJyQkVUanltSnl2MHNIWTVMRDU0czJLS0M4aDQ3ai0yY2lyS1pRaC04SGRKcDJvT0JiemFmZjPSAXRBVV95cUxOLXFGSFNUWFFaU00xdmJqSTJMclpPMHNHaWdycWJGVVdMZ0N0SFVCLTRKeW4xMExQc1UxS1JrQmdEUXpxb1otY3M1T1JmSUJHbGdNcTdVTS1mNXpNZ3d3MkNkeWRQUzBPM1Z0bkRqN204VHhTNQ?oc=5",
+          "time": "12/02 16:29"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "[마감시황] 코스피, 외국인 매수에 5거래일 연속 상승…5340선 회복",
+          "src": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6ckZLRVE0OUphTVphUF9XUFV0LWRyejF4T0tydEdCd1FiQ1JZT3FaQWZMaVNKZlMwLUI1THdRel8zcGRhZnp5ZUI0LW9ld0RnZmwwMDVPVk55ZHha?oc=5",
+          "time": "12/02 17:52"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "[1202마감체크] 코스피, 외국인 매수에 상승…14거래일 만에 5300선 회복",
+          "src": "인포스탁데일리",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OT2VUZHU5ZnJxN0xQWm5XT2poWVBBbkFjdW10S24zYzJRcVJ1RjJlYlFxcElpOXB2MnQ4Yk1iWko1Rm8xNndEZG05NkhFX1hBUEh2dmV2WE9sY0FFY202VlFDenNtX1lCWGtscXItZDhJbEoxWmc?oc=5",
+          "time": "12/02 17:16"
+        }
+      ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5284.58,
-          "pct": 1.21
+          "value": 5348.86,
+          "pct": 1.22
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 731.72,
-          "pct": -0.66
+          "value": 732.2,
+          "pct": 0.07
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1325.92,
-          "pct": -0.42
+          "value": 1328.3,
+          "pct": 0.33
         }
       ]
     },
     "us": {
       "news": [
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Americans Are More Exposed to the Stock Market Than Ever Before",
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "These Technical Measures Warned of Stock Market Whiplash",
           "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
-          "time": "12/01 17:06"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
-          "time": "12/01 08:51"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnM2YjNnajctZnkydzdDaGZtUkpDVXBpdkZDYkhnMkpkNnpsR09jU2xiaUhNTDhRSWx3cnZXYWE5V0tGUldYMkZQUjYtUElJSnJpbWN2dGtzR016TTA3cjJqLWdUV1kxUGRuQWVGMHpqdW1HVFpfdzBQZ2FtTllBUDIxRDRxTTdYa0JKb1FFaDFqb2R4V19KSHJtTHlpMEYza3c?oc=5",
+          "time": "12/02 18:02"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
-          "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONkJHa3FqckF4Y0Z4WWgtSE5ZLWpER1pVS1hXQ213bG5TQzI1TlJTTVY1cUVrVFVRUVNkODc4VlZQTVVJLV8zN09qM3RDazA5Z2lLTnl0QV81X0NUQ2J5YXNpY2w2TVRneWxrdWxFR010TDBVT1Fsa1plMUVlZUJwbzlFWVYxV3FLUWR4RVJaTXAwZ0dDdE5hd2tYREdBU3Z6Zm1BR2ZJX1ZCUG1sTTFHZTU2aTNpck5hYl8wd2R1bk82MWNQejlsVlF5alVHYkpqSV9mN1M1cjJtdkxqeEpVNjJ6MUc3OUtIUUgwcTQ5T0NsVHBvTk5DazM4MWlnWDdI?oc=5",
-          "time": "12/01 16:30"
+          "t": "Here are the 2027 stock market predictions from all of Wall Street's top banks",
+          "src": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjVsbVhreVNIRDByWWsySWNaRlQtUGZsT3doMTM1MU9mUXBCOUZibnB4N3M0cGJJVURQYlA0ZkJad3V5SGJ1eHRiY2hQSlctNXF2U1NXOEFzNWxyQkstRUIxR19NWTB1Y0ZVYmZiNzBzV1N2LU1XMEJucERaWmdTZGhHMmwxUU92dlA2MFZSNDQ?oc=5",
+          "time": "12/02 19:00"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "Tech stock gains send Wall Street to winning streak - Northwest Arkansas Democrat-Gazette",
-          "src": "Northwest Arkansas Democrat-Gazette",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGF4M1p1amVidHdqMW5fQTVnLW9Obm9PbXJVdmpndE55ZTM1UUx6bnlyTldMRTExMEtjWDJMY2Rha1NTdUZmajZxRGljd1NKUzNJMmpjcDA1WHV1T3N5RHFULWNQNXZXVGZfbHpnYnA1OGFaUldpNTlGcDZMXy02WFQ5RVUyelZveVU3MDdLZzNlLXowZ3lSWUFoalk1dw?oc=5",
-          "time": "12/01 17:15"
+          "t": "Shoppers can weather AI rout but not a bear market",
+          "src": "Breakingviews",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFNPNUs1bmdvSmdJbmR5WnZDdWt6R3NjdWJoeHhzSl9iWmZBVUZzVEJHb18yUUkwZ09iRXZJa3NfaE8tNEEwWWM3S3pVREpJOElQemNKREhLM3FWQ2VVQm9xTF93ZWczM0FZekttNzF5UXNwcEdzUDlOTW15SDRjV0xFWV8xYTJtX2FNSl91ZlhpQnExMXZmeFJnUnFKSGIwTk40dHJ3TzZWSXlYTzBR?oc=5",
+          "time": "12/02 19:30"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "World stocks are mixed after a tech-led rebound on Wall Street - ABC News",
+          "src": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZlp4TEdSZ1pBUVdncm1QOWthUWZ4S1R5S3V2c0J6S3ZFclgwLUxsaFNqMjNwUlcxZ3NBSUZzNHZrZzFrR0ZBbHE4b19INHM3OERCbWZzbEN5MXRlb05Ld1VGWFJnVTBBZHNRekpwckVWSUVwVTlNWC1xVWIycnVaU1VDVHBvX3lHcFdZaXF0dkpNVknSAZgBQVVfeXFMTjdTZGpucG9UREQ2c0NUWXdwbzdhSEVpblk0ZXVXUXpVNHJwc0pEZ2ppeVBuVkpoV1FMS1huLU44d0xnS2NRbmNDbk4tQ2tjMWRlVUV0UVZBZXM2a2l4OGVLNFRGQjQwWGN4dE9Sckp6UHZOS0ZJZW9uLU4xaHpvel9BektwWDVuQThlZjQyMU1YTkJ3OFpLdFE?oc=5",
+          "time": "12/02 18:35"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Stock market outlook: The correction is over, and the ‘next leg of the bull market is beginning’",
-          "src": "Fortune",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVWdvNGtYd3puN1ZybTNHQjVSY2lfbkxudTItcWJtT0pqSUw0NUJ0c2ZKRUtkb084eWlBYk9xbmpvZ3I2b3RrSG0tdTlBaWUxMDM1MVlabXUteFRXYThMdmRmN2x3alFVZmg3dE9PcXRWX0swczZtZmVONWxlaTNJbHl3NGU1WDJncHBwRnladnFHYnlodlExRzloY0JaQjk2Vmlhakp1Vm1fUkgxX01rMFVTdFpBVE9tSUE?oc=5",
-          "time": "12/01 02:09"
+          "t": "U.S. stock futures steady after Wall St logs strong start to December",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVURvVndoWmowMU80NWxiR2xodGN4WGhWWk9Gcl9IMm54VDBGWFBacWM4Ry0zOEFsSHhjc3dmZ2RGd0F1Sk1pdGlTd09zcTFXZ3NJOXVMajc0dGdrNlh1eEFSWTRPYkNHQTF5TmlTc2Yyd2I3UnB1ektUWjk5Y0g3a2JmVS1oUG1OazR6dDBCMUYyTEZJamx3?oc=5",
+          "time": "12/02 10:40"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "Asian shares are mixed after technology stocks led gains on Wall Street",
-          "src": "The Herald Journal",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdklnVk1UNFN4TlRBMUVSam1UX25JM0YxZ1dxYUlQOWFqZEpaMU4yakpsa014VjJLZEdNczBMRzhIZnRnRmd3Zng3cVJLQ0RPM21yb3JHVzFQQlJFWXVDLUpyd2RYajN2NWpZbjM1WUNpVDUzdTdiTUc2WXQwYUFpTTNsckh2X0UwTjhYblYwUkF1TXZmZWhjWno2MGhKYi03eEF1RklOSmFWZzRjMEVsOFdaazU1c1dWMnBhcklSUlhBS0lodGxzNlI0aFYzZUZ0NFFFc0RnQ3VQTzQxeFM5SVFmMW45WEF1OVEtU3ZpRQ?oc=5",
-          "time": "12/01 16:26"
+          "t": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan Vi",
+          "src": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeThyZzJiV1k3U2UweG5fZElzY0JDNkVxc2gtbU50bHBkdHFUZUd2azZ4ZnJObW9XdURsWnZQMF81azdfVVVxWlR1cnRiU3J5ODM0d2FlSnNmMDlTaWdmV09VVmx4aU1CaWJsczFXcDlRX3A2MFd1eE4wSWhOdTBWbUpzV0hPMUFLNC12NUoyR1N5aFpSVThra2VNUkNFSERMVW9GdzMyQ2xTSFNpQnRwQ05xSEFQX005dU9GMWxJbGVNaFpFc0NtZmhmTlpBbk1McjVMYy1MU3g4cXMyc2g0U0d5b2w0YmdJMG5VMkVEb2VTWVJRY2hQQXRtX0g4QnkzYzVIamdqWTg2d1lqcldaRjJWWThaejBGM3JqcEFmVV9pMjB2YnFCSEtUZVJXajh4bjl3amV3UmJjdWVk?oc=5",
+          "time": "12/02 19:01"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7344.73,
-          "pct": 0.65
+          "value": 7404.2,
+          "pct": 0.81
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24479.21,
-          "pct": 1.45
+          "value": 24800.05,
+          "pct": 1.31
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 50823.73,
-          "pct": 0.1
+          "value": 50935.33,
+          "pct": 0.22
         }
       ]
     }
