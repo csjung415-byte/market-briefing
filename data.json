@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-02T17:16:58Z",
+  "updated": "2026-12-03T15:10:28Z",
   "markets": {
     "kr": {
       "news": [
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "'이번엔 개미 꼬시기 아니겠지'…코스피 9300 전망에 두근두근 [분석+]",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wWlVNdlp3OVBaN3o3RWVUaTBIMzMwWXJyR24xa2QtaW1YeThnTnNMRW9iclRxTnRUbGpUdGdMMkNlZlFreDh4UUgtUURxd01OZnVBZHhNZnJGZw?oc=5",
-          "time": "12/02 15:19"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "증시 회복하는데 주식 팔아치우는 개미들...나흘 동안 7조원 내던졌다",
-          "src": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb3h6Z1NCTHhJd2hiMVo5ZHBCN1VwTVVuS052OXdkeEh6ajBZdE9ScC15U2tDUEhLRHgyWnJ2bUdXSFNzRDBmMGVpVGVuTnBYUl9pV2RNWFhoU2RDZGFuTVdMT1VKam00aDNWVktGZW5CRzhqY1h2QXIzZkd4blFEQw?oc=5",
-          "time": "12/02 08:52"
+          "cat": "sector",
+          "catn": "업종",
+          "t": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
+          "src": "히트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
+          "time": "12/03 18:34"
         },
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "[마감시황] 코스피, 외국인 매수에 5거래일 연속 상승…5340선 회복",
+          "t": "증시 반등에 '탈출러시'? 개미 11조 팔아…외국인은 5조 순매수",
+          "src": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTDY1TlphYW4wWDVXNzhhVllTVEhFQ0pnZHhCQW40THBZcVllaERJQ01wZkVXeGFaWDRoak1raTVuakJCV3FuOGdQR2ZwZk54Mnc5aS1Fa0ZkaVnSAWBBVV95cUxNM3o5ZlBObDFDOS0wc1dSX2tLMTdJT0t6ZlN2U0NPSzA0LXlxcjNKNzRqdEtlTW5lVFVsRl9TbFY5Y0hVNjJ2V2dXbF9BMjZwUTktMTRac2JzY1hvV0tsS0E?oc=5",
+          "time": "12/03 16:12"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[증시-마감] 6거래일 연속 오른 코스피, 한 달 만에 5,500선 탈환",
+          "src": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zZUI0VVN0Y1A2NFVaUHVMc2RDWDJ4SWJfUE4tTngyX0JEdEpkc2dEVmVYQ3JISTlOTUgxMHVnWDVnNWNfUkRUVGhydS1iWVJSVlEtMXhBTE9HZkwzaW5iZ2k0bW5QcEdrcXR2TkI5Njc?oc=5",
+          "time": "12/03 15:56"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[마감시황] 코스피, 6거래일 연속 상승…한 달 만에 5500선 회복",
           "src": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6ckZLRVE0OUphTVphUF9XUFV0LWRyejF4T0tydEdCd1FiQ1JZT3FaQWZMaVNKZlMwLUI1THdRel8zcGRhZnp5ZUI0LW9ld0RnZmwwMDVPVk55ZHha?oc=5",
-          "time": "12/02 17:52"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피, 외국인 9570억 순매수에 5일째 상승…5348.86 마감",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OdDRBMDJOdG45ajEwZzRWdGhsVkg3Nl9vQWlYc0J5SklCQ3dpcXRwYUMtZElZUjhRclJyQkVUanltSnl2MHNIWTVMRDU0czJLS0M4aDQ3ai0yY2lyS1pRaC04SGRKcDJvT0JiemFmZjPSAXRBVV95cUxOLXFGSFNUWFFaU00xdmJqSTJMclpPMHNHaWdycWJGVVdMZ0N0SFVCLTRKeW4xMExQc1UxS1JrQmdEUXpxb1otY3M1T1JmSUJHbGdNcTdVTS1mNXpNZ3d3MkNkeWRQUzBPM1Z0bkRqN204VHhTNQ?oc=5",
-          "time": "12/02 16:29"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "올해 증시 구원투수는 '기업'‥코스피 79조 원 순매수",
-          "src": "MBC 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZVUzaHZneFZJUUZiYmMzRndmRExBRXJ4UEVxQTFVZWRsYWN2Y3JDQmR6cVBGZ2ctdjBrN3JEbWdpeGpQQXU0YWhEYTE0OGcySnU2Q0NHWE4xUDNnVW5tRF9zYWJZNlh2bEItRkgtZzdoTVZs0gF0QVVfeXFMTlBlVTNodmd4VklRRmJiYzNGd2ZETEFFcnhQRXFBMVVlZGxhY3ZjckNCZHpxUEZnZy12MGs3ckRtZ2l4alBBdTRhaERhMTQ4ZzJKdTZDQ0dYTjFQM2dVbm1EX3NhYlk2WHZsQi1GSC1nN2hNVmw?oc=5",
-          "time": "12/02 16:30"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yM215alJTbGxhNHh0NnRIMnZ3SFdxRllZbTBsWUpNdFgwcjlYNkVEaVd4Ul9scnZaOExrNW1lVk9HcWtDM2xKWktYcUdUdzdVSWZzYnVSbGs4QlBH?oc=5",
+          "time": "12/03 16:04"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피, 전일대비 1.22% 오른 5348.86 마감…코스닥 0.07% 상승에 그쳐",
+          "t": "코스피 5,518.27 마감…6거래일 연속 상승, 5,500선 안착 시도",
           "src": "신문고뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pOUdVMXBCOWQ5bXBqRnBlUm9ueXp2b0NZTk05em93ZjhXd0hHaS1fZ3M2VGQ1SmVDRU1uR2ZNSE5qUQ?oc=5",
-          "time": "12/02 22:43"
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YSC0tSGpRanYzVWFvUnF0Y0MwZFRNWFgtaTNydDVhMkM2NGcxYVhWNTlOakh2Q1BvRXczRzZSbEZsZFZ1RDNV?oc=5",
+          "time": "12/03 22:49"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“삼전닉스만 82조 사들였다”…올해 코스피 그나마 떠받친 '역대급 큰손'은",
+          "src": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXejlPbWxJTFd6YVEtb3RnMmdiczBkREgybHNwT0wyTXZ4ZjZXSFZHUC1XVTNOUDY0ZmY4T0Rtd1hka0VIZm0wNzd6LUQ1UQ?oc=5",
+          "time": "12/03 17:27"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5284.58,
-          "pct": 1.21
+          "value": 5348.86,
+          "pct": 1.22
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 731.72,
-          "pct": -0.66
+          "value": 732.2,
+          "pct": 0.07
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1325.68,
-          "pct": 0.13
+          "value": 1320.24,
+          "pct": -0.55
         }
       ]
     },
@@ -78,70 +78,70 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Here are the 2027 stock market predictions from all of Wall Street's top banks",
-          "src": "Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMjVsbVhreVNIRDByWWsySWNaRlQtUGZsT3doMTM1MU9mUXBCOUZibnB4N3M0cGJJVURQYlA0ZkJad3V5SGJ1eHRiY2hQSlctNXF2U1NXOEFzNWxyQkstRUIxR19NWTB1Y0ZVYmZiNzBzV1N2LU1XMEJucERaWmdTZGhHMmwxUU92dlA2MFZSNDQ?oc=5",
-          "time": "12/02 19:00"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq",
+          "t": "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
           "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUzNKcXg0N1FfS1ZoWTBPd1YtMnVmY1hJaWR6NDVDUXhCQU90dHBFOGhJSHY0XzQtLUhabk5WUDN3YW83a3lFQmpvTjMtMHY4N3FKaDRKZGtBb19QeGY1ZmYwVF9TbmllZlphY1FMS1VURGZDWENIbkNYLUk1WHNiaHN5QXVwTE96NkI1OE1fOFZlUktqWm92WmNxclY?oc=5",
-          "time": "12/02 23:15"
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHBDTk8zWS1ZZVUydUxBRUR3MVNDSTY0ZWkteGRXbGE3TWpnQjhiX0NzdVAyVDZxTWo2enhLTmNhNjF4aEpKR29WOWFGbWhhcTI0bmUyUlRKdmktelY0c1FzWEFadHVYYUpiY195V1NYeGs2a2cwN3pqdnRXSEpLS3oyWTBUR1hEMjZ4eGxfUlI0X1hncTRTZl9kRDk0a3E0dkFxcGIwYTAyVUVGOWtpWE1Najk4Z09PLUNHTHJhQ2o2YVlVQ0NJSzdGazM?oc=5",
+          "time": "12/03 20:00"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Opinion | Americans are jumping to the wrong conclusion about the stock market",
-          "src": "The Washington Post",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNWJiSUhHdjFFRnp0cEt0VjhzWFEwMkVvLTQ2aUdCTjFVUEYxQ1owWnZ6UllfZWFUX2R5OGZmRUN1cm9IVEV2Unk0TFpqZEtHVjdUY0FDTUFHTWFYYk1JQkFXbW1qLWdTOTdNSDBONWNKTGZCamFFbkpwa014eGdQZ2NLMEZ6cUJUN3RXMzcyZ3F0ZE0?oc=5",
-          "time": "12/03 02:02"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed",
-          "src": "Sun Sentinel",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMczk3NG9LdTVmX1lYWi0zaEdmUFdlVWNxT1B1U1NHUTJJZHcxa1JmYTU0SEltTDBZUC1uOHQ3NG9laGZrTWludVZfalllTWF2RkN5bHJqQU5TWEtvVHRJWE1oMTZGM0xCOWJWaXRHT1ZYYU8zRDRaZE13?oc=5",
-          "time": "12/03 00:05"
+          "t": "Wall Street is preparing for 23-hour trading. What could go wrong?",
+          "src": "Northeastern Global News",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORk1VZWxXbXdQeFBpY0xRbldMMU9HTW9ZdTJzbk0xX0xvYUp4a1lPNHU2RDZBTmlEdjB0eWZoSnVDcE1MRndGRUlUd0trWnpzaE40QkxxcVgtMFNraUJuQmxaaXJlYnRBcENhcjNBaGFWbHY4UTYwOEQwblBCRmE1ZHlaZ3J4dw?oc=5",
+          "time": "12/03 09:33"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+          "t": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
           "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTjd3cU9EUEFQZ1NKX0owS0swX0RjUnF4V3N6OWctemNITmxISFU3Q0l6OU5xNTVEVjZxT1prU2NLUldRcy1EOGF4Z0RKSGJfQ0htREMtV0plMmdzV3VSYXBOeGtmZ1NtRGF5SFRoaG90dlhMYkllRXVUYjc1Sm02eFluWTVFQTRtYmxsak5pak9iT2o0UnpOWGxjU1NLanlHUnJYbUpMUFVOd01HSHR4ZkNfLW5Fdw?oc=5",
-          "time": "12/02 23:15"
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1o3S2FtTnAxblcxMXE5bFFmUHJrbVZuUHRBTFNHcXpCbUtuZ0JLeHlvc3l4di1GNnZhMUw0cE5NX0F2dXhFQ3lDeWhuRHRXd19TWWVTTEVoMlVYSTg0dUl5d01OdkJUZEMtdGlZZDV3U0pmLUlrZnk0WU94bmR6bXotNzRXQkZaZmExX2V5QjBJM25mb0tNdmNNcDlGMXpqRmFyS3hnaUN2N2F4cjUzRnZReWU?oc=5",
+          "time": "12/04 00:01"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Why are exchanges moving to 23-hour-a-day trading?",
+          "src": "Marketplace.org",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNE9WMVJIQ2MteUVmYnhjSWQzMjltM3dteHZMTXFfWGlQOU5wLWFUSGZDdXBtVndLLWc5OUVtaFZDOUdibGItVWptbDlLdGFsdFhyTmM3TjlhamJSUUE5d1o1SEVuRnlvNktYekNVUWpIZEJGMEtrQ3REcGs1VDR6QjQ4Wk5GNHFIeGtmcWdB?oc=5",
+          "time": "12/03 06:45"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed",
-          "src": "The Killeen Daily Herald",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOT1p1VnFmdUpoMmRKN2FpRHVyT2QwWFdQbWJRenNsOWxpUWlnS3lDQXg4ekt3WXFoRG1WQkZwRUwyX245UXRvdHFDZk9DbW9GcDdFa2NBWWZZdk1rUjdFc1FDYjFhWWE4S3U2elRwWlhPUGcybVlMR3o2a1doRXMtTUc1ZWRnLWRWTDlHVkI4N3dDcjRRekctc3NwX29DQjJPd0o5UVRpZFZTZ1VzNF9ndmlNZVoya1ZLYVh0NnR5dDk0SmZZUnJhMzJzTVF5eGdlbkpFUnJUUDRDeURvRGZ1cFhkMnpnNC1acGRCeURrZ1p2Uk0?oc=5",
-          "time": "12/03 00:44"
+          "t": "Asia stock market open: Stocks hold up as Wall Street's tech trade wobbles again",
+          "src": "investingLive",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDRTTjJuVGdfM2JLQmdvZ05wbTZ5d2dwRzVULUZtcGQzS2tCOEljdWlaSDd5R2tfcnVrek9DdzhaRWtFRDNsekNTUWNoMnAyRThERW1penJZWkRna3BxM1Y0bUx3a3ZBSmNIZ2tjOTVUUVFtTXBid2dwWUwtUXgwRW9wTzVESU12SWFXbWtfNW10WmdmMGlHMzA0bnBsMXVFSHNINW1aNDZLRmg2UFl0VkYyVQ?oc=5",
+          "time": "12/03 09:56"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check",
+          "src": "The Herald Journal",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQ1JmSVA4ZzdMajJqTkR5azk5OHY2YVpBVUNXaXB2QUJnTEZOdXBGNExCd2ZRS1BwWjhXaGFDY1pmMFJFTV9XM0RZaTQzNXpkd2FmOXhyNHQ3NzlUVlUyTjRuQkx6X1FfX2VLZkpiYlBLaWthYnBtOWV2eDZtWFI1V0ZKTW9jVTBRWWU2Nl9zb1hjaHRJa2p6VDlvSGZlZjZmX1NESzJkRjFNanlwbHZjc0YtTjM2N0YxdEFJc0R5QU5xYWFvYjlPM0x0RFhvM0NjRHFkNUVjUTBrOTc5MFA4MDVXazd1WXNRbHd0SE9KOUtGX0dQUXhB?oc=5",
+          "time": "12/03 06:23"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7403.95,
-          "pct": -0.0
+          "value": 7368.93,
+          "pct": -0.44
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24656.58,
-          "pct": -0.58
+          "value": 24599.5,
+          "pct": -0.36
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 51293.48,
-          "pct": 0.7
+          "value": 50978.15,
+          "pct": -0.54
         }
       ]
     }
