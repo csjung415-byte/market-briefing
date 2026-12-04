@@ -1,80 +1,104 @@
 {
-  "updated": "2026-12-03T21:22:26Z",
+  "updated": "2026-12-04T10:57:03Z",
   "markets": {
     "kr": {
       "news": [
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "[주식] 코스피·코스닥 지수 강세 속 메타바이오메드 '上'",
-          "src": "히트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYYm1ha1FoMlZxcDVXblNISzRvUVJVZ3BzT3lsZkNENmhSLTFfaVRBUlVyOWYtNnVUZGYxZVBIZ0tQYWVzQ25FeDhtd3V2UG1DWU16Q3BHZVV1RnVwTV93ZVRDUWctR2o1TW1z?oc=5",
-          "time": "12/03 18:34"
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보)",
+          "src": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5",
+          "time": "12/04 12:00"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피 뛰는데 개미들 빚투는 줄었다…주식계좌에 쌓인 ‘90조 실탄’",
-          "src": "데일리25",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NZHBIbzhWSWlkM0R0ZlF2bzByT0J4VWhHOWRMT1E3VW52XzBSWlhvQzdERWQ5VDVVWWFVSkRuTWlTOXZWVHRZdS1VUklMdjJhYi1GZ1lKSnpqUi1LRnhpWjVuMmZxMnh6aGJiVQ?oc=5",
-          "time": "12/04 06:22"
+          "t": "국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카",
+          "src": "프리진경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSFM2bVBqOWtUU1RhTmdFczlldUF0Ukdac0VsNHpmMUNjQU5yU0pPa1pmRWJpY28wcEdldXNaZzRMMEFGNHRtRDhCazZoRjU4OThzQ2E5SWRNQ3dqZnJMQk9VdzRZeU1yZjZIQg?oc=5",
+          "time": "12/04 16:06"
         },
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "증시 반등에 '탈출러시'? 개미 11조 팔아…외국인은 5조 순매수",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nTDY1TlphYW4wWDVXNzhhVllTVEhFQ0pnZHhCQW40THBZcVllaERJQ01wZkVXeGFaWDRoak1raTVuakJCV3FuOGdQR2ZwZk54Mnc5aS1Fa0ZkaVnSAWBBVV95cUxNM3o5ZlBObDFDOS0wc1dSX2tLMTdJT0t6ZlN2U0NPSzA0LXlxcjNKNzRqdEtlTW5lVFVsRl9TbFY5Y0hVNjJ2V2dXbF9BMjZwUTktMTRac2JzY1hvV0tsS0E?oc=5",
-          "time": "12/03 16:12"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[마감시황] 코스피, 6거래일 연속 상승…한 달 만에 5500선 회복",
+          "t": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓",
           "src": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yM215alJTbGxhNHh0NnRIMnZ3SFdxRllZbTBsWUpNdFgwcjlYNkVEaVd4Ul9scnZaOExrNW1lVk9HcWtDM2xKWktYcUdUdzdVSWZzYnVSbGs4QlBH?oc=5",
-          "time": "12/03 16:04"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wSnRMMDV0ay11cXdOazhFZ3Z4M1BxRnFpQzB2aUEwOGJMRzFjeHY0NGxVX1JnNGZJbVhtcmx5dDNhRnJOU0x6Q1JHNTVhZW16WHdMUWxDMGFHVkZu?oc=5",
+          "time": "12/04 16:01"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도",
+          "src": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN1lKN1g3TVpKcXFyLVZLdlc4UmFDNHl0UUpXb08yU1RwWTJBVmdDUERZbmtJUzhpWldyaHh0MXZuWU1qaDhPMHllcGFlYjE3WTNnTzRHZ1E3a0kwbHZjTnA0cW9hVS0w0gFuQVVfeXFMUFVidm5mbm8wUFBpZ0hlZEhhc3dKc1FMSmdKbHNTWHRyMHFMVDJsVnZYZXZIbDBNRVpTMm1fcEhrNGQ3VU5BOTFpWEtTd21NN25OTVRIUURWbWdQYWVtcWlQb2ZsYVUxU0N6R0F4TWc?oc=5",
+          "time": "12/04 12:50"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "[증시-마감] 6거래일 연속 오른 코스피, 한 달 만에 5,500선 탈환",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zZUI0VVN0Y1A2NFVaUHVMc2RDWDJ4SWJfUE4tTngyX0JEdEpkc2dEVmVYQ3JISTlOTUgxMHVnWDVnNWNfUkRUVGhydS1iWVJSVlEtMXhBTE9HZkwzaW5iZ2k0bW5QcEdrcXR2TkI5Njc?oc=5",
-          "time": "12/03 15:56"
+          "t": "3분기 증시 한파에, 증권사 순익 60% 뚝",
+          "src": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jUWpvdzdUTlhUUnY2RDFhSEhmRDY5QzBUOE1sam9XWWl2aTN3bFVEcy1CMnBGa2hoSk9tel9ENE03bEtuU1YyOHQyTGx5SFFTdnc?oc=5",
+          "time": "12/04 17:39"
         },
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdXlPZUhfN1lUVlh0N3ZTTmNpY1QxdE9kTC1YeW9ZaGZraG96ZDNoaUZTMkRZc1c0TW9SVmI1aXAtZDByd1pLZmIzY3BiXzdZVkJPbjlhY2FEdw?oc=5",
-          "time": "12/03 21:14"
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피 7거래일 연속 상승…'공포지수' 하락에 증시 안정 기대",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13aVBaa3dhdFR2RHg5SEI5MUQ4RU5tbnhsOHU2bHRwczNQQ1lELW9fa3NydTJmY0VRN1ZqSW1LdDhUczdNdVFMNHl6WFc5bWV4MElXdVdRZFhqWjZTQXFwZ3pVMVNLN3BfclZKSGtadXbSAXRBVV95cUxQYUZ1a1REMkltQ28yU1UyZU5NbEEtMEp5cHFnYkJ5RVJlbThSNFFMVFJZWXRNMERGZHRxWE55QzZINWttNjRBbHV2SXROSU1jVTJJSjRYZWNncDJrOXlUTkZwUVpMM3lXRFhWajRpclVlb25XdA?oc=5",
+          "time": "12/04 11:50"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5348.86,
-          "pct": 1.22
+          "value": 5241.55,
+          "pct": -5.01
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 732.2,
-          "pct": 0.07
+          "value": 711.39,
+          "pct": -5.92
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1317.9,
-          "pct": -0.72
+          "value": 1322.8,
+          "pct": -0.21
         }
       ]
     },
     "us": {
       "news": [
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Wall Street ends mixed after US senators grill Nvidia CEO",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+          "time": "12/04 09:07"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
+          "src": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjBrMm84TmYxU2txZy1LaWFaaFNWdklZSEY1U2JIM0tnbXdydUpheFJBQnpFQ0tfcnN4blBkVENNMkxubGFkZ1NIV1JOdS1DeHVmaG9WQ2VRR2QyMlRucVhEUHA5RWJlZlJQWnpwM2dtVV9Dd2d3SC1CV2c1eUc0SlRsSFF5N2g4Q2VqRUVkME1VY1R5MENpaFA3NHlOc05QbEQwR2hOWlBLUjJKYmVlcm8zQVI3ckhXQXptdDRqSmVad0xadUE?oc=5",
+          "time": "12/04 07:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Factbox-Wall Street gears up for 23/5 trading: What investors need to know",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkhuZ2x1Wk12YmUtU0pkMFNHRVkwRXpONmNiQkk4T3BfUEpsS3owZHV4VnNzNHN6WjM3Yzg3ejZkZS1POW0zcVdwd3htTVNMNnpETVNBUnItajE0SXgzWTJWZnpUV01xNzFDUFNuNmZzcE5WZlVLNzBIb2pTTDA0TlpQbWhjRk8wR1dQd1N6SnRwRXlxZTIxcQ?oc=5",
+          "time": "12/04 15:03"
+        },
         {
           "cat": "earn",
           "catn": "빅테크",
@@ -86,42 +110,18 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHBDTk8zWS1ZZVUydUxBRUR3MVNDSTY0ZWkteGRXbGE3TWpnQjhiX0NzdVAyVDZxTWo2enhLTmNhNjF4aEpKR29WOWFGbWhhcTI0bmUyUlRKdmktelY0c1FzWEFadHVYYUpiY195V1NYeGs2a2cwN3pqdnRXSEpLS3oyWTBUR1hEMjZ4eGxfUlI0X1hncTRTZl9kRDk0a3E0dkFxcGIwYTAyVUVGOWtpWE1Najk4Z09PLUNHTHJhQ2o2YVlVQ0NJSzdGazM?oc=5",
-          "time": "12/03 20:00"
+          "t": "‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.",
+          "src": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm8xcWF4cEI4c2lfM0JTLTFlNUpMMjY5WlZubm9zcER0bDJWeVhscnN1T2VzV0FBeThaTnNDeUE4VGFGMzI4R3pKVThLQUJHeHlHS3NLZWd2UTF6VVZjSmt6anFIOHI5STk2ckh3aHE1aVI1VElpclJkc2RQbEF3NVZLYXk4X25ydjlXWg?oc=5",
+          "time": "12/04 19:00"
         },
         {
           "cat": "macro",
-          "catn": "시황",
-          "t": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts",
-          "src": "Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtRdGxpbkVEc250THVCMnk1QTlKXzVuQ04yd3U1ZTc0MmExd2NXR0ZlNDNoenlxdTk3dHdOeWx2YTJJc1RvWll0Wm8tVmp0V3NvU09PRmVZWXNDRjExbDdMN0VRWW9KWnoxY2ZiUDhHcEh2R3RBdF9nYi1tWWcxaEd1Zmk0MllSVVlxaTFzOEw3SDJaeVVn?oc=5",
-          "time": "12/04 01:20"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street is preparing for 23-hour trading. What could go wrong?",
-          "src": "Northeastern Global News",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORk1VZWxXbXdQeFBpY0xRbldMMU9HTW9ZdTJzbk0xX0xvYUp4a1lPNHU2RDZBTmlEdjB0eWZoSnVDcE1MRndGRUlUd0trWnpzaE40QkxxcVgtMFNraUJuQmxaaXJlYnRBcENhcjNBaGFWbHY4UTYwOEQwblBCRmE1ZHlaZ3J4dw?oc=5",
-          "time": "12/03 09:33"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves",
-          "src": "PBS",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnRfUS1PSVBEWW94U3BQNk0zNF84UnZnMHhVRlF2TEtLQ3dOaWhETG01Smh2MlRkR244NzNvQXlGWXR4Y1VwTVJSeWJIVWhMMVI5bDFUMVYycTFKa2VCalU0dllHSG1OZFZsWVJyQ0NzYlMwV1E4OGs0N0txVEhrR1ptS1RkalVaZDJBNHVhZHRuVUNVQU9qZFZiR0lwU1RzWlBKbXVlSjhEWVkzSk440gG0AUFVX3lxTE9iZ0Q5dVZrNDJRU1NOVWNhRGpsOVlIeDVidlpEYlJ6OWZNREJHamlvNmNsR2FsNFBQNEl0bUl5UlNyMG5NbUJUUW5fckh1WDRYU3A0dUl0dzMtOHoza3B3bThhelBobV9hWEpuU29oRkFFNUZIZ1dfOExhR2VYdGd6Z3YtcG1KQnVXRU42VzgwY3RTZUE1STFiU29sRy1GMHZxclNad2k5NGF4RlZZWnExZ2JoMA?oc=5",
-          "time": "12/04 02:04"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1o3S2FtTnAxblcxMXE5bFFmUHJrbVZuUHRBTFNHcXpCbUtuZ0JLeHlvc3l4di1GNnZhMUw0cE5NX0F2dXhFQ3lDeWhuRHRXd19TWWVTTEVoMlVYSTg0dUl5d01OdkJUZEMtdGlZZDV3U0pmLUlrZnk0WU94bmR6bXotNzRXQkZaZmExX2V5QjBJM25mb0tNdmNNcDlGMXpqRmFyS3hnaUN2N2F4cjUzRnZReWU?oc=5",
-          "time": "12/04 00:01"
+          "catn": "연준",
+          "t": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
+          "src": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
+          "time": "12/04 19:02"
         }
       ],
       "indices": [
