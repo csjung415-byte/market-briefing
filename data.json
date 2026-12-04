@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-04T10:57:03Z",
+  "updated": "2026-12-04T21:03:10Z",
   "markets": {
     "kr": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "LG에너지솔루션(373220)",
+          "src": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2RPcmdvaElobHloNHJQUEZvYm1XeEExZUxHeXJ0Q0Z2UmlJYWRHWFhFWmNERlUtYWs0QVJqa09CQ0JMMTh4bzZnUzhkTEM4WFhDdkVtUWdrbVNzRGVfa1g5Y3N4SUlLbjduZWpDMHkwNExXSDNsWnByY1lQSGFnRUJoUFdPTWNXamlPOFBSOFI5Qzd1dWZF?oc=5",
+          "time": "12/05 00:06"
+        },
         {
           "cat": "macro",
           "catn": "시황",
@@ -10,6 +18,14 @@
           "src": "연합인포맥스",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5",
           "time": "12/04 12:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피 뛰는데 개미들 빚투는 줄었다…주식계좌에 쌓인 ‘90조 실탄’",
+          "src": "데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NZHBIbzhWSWlkM0R0ZlF2bzByT0J4VWhHOWRMT1E3VW52XzBSWlhvQzdERWQ5VDVVWWFVSkRuTWlTOXZWVHRZdS1VUklMdjJhYi1GZ1lKSnpqUi1LRnhpWjVuMmZxMnh6aGJiVQ?oc=5",
+          "time": "12/05 01:05"
         },
         {
           "cat": "macro",
@@ -22,26 +38,10 @@
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓",
-          "src": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wSnRMMDV0ay11cXdOazhFZ3Z4M1BxRnFpQzB2aUEwOGJMRzFjeHY0NGxVX1JnNGZJbVhtcmx5dDNhRnJOU0x6Q1JHNTVhZW16WHdMUWxDMGFHVkZu?oc=5",
-          "time": "12/04 16:01"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
           "t": "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도",
           "src": "머니투데이",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN1lKN1g3TVpKcXFyLVZLdlc4UmFDNHl0UUpXb08yU1RwWTJBVmdDUERZbmtJUzhpWldyaHh0MXZuWU1qaDhPMHllcGFlYjE3WTNnTzRHZ1E3a0kwbHZjTnA0cW9hVS0w0gFuQVVfeXFMUFVidm5mbm8wUFBpZ0hlZEhhc3dKc1FMSmdKbHNTWHRyMHFMVDJsVnZYZXZIbDBNRVpTMm1fcEhrNGQ3VU5BOTFpWEtTd21NN25OTVRIUURWbWdQYWVtcWlQb2ZsYVUxU0N6R0F4TWc?oc=5",
           "time": "12/04 12:50"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "3분기 증시 한파에, 증권사 순익 60% 뚝",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jUWpvdzdUTlhUUnY2RDFhSEhmRDY5QzBUOE1sam9XWWl2aTN3bFVEcy1CMnBGa2hoSk9tel9ENE03bEtuU1YyOHQyTGx5SFFTdnc?oc=5",
-          "time": "12/04 17:39"
         },
         {
           "cat": "macro",
@@ -56,92 +56,92 @@
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5241.55,
-          "pct": -5.01
+          "value": 5518.27,
+          "pct": 3.17
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 711.39,
-          "pct": -5.92
+          "value": 756.13,
+          "pct": 3.27
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1322.8,
-          "pct": -0.21
+          "value": 1317.45,
+          "pct": -0.61
         }
       ]
     },
     "us": {
       "news": [
         {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street ends mixed after US senators grill Nvidia CEO",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-          "time": "12/04 09:07"
-        },
-        {
           "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
+          "t": "Watch Wall Street Is Preparing for a Stock Market That Never Sleeps",
           "src": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSjBrMm84TmYxU2txZy1LaWFaaFNWdklZSEY1U2JIM0tnbXdydUpheFJBQnpFQ0tfcnN4blBkVENNMkxubGFkZ1NIV1JOdS1DeHVmaG9WQ2VRR2QyMlRucVhEUHA5RWJlZlJQWnpwM2dtVV9Dd2d3SC1CV2c1eUc0SlRsSFF5N2g4Q2VqRUVkME1VY1R5MENpaFA3NHlOc05QbEQwR2hOWlBLUjJKYmVlcm8zQVI3ckhXQXptdDRqSmVad0xadUE?oc=5",
-          "time": "12/04 07:00"
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVzJHOXJza3lJVWF5RDBra21MS2EzTnlZdTRjNVZ4dXZsajVXbVNGMjZxMXlpWmxBR2tKa1dKaEZWRXR0R2NhYm1zS2tCaDhOcWd5dkNoZzF5Yld0Rl8tUk53b25DZlNjLW5wYjVUc0JMc0V5SFVINVN4UHg3MWk1RzNybmxsRy15aUgzQVJKUWxrbmJZLUxSVkxZZHRISkFFUmFoTFpIN2lwVFI0b1JB?oc=5",
+          "time": "12/05 03:33"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Factbox-Wall Street gears up for 23/5 trading: What investors need to know",
+          "t": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
           "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObkhuZ2x1Wk12YmUtU0pkMFNHRVkwRXpONmNiQkk4T3BfUEpsS3owZHV4VnNzNHN6WjM3Yzg3ejZkZS1POW0zcVdwd3htTVNMNnpETVNBUnItajE0SXgzWTJWZnpUV01xNzFDUFNuNmZzcE5WZlVLNzBIb2pTTDA0TlpQbWhjRk8wR1dQd1N6SnRwRXlxZTIxcQ?oc=5",
-          "time": "12/04 15:03"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress",
-          "src": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDJJdlh5V21najRTOFRySVRrVFZsa25aMkhyWExPSDRCNi1aRjJpb0xMU0hVZDhsV2JKYXhNWGlkRWZKYk1pQmswTmUyMGlsQzY3am9FMlNHYmJKd2N0emJxS1A3S2dXNk5oTDJVNGtCenhEcGpEM0NpZVVjbWcwMllKQVdXcXZqcm9iem5UM1dOUFBLdGQxS05GSUV1akVrVWhodUJwNVZqOFdwb3Vydnd1U0tqbWpjWG9Zbw?oc=5",
-          "time": "12/04 02:42"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUF9oa0xtcGdhMHB5Wk1ZVEExYS0tdG4zNkZqNVFvZXZIZnNnZkt0dm5UaFpLcEJHTEUxM0s4RzFSWXREaHJWN2dXTDV4OWZxRndyQ0dFYkl2VUk1LURWeFBXUmpjY0djVTRuQUNHZFJMRjN3R0N2UVJjWk84N180TC1hS0JDNFdrbmVrdWpvWDlfT3A5QUE?oc=5",
+          "time": "12/04 23:03"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "‘Tokenized’ Stocks, a Dream of the Crypto Industry, Have Landed on Wall St.",
-          "src": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYm8xcWF4cEI4c2lfM0JTLTFlNUpMMjY5WlZubm9zcER0bDJWeVhscnN1T2VzV0FBeThaTnNDeUE4VGFGMzI4R3pKVThLQUJHeHlHS3NLZWd2UTF6VVZjSmt6anFIOHI5STk2ckh3aHE1aVI1VElpclJkc2RQbEF3NVZLYXk4X25ydjlXWg?oc=5",
-          "time": "12/04 19:00"
+          "t": "JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point.",
+          "src": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVnVzNFljUUNPdFVHTDYzcGlzemdkd2gyZ21qVnk2RklFOVRzejU5emJHRW1qVDdEcUlmR2JrVmVtbnRoSkxwa2paSURtai10Y1FaNjdHQnk3NmYtSTl3SHR3VkhhYmhPOHZiMXczUzhQLTZmdmhOdjNqN0d0TDdyNEhwZGxUOUFCWU9RdXlrcF9EYV8td1RDN1E4enlGWllpQklNaUVzZWRVNEUtRXFXODkyMHhYT3Z2MEVIUjhTX2JiV0hFcG9jd3o1ZjhIYkFsMEtwNUc0dkRXYkhQd0RPZHdpd3ZpVzRPWV9fNzMyeVQyT3puTllSWTJsMWtBYU1MZUkzUQ?oc=5",
+          "time": "12/05 03:03"
         },
         {
           "cat": "macro",
           "catn": "연준",
-          "t": "Global Bond Yields Fall on Crypto Concerns Ahead of U.S. Jobs Report",
-          "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNUlmeUpQVndWQV9wTzV3OENoVlJzMVdpRzNnNW56eW5Vdmx4U3ZhSU00aWlHSFJPa0pQYktlYS1NWVN5dU8tcU9RVUZGSXFXYXBQSXZtZjdwb25aRERhbTMxMHY3a0xRa3FobE5xMDZ4RXpVRmJTb0J3dEpSSG9jNjVQWC0wblh2Q28tZHpIUzNiSDlNYWdGQTdyZ0tDMGt6a2ZQc0RoVTRoZWZnUEg3SW1zUXZ4MDlObUlDNjJPZDlpYVQ0bENjby1n?oc=5",
+          "t": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
           "time": "12/04 19:02"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise",
+          "src": "Idaho State Journal",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOU9URjUtUXNlcVc2TUJYWXgzeEl0U0FzY1lFRFc2TlNxRm1sMUJ6TFZRWWRudmVBTVBSRTVLTVB4Z05sT3J2VFhJc2FpYWNmbmVMb3FnNk44ODdnNjBpVUsyUXNMS2tfWVpXTVZDdmlqM0c1Um1EVHhtZlpodUl2bWFpYkNZdXZ3LUp6S1UxcHNwZmNSYmZiUEhLX0ZNWENCbk5zd2ZWVjl5c2kzUnRrRzRVUThTUEVVcFNQLXVVOVRWTGtiN2ZkLUQzdTdpcE5kbVhfSzE4TS1Wci1kakR2WGRseERjOU1aVkdybWNiZS1uN2dNdnVF?oc=5",
+          "time": "12/05 04:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street to launch all-night share trading",
+          "src": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kZjlTRkU3NXlUTWhQTHF4ald1ZXJHSUVnX3g0SmdMWmF1ZlNoNHAzSWRoYTlWUHVhRDJrMDNDcmktZTFBM2tLbXJYdURWejZyV2huMzNmeDhpLUU?oc=5",
+          "time": "12/04 22:26"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7405.98,
-          "pct": 0.06
+          "value": 7297.05,
+          "pct": -1.47
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24773.02,
-          "pct": 0.34
+          "value": 24186.78,
+          "pct": -2.37
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 51156.87,
-          "pct": -0.2
+          "value": 50760.79,
+          "pct": -0.77
         }
       ]
     }
