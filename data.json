@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-04T21:03:10Z",
+  "updated": "2026-12-05T03:24:10Z",
   "markets": {
     "kr": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
+          "src": "에너지경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SZzRmQXpCaGxtSm55SDdJcDgwWlQ1YWtub3FyX1c3Wm1aTC1STllXOFgtOVEyNU9aWGRPNnJWaXpCRkZVX2JsWTRwZE5TQURQU2ZZRTNWNlNrN1FVZ1NmbnJBOA?oc=5",
+          "time": "12/05 12:21"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "혼란스러운 '롤러 코스피', 프로 포커 플레이어라면 어떻게 살아남을까[인치범의 주식투자 부트캠프]",
+          "src": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MSFRFUzA0aDQ5aS1Obm1WSEU1amJsaVJjcEtkRHV0ODZmVy0zYmI3SU9jRVlwLUhyQkp2b3cxYVJ2Tk9ZeTI2V3d1czRmQ1VZUDk4UkF5UjJWdw?oc=5",
+          "time": "12/05 09:00"
+        },
         {
           "cat": "macro",
           "catn": "시황",
@@ -14,67 +30,67 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보)",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5",
-          "time": "12/04 12:00"
+          "t": "증시 반등에 투자자예탁금 90조원 회복…증가세 지속은 불투명",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRV0hsRl96TnJZRDF0cVN0Tk13STBKWm84MUtYSWt1bUtlaDUyY1g5d2wxRjVUZzBPR0I5U29EMjZmZVlrWXVSMlczSmRBR1RMeXFVSHZReVhSSnhCVDFLbHRBQk9KRXFVcno5RHc3RjPSAXRBVV95cUxNRVBENUlPM1YwTWVMaDR0WXREUHpGeXFadGFpeTZkRUpQX0xkOTNpV29JUjBXNWhRMGxlZjJxZFRodldEcUZGTUNocUtOYzNKMUtIU0d4ZlRleXU5aG1veHpkSkRaOTI5Uk9xTUhuZnZEZnFiTQ?oc=5",
+          "time": "12/05 10:42"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피 뛰는데 개미들 빚투는 줄었다…주식계좌에 쌓인 ‘90조 실탄’",
-          "src": "데일리25",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NZHBIbzhWSWlkM0R0ZlF2bzByT0J4VWhHOWRMT1E3VW52XzBSWlhvQzdERWQ5VDVVWWFVSkRuTWlTOXZWVHRZdS1VUklMdjJhYi1GZ1lKSnpqUi1LRnhpWjVuMmZxMnh6aGJiVQ?oc=5",
-          "time": "12/05 01:05"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "국내 증시 5%대 급락 마감…코스피·코스닥 동시 매도 사이드카",
-          "src": "프리진경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSFM2bVBqOWtUU1RhTmdFczlldUF0Ukdac0VsNHpmMUNjQU5yU0pPa1pmRWJpY28wcEdldXNaZzRMMEFGNHRtRDhCazZoRjU4OThzQ2E5SWRNQ3dqZnJMQk9VdzRZeU1yZjZIQg?oc=5",
-          "time": "12/04 16:06"
+          "t": "코스피보다 더 뜨겁다는 인도 증시…AI 없는 국가라서?",
+          "src": "더구루",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5",
+          "time": "12/05 00:00"
         },
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "코스피 돌연 주르륵, 5400 깨졌다...'오픈AI 매출부진' 외인 순매도",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN1lKN1g3TVpKcXFyLVZLdlc4UmFDNHl0UUpXb08yU1RwWTJBVmdDUERZbmtJUzhpWldyaHh0MXZuWU1qaDhPMHllcGFlYjE3WTNnTzRHZ1E3a0kwbHZjTnA0cW9hVS0w0gFuQVVfeXFMUFVidm5mbm8wUFBpZ0hlZEhhc3dKc1FMSmdKbHNTWHRyMHFMVDJsVnZYZXZIbDBNRVpTMm1fcEhrNGQ3VU5BOTFpWEtTd21NN25OTVRIUURWbWdQYWVtcWlQb2ZsYVUxU0N6R0F4TWc?oc=5",
-          "time": "12/04 12:50"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피 7거래일 연속 상승…'공포지수' 하락에 증시 안정 기대",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13aVBaa3dhdFR2RHg5SEI5MUQ4RU5tbnhsOHU2bHRwczNQQ1lELW9fa3NydTJmY0VRN1ZqSW1LdDhUczdNdVFMNHl6WFc5bWV4MElXdVdRZFhqWjZTQXFwZ3pVMVNLN3BfclZKSGtadXbSAXRBVV95cUxQYUZ1a1REMkltQ28yU1UyZU5NbEEtMEp5cHFnYkJ5RVJlbThSNFFMVFJZWXRNMERGZHRxWE55QzZINWttNjRBbHV2SXROSU1jVTJJSjRYZWNncDJrOXlUTkZwUVpMM3lXRFhWajRpclVlb25XdA?oc=5",
-          "time": "12/04 11:50"
+          "t": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓",
+          "src": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wSnRMMDV0ay11cXdOazhFZ3Z4M1BxRnFpQzB2aUEwOGJMRzFjeHY0NGxVX1JnNGZJbVhtcmx5dDNhRnJOU0x6Q1JHNTVhZW16WHdMUWxDMGFHVkZu?oc=5",
+          "time": "12/04 16:01"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5518.27,
-          "pct": 3.17
+          "value": 5241.55,
+          "pct": -5.01
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 756.13,
-          "pct": 3.27
+          "value": 711.39,
+          "pct": -5.92
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1317.45,
-          "pct": -0.61
+          "value": 1316.39,
+          "pct": -0.69
         }
       ]
     },
     "us": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "연준",
+          "t": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+          "time": "12/05 08:33"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street to launch all-night share trading",
+          "src": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kZjlTRkU3NXlUTWhQTHF4ald1ZXJHSUVnX3g0SmdMWmF1ZlNoNHAzSWRoYTlWUHVhRDJrMDNDcmktZTFBM2tLbXJYdURWejZyV2huMzNmeDhpLUU?oc=5",
+          "time": "12/04 22:26"
+        },
         {
           "cat": "macro",
           "catn": "시황",
@@ -101,34 +117,18 @@
         },
         {
           "cat": "macro",
-          "catn": "연준",
-          "t": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-          "time": "12/04 19:02"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise",
-          "src": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOU9URjUtUXNlcVc2TUJYWXgzeEl0U0FzY1lFRFc2TlNxRm1sMUJ6TFZRWWRudmVBTVBSRTVLTVB4Z05sT3J2VFhJc2FpYWNmbmVMb3FnNk44ODdnNjBpVUsyUXNMS2tfWVpXTVZDdmlqM0c1Um1EVHhtZlpodUl2bWFpYkNZdXZ3LUp6S1UxcHNwZmNSYmZiUEhLX0ZNWENCbk5zd2ZWVjl5c2kzUnRrRzRVUThTUEVVcFNQLXVVOVRWTGtiN2ZkLUQzdTdpcE5kbVhfSzE4TS1Wci1kakR2WGRseERjOU1aVkdybWNiZS1uN2dNdnVF?oc=5",
-          "time": "12/05 04:00"
-        },
-        {
-          "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street to launch all-night share trading",
-          "src": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kZjlTRkU3NXlUTWhQTHF4ald1ZXJHSUVnX3g0SmdMWmF1ZlNoNHAzSWRoYTlWUHVhRDJrMDNDcmktZTFBM2tLbXJYdURWejZyV2huMzNmeDhpLUU?oc=5",
-          "time": "12/04 22:26"
+          "t": "Stock Insomnia: What Investors Need To Know As Big Exchanges Launch 23-Hour Trading",
+          "src": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTjh1OFlpUC1feG8xeUdwcFlaZ0VjT18tVnZTc2Z0RVJsYTJPUnlIeUJoSG5EQ09KbFJVSWRHT09vZDV0elV0MWJBczBNaUlzN0ZEaktZeHFXeTVBeFBaNER4YUhaQ1JCV0UwU1g4S2NtbEY1cUZGN0RGbFZNRE9RWEpNZWE2Tm51cmc?oc=5",
+          "time": "12/05 04:40"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7297.05,
+          "value": 7297.07,
           "pct": -1.47
         },
         {
