@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:24:10Z",
+  "updated": "2026-12-05T20:45:38Z",
   "markets": {
     "kr": {
       "news": [
@@ -8,48 +8,48 @@
           "catn": "시황",
           "t": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
           "src": "에너지경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SZzRmQXpCaGxtSm55SDdJcDgwWlQ1YWtub3FyX1c3Wm1aTC1STllXOFgtOVEyNU9aWGRPNnJWaXpCRkZVX2JsWTRwZE5TQURQU2ZZRTNWNlNrN1FVZ1NmbnJBOA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQkhnalNyUkV0OWZGdlpDanFxc2VLMkQ0bjFTeDI1Vy1aUzFGblVGcFZCd0drRGlfb1FUQmQwXzBvb09tT2lYNEdjTV9HQnBSRC1feWtDbGRSUjg?oc=5",
           "time": "12/05 12:21"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "혼란스러운 '롤러 코스피', 프로 포커 플레이어라면 어떻게 살아남을까[인치범의 주식투자 부트캠프]",
-          "src": "파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MSFRFUzA0aDQ5aS1Obm1WSEU1amJsaVJjcEtkRHV0ODZmVy0zYmI3SU9jRVlwLUhyQkp2b3cxYVJ2Tk9ZeTI2V3d1czRmQ1VZUDk4UkF5UjJWdw?oc=5",
-          "time": "12/05 09:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "LG에너지솔루션(373220)",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2RPcmdvaElobHloNHJQUEZvYm1XeEExZUxHeXJ0Q0Z2UmlJYWRHWFhFWmNERlUtYWs0QVJqa09CQ0JMMTh4bzZnUzhkTEM4WFhDdkVtUWdrbVNzRGVfa1g5Y3N4SUlLbjduZWpDMHkwNExXSDNsWnByY1lQSGFnRUJoUFdPTWNXamlPOFBSOFI5Qzd1dWZF?oc=5",
-          "time": "12/05 00:06"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "증시 반등에 투자자예탁금 90조원 회복…증가세 지속은 불투명",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRV0hsRl96TnJZRDF0cVN0Tk13STBKWm84MUtYSWt1bUtlaDUyY1g5d2wxRjVUZzBPR0I5U29EMjZmZVlrWXVSMlczSmRBR1RMeXFVSHZReVhSSnhCVDFLbHRBQk9KRXFVcno5RHc3RjPSAXRBVV95cUxNRVBENUlPM1YwTWVMaDR0WXREUHpGeXFadGFpeTZkRUpQX0xkOTNpV29JUjBXNWhRMGxlZjJxZFRodldEcUZGTUNocUtOYzNKMUtIU0d4ZlRleXU5aG1veHpkSkRaOTI5Uk9xTUhuZnZEZnFiTQ?oc=5",
-          "time": "12/05 10:42"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피보다 더 뜨겁다는 인도 증시…AI 없는 국가라서?",
-          "src": "더구루",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5",
-          "time": "12/05 00:00"
         },
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "[마감시황] 외국인 1.3조 팔자에 코스피 5% 급락…코스닥도 6%↓",
-          "src": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wSnRMMDV0ay11cXdOazhFZ3Z4M1BxRnFpQzB2aUEwOGJMRzFjeHY0NGxVX1JnNGZJbVhtcmx5dDNhRnJOU0x6Q1JHNTVhZW16WHdMUWxDMGFHVkZu?oc=5",
-          "time": "12/04 16:01"
+          "t": "외국인 돌아왔다고 안심 못 한다…코스피 반등 떠받치는 '한시적 자금'",
+          "src": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwUVZPd3dROEtnMmttaTNxQVc4MnVuckctQ2dIcEdENXNLUF9ZNHdhWGZ5a2RKak9fZEdISHl0dWtXbE5kWENLUHlRMGNyTl85RG5JRFNvX2FUd0pKWVhSeg?oc=5",
+          "time": "12/06 00:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[증시 UP&DOWN] 5240선 밀린 코스피, 증안펀드·저가 매수에 반등 모색",
+          "src": "포인트데일리",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nQmFVN3hQOFdRaEY2anl0aGNzcF8tV0ZlQ3ZSTnpMSzIyazBDYWhvTkhXMDhianVJcTN3bW5OU1BRTXZlSm04YlctR3A3VTEyTGd6VUw5b25WNW83eF95SHZQcHBsQnQ1bXAyNW9mNjnSAXRBVV95cUxPQkF1SkFrOVR0YkxwX0hnODdaekhLVVVIZUlNalhMUWJvLUw4bnJfclVpV3k0aFBNWFpVTHhycDVHMjV0QnB2SmtrSEtkRVk0MDNzMTBIeXI1MTJsNnJSTzNveXpTS0VWc19aUVFGLW9SZlRzbA?oc=5",
+          "time": "12/06 04:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피 괜찮을까?....美증시, 하루 23시간 거래 시대 열린다",
+          "src": "한경매거진",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOcXFlRU8xMHJkVmlNRS1IRnpPSnlmckctRFBid0xVaU9KWEY4eXdsQlFrWURmcW9Md1RhVEtkWHc1Ym00VzEtSDMyNHFzNldPMENqdmZwZ3pSZk1pUE1Hb0JmN1VvMDFUZnVaTA?oc=5",
+          "time": "12/05 13:35"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[12월 첫째 주 세계경제동향 브리핑] 코스피 5,200선 회복…비트코인은 18.89% 폭락",
+          "src": "기호일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xWTlqTDh4MzN0Vjh3cGVvWmZENTJ5TGRtZnRPcUJOLWlpVThYTEVSR0tNUTVSUC1NZ0x1Y3Jzbl9vNUtmc0hxQVZjUHk4MUlqR21aRDdpYndPa3hpOGdneUdlQ2dPYTJOci1oaXNINA?oc=5",
+          "time": "12/05 12:08"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "AI 성장론 '급제동'.. 코스피·뉴욕증시 동반 급락, 비트코인 폭락 > 뉴스",
+          "src": "지데일리",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zYUNyT09wSkRsN19KMklfNmVjQ3paUVpJdVpLWnhRRzZrRmROX1RXMUZmQzI0T1QxS2xvRDU2T3I5eU5lSDl5M1NGM2VkUERFNGxxYndRTHBnNHpGMmFYTG9VUGJaVURJZHROOA?oc=5",
+          "time": "12/05 20:58"
         }
       ],
       "indices": [
@@ -68,60 +68,60 @@
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1316.39,
-          "pct": -0.69
+          "value": 1322.7,
+          "pct": 0.48
         }
       ]
     },
     "us": {
       "news": [
         {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5",
+          "time": "12/05 06:33"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Warren Buffett Delivered a Final Warning to Wall Street in 2026. Here’s What Investors Should Do Next.",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOVpBNzA0ZE9BYmhoY2JsbGdIbGJCU016d3ROSUxXUm4tTFpSMnFaVjl4dGpfVEo3NWhEY1Y2QmFvT29JNVBNNU40RG9xUVNLbU1GRnIxQ1RLR0x2VW1SZzc4M0stTGdVUmNyR1ZDem5oRWF1Q3ZnNzFEakxJT0ZDZ1hPazU3SmVtYlIxOEZQVlRJSjhDaGVvWGRPV01ka280YzBPN2dn?oc=5",
+          "time": "12/05 18:22"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "DrJaguar8 | DAILY MARKET INTELLIGENCE: Wall Street Bleeds. Microcap Momentum Refuses to Die - Friday, December 4, 2026",
+          "src": "Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVHlNYWVnWWdkc0daMUxjNkNqb2J1UXB4alhWVVU1d2FhTkdaREY1SDRDUy1RRzE3VWNuSUU0ellidGoyWDBKNUFjOGVFUnB6NTQtME5vZlZfdmNLdHJMRXVGMld3MXhOdFh5ckNteU5iWXI1YlpGZ0FRSktOU3JOallYcFQ4YTVCMEdJcjhrVWpHRklPVlM2cXRReE5FZlFwM0Nuam9YQTJ6X2VRODlhVGxWOW5rR2xscVVla1JXenNlYkVzOThqMXJWZElLUE0?oc=5",
+          "time": "12/05 11:49"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "23/5 stock markets: Nasdaq, NYSE rolling out expanded overnight trading hours",
+          "src": "The Star Democrat",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQ2QxX0dENTdadkROcHZyRmJBei1ZVzRldkFEbnJPUXFBeW1WS1NwLXJMRnBqNHYxYTJjTWRtenR2VVc0TnY5N05Ca0tzRW5lQ2o1Znh5VkVrTDRBbThHT0FYUmk1LVVlV0FpUnR2STQ3QW9MOGdQUHI2MnliWW1IWVVFaEtDdC1aQTg2VC1mSzlPZHl6UlJuZ3oybHVlNkZpRV9haHNvY1Rvd1I4REZzQU8zQnJ6S0FNSGlucEh5X3Y5M1lTUTRWbG5IRi0wMnpoYWtCLTN4Q09XT0gxcmVkeWhmLV9pMmlITGFtSTFPcFBVb25uYWc?oc=5",
+          "time": "12/05 17:30"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise",
+          "src": "Anchorage Daily News",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHBzQm8tUHF2RHgybVNqbGRiZTRESENCaXlyMk10Q1BrTjZ0TzZQMjFVeUgxYUpKNDZfZmprM3pxS1JvYnBGZkg1SWtWZXc5OHJrS0wxLVlYdHpUbkZ2cnJmczJFQzJXZ2w4blFyT2t4OTlPVngzT3NNeFlwQXByOE9rRlRSMVZleTdIMVFHSlBHNHZqaW9tU25scFNqYjNJb3ZtN3BJLVZUdC1XYks2SExfQzBKNnl5Smc?oc=5",
+          "time": "12/05 18:21"
+        },
+        {
           "cat": "macro",
           "catn": "연준",
-          "t": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-          "time": "12/05 08:33"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street to launch all-night share trading",
-          "src": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kZjlTRkU3NXlUTWhQTHF4ald1ZXJHSUVnX3g0SmdMWmF1ZlNoNHAzSWRoYTlWUHVhRDJrMDNDcmktZTFBM2tLbXJYdURWejZyV2huMzNmeDhpLUU?oc=5",
-          "time": "12/04 22:26"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Watch Wall Street Is Preparing for a Stock Market That Never Sleeps",
-          "src": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVzJHOXJza3lJVWF5RDBra21MS2EzTnlZdTRjNVZ4dXZsajVXbVNGMjZxMXlpWmxBR2tKa1dKaEZWRXR0R2NhYm1zS2tCaDhOcWd5dkNoZzF5Yld0Rl8tUk53b25DZlNjLW5wYjVUc0JMc0V5SFVINVN4UHg3MWk1RzNybmxsRy15aUgzQVJKUWxrbmJZLUxSVkxZZHRISkFFUmFoTFpIN2lwVFI0b1JB?oc=5",
-          "time": "12/05 03:33"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUF9oa0xtcGdhMHB5Wk1ZVEExYS0tdG4zNkZqNVFvZXZIZnNnZkt0dm5UaFpLcEJHTEUxM0s4RzFSWXREaHJWN2dXTDV4OWZxRndyQ0dFYkl2VUk1LURWeFBXUmpjY0djVTRuQUNHZFJMRjN3R0N2UVJjWk84N180TC1hS0JDNFdrbmVrdWpvWDlfT3A5QUE?oc=5",
-          "time": "12/04 23:03"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "JPMorgan Just Warned Wall Street Not to Confuse a Stock Market Bounce With a Recovery. 100 Years of History Suggests It Has a Point.",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVnVzNFljUUNPdFVHTDYzcGlzemdkd2gyZ21qVnk2RklFOVRzejU5emJHRW1qVDdEcUlmR2JrVmVtbnRoSkxwa2paSURtai10Y1FaNjdHQnk3NmYtSTl3SHR3VkhhYmhPOHZiMXczUzhQLTZmdmhOdjNqN0d0TDdyNEhwZGxUOUFCWU9RdXlrcF9EYV8td1RDN1E4enlGWllpQklNaUVzZWRVNEUtRXFXODkyMHhYT3Z2MEVIUjhTX2JiV0hFcG9jd3o1ZjhIYkFsMEtwNUc0dkRXYkhQd0RPZHdpd3ZpVzRPWV9fNzMyeVQyT3puTllSWTJsMWtBYU1MZUkzUQ?oc=5",
-          "time": "12/05 03:03"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Stock Insomnia: What Investors Need To Know As Big Exchanges Launch 23-Hour Trading",
-          "src": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTjh1OFlpUC1feG8xeUdwcFlaZ0VjT18tVnZTc2Z0RVJsYTJPUnlIeUJoSG5EQ09KbFJVSWRHT09vZDV0elV0MWJBczBNaUlzN0ZEaktZeHFXeTVBeFBaNER4YUhaQ1JCV0UwU1g4S2NtbEY1cUZGN0RGbFZNRE9RWEpNZWE2Tm51cmc?oc=5",
-          "time": "12/05 04:40"
+          "t": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+          "src": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcnRlTUNNYmpULXFCYjJuLUpkVFJra1RtSDc3NlpoamVGZE5kcDg1ZkQyNF9jM0ZSUnVsOWQ2QjAyS1ZmYTNjaFl3bS1fT3VEcDA3MWpJanRJSC1kWVpLaVVTaXRGRTdqaHlmNVpQVUx6SkNRZDBFTTFWMnJmcHMwZGhkXzBmc2wwZi0zdFFlU3MxaXlCbVBnYTZISlpLVXJPX2xLdHcxZEFRaXFXMC1wSGV6SXdwekg2R0E?oc=5",
+          "time": "12/05 21:30"
         }
       ],
       "indices": [
