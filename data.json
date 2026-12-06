@@ -1,57 +1,8 @@
 {
-  "updated": "2026-12-06T03:00:55Z",
+  "updated": "2026-12-06T20:46:17Z",
   "markets": {
     "kr": {
-      "news": [
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피 ‘5천피’ 회복에도 공매도 잔고 급증…증시 경계감 여전",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wdkhmdHZlZkFHWXEwSVloSEYxbm96ZTdRQ0w1RFZSQWcyMnh1bzBjSTJOaUNJZXk1a2pzcXBHb1VUbVdYeUJOdjhuSXBIU2pJUGNKOTYzLVgtX0pONVRQY2VsNExuRW9HN2ZmRHdHUHPSAXRBVV95cUxOYVhiQU9oMzVDZUQ3bDZJM0lfTXJ5NVN4VHZWekp2VkxlUnBYWnFpYVY1YnFfQ05OMGxJM3c4U0lyRUVaWndTVzdnbFBnY0RDVE5PU3dDaG8xeDJJdm9ZRjZvTzJFU1V0aVQ1a0F2LW1YNDRDdA?oc=5",
-          "time": "12/06 10:57"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "낮밤 안 가리고 미국 주식 산다…코스피 약세장 자금 이탈 우려",
-          "src": "뉴스1",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aYU8yQlh4WmUtNFVPZDB0TXpWM3JCQkpBczhGTERMQmtZTHZiLS02S3FUOHY0RHJ4OUVUc29tUy1UalNEMWs3M2h5WkQ0ZTVuUjFHNUgyZEJ5Ym96a3dv?oc=5",
-          "time": "12/06 06:00"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피 급락에 美 자산으로…개인투자자 33조원 순매수",
-          "src": "서울경제TV",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQSHczNDR6dTR0VTJNZS0wUDlmdHV0SUpaRnM0ZHk3R2dIckhDMmdaRWtjdzhDbFg3VDB4NHhJSGd6WVIzYlJ2YklTWkwxbTV4N3VlZEZ2VWJXcXpwUXhacUV6RlM?oc=5",
-          "time": "12/06 09:31"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "\"서학개미 환호?\" 美 주식 24시간 거래한다…코스피 자금이탈 커질까",
-          "src": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMWhWQVFUMDdRMm1wV2xvdzhxWHJzNHBQVko4OUNrb1JYeEhHYl9TSFZ1ZTF5RXA4b0hVOFlTTS1MN2pKY2xBU0haYzJnZTNNZU9YRmlvV2pFdGFxaWtHb9IBeEFVX3lxTE4tNnF2QkttNzdRT1JWR3VTbkY0RUlVLVlIV0tvMW5LV01fRFV2Slhyem1id0JJaDlid0JsS0phMkpPQ3cwYzJSMDhFUzk1azgwcnBBYWV1WlFHYkpDenFwNmdEVFk2Z2phVzZyQ0cySmM3ZHZKeEloNQ?oc=5",
-          "time": "12/06 07:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIS2tTeFFkaGJKeWVYbkk5cldFdG1sLWVwdzVSeFQ1enZSRGhJXzZhazJ4MEs1T2J4ZURPVWpScnFwN2x1d0RPNlBuLUF3c1hXREE?oc=5",
-          "time": "12/06 06:00"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피 장중 문 여는 나스닥…국내 증시 수급 시험대",
-          "src": "메트로신문",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOU1duRlpob3VzVUlna3h5QWRjb1UtRFhCTUs4NHJ3cTFlNUV5SUphdHEzNWRsYkRHRENnNnFRMWhDUHR5OHV3clJySmloLV83czBaNm05TmJ6aDJYWWF1cw?oc=5",
-          "time": "12/06 07:12"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "코스피",
@@ -68,8 +19,8 @@
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1322.7,
-          "pct": 0.48
+          "value": 1318.08,
+          "pct": 0.13
         }
       ]
     },
@@ -78,50 +29,50 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December.",
-          "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaTJKWXNTeFBtQWlXV1ZqM25XcVZtV2tNWDhjUDJjZWJtWDB6UEdkdXc2Y2VmS29Scko1UDItREVOUWszaHd4ZnNMTlZ1RjQ5X2tPeXVZU01KcE93LUR3ckowd25pYlJFaU1ORUNKRzNib0o1U0h0cnpTM3NfQW9hY0NCa3Bqc2R0eHRDV2Z3YjlpSHhVX1dKVnRDVG1rUWprVlp6bVRNOVhCbDdfbllVRDRPdGZoUEJJcDd4bDVWdnN2NlNmZTJYWHR3aGRjVTBLMGljb3BVZGZSVVBkRFlnNzY5QUNYUHdzdkN2aw?oc=5",
-          "time": "12/06 08:30"
+          "t": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+          "src": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5",
+          "time": "12/07 03:35"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+          "src": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON1RGWjlYa18zV05Jcllha1VmM2hqYmtqWVZ0TnFWUWVSQXlMb05Fd1lQTWtqQWN1WGZNRkMwV1k5TUdDYW9iVS1uNXlmdXROUTV0SWZqSkFtend4bXQzU0M1UlJjRVJEYk1KWUlYS0RvVGx2dXdpcW1GdjhIekZpWUZpaE9hcmVDaTYtYWM4TQ?oc=5",
+          "time": "12/06 19:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street's 2027 outlook for the stock market 🔭",
+          "src": "TKer by Sam Ro",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FTk5sWGJXenJIZHFQVHV6TTRwejFCZTZEcVZjeGtmYUY3M2tRaEllMHJwSUc1cWVZb1F2YjUtbExRN3FHQTlyYklHbnZXRzlLdkxYSkRHeDhleDJLZXJNZExFSHpHM2I3dEMw?oc=5",
+          "time": "12/06 22:34"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Stock Exchanges Will Be Open All Night. Traders Plan to Wait Until Morning.",
+          "src": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHlHVVhReFQ0TEN2TlFHUHRzN1dzUzZNMUk4NkNxdTQweUZZY3NCLXpSSGZEczNYcHlxVDg1NThxdHd5clVQUVRTNVowOXlnNnpHTHpuV3FRVXpHQm43RDNLWkd3NzExdmozT092OVM3OThndGlOTFlxYWVQblVtTV9DMzN3bGdLSUFBUGM0dklfbklfSkkzWEpVWmNkVkVEdUdEU3pFeXBhTnJXenpLTUh3NjEyYm1k?oc=5",
+          "time": "12/06 19:30"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "It's called '23/5' — and it marks a big change for stocks in the US",
+          "src": "NPR",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdEZxQU5jeXNzVWJSZmktZ2tLejNKaEhJYUdMcG1mWU9USll5akQ3OHFURVdUcE1FNmhvLWlVQ2hSbFlIMFVleWF1UllpclB1dndldFRQRWVMbHdERXB1OUxPN2FZMk5wcGk0MVpaN0I1Z3M0d0xrdlNuNUl3cGxYTHA0ZE56c3ctVGs2M01ORWMzLUowWXBYSFI4aXA?oc=5",
+          "time": "12/06 19:00"
         },
         {
           "cat": "macro",
           "catn": "연준",
-          "t": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
-          "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5",
-          "time": "12/06 10:54"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "What 23-Hour Trading on Wall Street Means for Investors in Asia",
-          "src": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2RnYWdCdzFBLVllWE91LXZBcnlWTFA2SEFwTTFycUFUcktUZ3J4N0VSYmZndXAxY1hDSFJPekNuN0NzNTBCVFdaTFlQeXBuN1RLdm1PblEwdldEVU9nVW9iUjZYUVhTaVhINEY5c3p4NWhtVHdOQUV5bGpfTkd3bGtTTWktUDFGQURrRTZCNU9mR1hucnpsR0kxUExGeUpwb3NYWUFCTmhuTW9FZ3EybXJXNjBObXhuT1U4?oc=5",
-          "time": "12/06 10:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
+          "t": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
           "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT1BDa0VTYlhvQXRQeW9TY2ZVTXA5U2V1TWFZUmlUUVFhYWU5TjFLOEt5OTJ2MG5XcGdNMlpVTVhrUGxOa2hEYWExZ1V2ZFVzbFdPVEIyT0YxQXBOWXNPVDNNME5NT2YxSzZxaTFpYjgtUTg0MFRiQ0t1MnVUbUc2U2V6cXZEN1gxTXpuTkw0RQ?oc=5",
-          "time": "12/06 08:33"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDZGZLbWxReFVjRXdQZnRKa0wzR3dHa3VqYXF5NENkUFlBd1pyXzZFUWdoelJPdkkxejZncjRzSkF2aV9mZHcwbDFNSlZhUlE?oc=5",
-          "time": "12/06 09:25"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "AI stocks fall, wiping out Wall Street gains - The Arkansas Democrat-Gazette",
-          "src": "The Arkansas Democrat-Gazette",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkU4ZUtQdEVOUnNSN3Zhc2Q0RUpuUVpkRGtiOUYwNnB2bUR4Q1VMdEdrVFBBY3NrMGV5Y2NPYmQwZWUwNElldGd2TXFpQXk3dDRsc3BVUlJKd1FKaHR6YjdTNVlrckFrdnU1bFVzS0FWMW9PMGhaWndzYVcxTFo1Zkx6QXBadGhoeUM2UlBRZTdEY0ZLTVdv?oc=5",
-          "time": "12/05 16:47"
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWEdpTXV2UGM3dmRDNUZoQTVBUHU4TWRjU04xNW15ZkpOZ0pROWQtcmUtYV9hN2ZvWGVSdEluRzVDSmJNRVVSX0xFQnFSaUFhR2swWGNrd3dIcFRBM1NVMmtnc1pwVklUUENhQTl0amRFYnA3cXFmTDFRalJLVDJ3Y092SVFYYlQ3S2ZDR0JWeFR4bEs1TlJlS29pYzlpelZBS2NqeHpXWk5XNGN4V2JJRG5BNXEyaTJEMWNyR1oxM1FlM1lSZThvVDBRaXd1QQ?oc=5",
+          "time": "12/07 04:01"
         }
       ],
       "indices": [
