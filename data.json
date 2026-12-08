@@ -1,74 +1,74 @@
 {
-  "updated": "2026-12-07T03:03:25Z",
+  "updated": "2026-12-08T02:24:42Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "오픈AI發 충격에도 코스피 장초반 강세",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JYU5STmJrNS1STnA3V2FGYlFkTVVTR244aHRTRnUzZWcxcXZIbUMwSVc5bThwY29qQjdNcmlGT0p5dDZxWFExcXdVU2kwTV8zVGEwdHZkZ3p4NGp6bXpmVWluS21XS2di0gFuQVVfeXFMTWgyWWprNE9NcGhpYjVqMGJ0Tm5fa0VPVWY3cGg0YUZJY2g1dVB5Q1BtZmJzUU53NTdQTUtvelhBU1pfYkp5UkJFU3pfTEFUdy1PSlplejJOVlRQNjdGOENKV1RCSlJOODJ3S1pUV0E?oc=5",
-          "time": "12/07 09:35"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피, 장중 반등에 5,300선 탈환 시도…외국인 매도세 지속",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DR3NjUWVrckVxWTlLb20tdm91MmxRenJaaEJxdWpxdWFZcGR0WnMzajVOUTlxZmVOTEh5RDY1NXpxaXJicHVMRUFyUG5ZWVlmZFRJVXVnR0tpdzNrZUhSRkFnM2pRQXN1NGdmRjA5NE_SAXRBVV95cUxQR09KWXlxODVfZTB3ZHRJZzdCRVMxNUN5VTZsRy1rbzF0MXdNQ1FsbEFxV0FPc3otSG5VeWtYbENYNnVsTDJLX09rSVBlbHJ6Mm03bl9MWkU4MV9XLWtoM0hjV3huMzhjZnpTdXQwTVNjaTY3UA?oc=5",
-          "time": "12/07 11:29"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피 7월 폭락 맞힌 남자 “내년 이 신호 뜨면 탈출해라”",
-          "src": "중앙일보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lVVFoWlZtY2NTRWV0UU9pcnNUWE92M3dTUGJxQ3JNSFBLWUVTSXczT1AyZGpWcmszcjRaRnc3UlQtd2VxYjExS3Z1V1NTaHZDYUNoMk9R?oc=5",
-          "time": "12/07 11:45"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피, 장 초반 강보합…외인은 매도 우위",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10dGZUeFVYVURwUXVxLVpsU01MLXR3RkVNTU9ZODhEeE9teXIzYlM4a3ItT3BWVHBBelhBTFNPTXhySjJScEdibWpyRWVOb1phTHg4ai1uWU9wV25qbkdYSFQ0NnNMdnFxbnZTVzZjSlg?oc=5",
-          "time": "12/07 09:33"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[개장 시황] 코스피 상승 출발 후 1%대 하락 전환…\"보안주 상한가, 진에어 급등\"",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43ZWZXLVQxNFV2ZnpsSjJEcng3M1JYQ0hXVjZGUXB6RWxZeXBMNzBVVUFnaFp1ODBGckxXS1lOU1JrYlU1V1NsVzNwQUpKZG5mc0Q5WjQ2dk1Bdw?oc=5",
-          "time": "12/07 09:51"
+          "t": "주식 투자자들 \"연말까지 코스피 4.2% 오를 것\"",
+          "src": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiRXNqa2ZsNTc0UEloSjhSZVE0dkFEYWRDY2YzWHVYcnNnaGJJUnppQk0yMlRFSnpRZnlOVzMtZXpjRnplMGxlVTZLSzNrc3hNMWtRb0NzckxLUQ?oc=5",
+          "time": "12/08 09:42"
         },
         {
           "cat": "sector",
           "catn": "업종",
-          "t": "코스피 반등 기대…외인, 반도체 매수 다시 나설까?",
-          "src": "스트레이트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3UzR0TmlENzMxZ2pYaUFwRGF5WW5qVC1pdkZtRTJkTUpaVVNvMnpiZWw1US1MU2p1dFFaamlDYXUyUktoZzAtaTV3QlZzaFJ3SkZRa2JvWGtaakFnZUJFRFRqaFNCd2oxc0ttYlhiUWFCZlRGMllr0gF3QVVfeXFMUDdTNHROaUQ3MzFnalhpQXBEYXlZbmpULWl2Rm1FMmRNSlpVU28yemJlbDVRLUxTanV0UVpqaUNhdTJSS2hnMC1pNXdCVnNoUndKRlFrYm9Ya1pqQWdlQkVEVGpoU0J3ajFzS21iWGJRYUJmVEYyWWs?oc=5",
-          "time": "12/07 08:39"
+          "t": "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나",
+          "src": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iVTROWThhSVQwbHdXZnpYd2FUNUZmYXlTUk9JTktYSHdBTDNab2JQUURhSWV5LUwxR1QtUkZ0WHNjT2ZfeVN6d0E5TExJMm1CSHZwQXROZU93czIwOHNwTmo3OXEySVFC0gFuQVVfeXFMTjZlcE5QMTZaeW1JaW91UzRkaFZmNHBSNFJVelZuS1RDenRfaFlLOWNDbGhWd05HY0ZwWmhvdERWbVBIUDhNalhkNUR3cjlud0ZDMmZ6NVhFMGlLYzVSRjYxTkRkOGMyd2dsV1lZT0E?oc=5",
+          "time": "12/08 08:44"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피, 1%대 하락해 5100선으로 밀려…삼전닉스 약세",
+          "src": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBObnoteHhuVm9SMGdOWkhHLTdvRmgteXk1aTEwWjkyUGxlRWJpOWFVYkdkeHg0WkozNkE1QWRhamNkUVdPaGlZajJkdm8tZmRQUTJRaGV6OTktUQ?oc=5",
+          "time": "12/08 09:13"
+        },
+        {
+          "cat": "sector",
+          "catn": "업종",
+          "t": "“반도체만으론 어렵다”…다올투자증권, 내년 코스피 상단 6850 제시",
+          "src": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWHJLSjQ2ck11XzFsWUp0RmVoNW5rSGgwWURpbXZpR3lrQlBtREZHSGJ6OU9TRENsRmlNSlgyV1JtNmoyQi11c0RoanpSMG1OUXJOWHFHT1gwQ1NNbEVOUHpna2I?oc=5",
+          "time": "12/08 11:14"
+        },
+        {
+          "cat": "sector",
+          "catn": "업종",
+          "t": "코스피, 미국발 AI 쇼크에 1.4% 하락 출발…반도체주 줄줄이 약세",
+          "src": "강원도민일보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qRm1LLUxyTWR4Zjg3eW9IOVp1MWJEeDE2VzdUWHVRanBLR2dRa1lLWmwxbXUwVEJ3RWZIQlBaZXNyUmJEUkxaOFRTZHVoa0VBb1dsMlJJMTg0MFpEMHhuTDZLc29KTVk?oc=5",
+          "time": "12/08 09:45"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“롤러코스피 장세에... 기금형 퇴직연금이 안전판 역할해야”",
+          "src": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QaUhIYmtVSUM1cFVVQUt3TkxBZlpCVGlUbmUzNlFRSkRxLVBwYmg0cFNsNi1yNi1PZTk2OXpkUmFzRGlKMC1UOWZYemhrUlFDRkHSAVNBVV95cUxPNE4xS1FmUUdRM2JHMG11NDJRVFZVSTkyOW1CS2tfaXpxRzMzNVN2ZERBUDNfY284UnJ2Ty1QcVdjXzBmaVRVU0NmTDhrc1hqSVdKZw?oc=5",
+          "time": "12/08 07:30"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5246.76,
-          "pct": 0.1
+          "value": 5241.36,
+          "pct": 0.33
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 708.56,
-          "pct": -0.4
+          "value": 707.11,
+          "pct": -0.02
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1315.89,
+          "value": 1315.44,
           "pct": -0.04
         }
       ]
@@ -78,10 +78,10 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
-          "src": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5",
-          "time": "12/07 03:35"
+          "t": "Wall Street extends the trading day, faces test of overnight liquidity",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmNoYVFYNUZLNExjdkptakF3ZG56TTdFN0Rkck8wY2JqVENNZF9GSnZvdEw4UmtKQmc0NDlVWkNwN1Z6X01wb2h2MmJMdGx5bXh3WFVUbmVEN2M4empIQkNFSi1fSG51U053eHdfOGlzT0NGMFpJWWdaZFVqcFdmalAtRHVKOTE2azJFMzBFU1VLTGJoeDlaSWpOckxWOU1G?oc=5",
+          "time": "12/08 08:33"
         },
         {
           "cat": "macro",
@@ -89,59 +89,59 @@
           "t": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
           "src": "The New York Times",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON1RGWjlYa18zV05Jcllha1VmM2hqYmtqWVZ0TnFWUWVSQXlMb05Fd1lQTWtqQWN1WGZNRkMwV1k5TUdDYW9iVS1uNXlmdXROUTV0SWZqSkFtend4bXQzU0M1UlJjRVJEYk1KWUlYS0RvVGx2dXdpcW1GdjhIekZpWUZpaE9hcmVDaTYtYWM4TQ?oc=5",
-          "time": "12/06 19:00"
+          "time": "12/07 18:19"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "US stocks begin 23-hour trading in new era for Wall Street",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
-          "time": "12/07 11:42"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
+          "t": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
           "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNUtDUlhaTWE0WThsbW5LeEpTVW01bVBULTJjUHI3NXh4d1hYb2hxbXJFUXVTZTNIMjA2TXFHV2lEdFhpaDYyX184enQ2N2tqMVVlUHVoNVdZc1EyWEFHS1ZsZ0NNRmo5cjJQWTNEcEQ5XzI5cW40bTJndDAtSzl0UTJnakpEa182T3JFTzk5VC1rTE1yaVpOQzVLc0RSMzB4VlhmY2VhUnAweDJ4QTdHcVQwRQ?oc=5",
-          "time": "12/07 09:18"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFJnVzNhUWdEalotZE85SG9uWlRiNVY0aVJIbV8tcWUzTjJLMFVKLTY4SFJIWGpZc25LRTdHaTlBMTZmdlVvQ1d0WWtreWktWDQwcHhGdkVkU0hZOXZQQVpadzhQOWRLc1BwWUktQi1BbVlfckFORWhMQzBvRlhBVU1fT202OGJIYWdNVjE4eWZYRFhrTTlmcVBxSHpHWWJXVHc?oc=5",
+          "time": "12/08 09:00"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVV3eUZMNjRxRHFhVEMtYlFsM0dpR0hsdHdBbzluRUZCWktueVNTcUdwLVRoZUNYS01obHVkVEtQRXl0TTBCcEFUemY2VGNTUnhFSG9WZWZibmRhTVExMmFDanNaZTNlSUlxeEdES21CdHRKeHV6aFFoOEZuQzRMN1dMN1RhWkN2UDRfZVBUNGNBQ28?oc=5",
+          "time": "12/08 07:32"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street goes 23/5: What US stock market's new trading hours mean for investors",
-          "src": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPXzRZU3VGbktHa2Q1N0V0QzhGblNHSE0xT0hHdmpMelU1QWRjbzRRcXlCTlFpUW5xUHRYYUZITzBvNVNScDFhM0FvVWtzUkVaZ2xSZG9pVm9BVUpjQ2J3U3ZkdU5xZFNoRmJaT0lVSjZZNnFiRDY3Y1pHRnlmLWlYaEpDcDVTOTY4c2F6N3dkMy0wZTVwOVBhVHRwT1FGOXBBa1g2M3hxZU50UFAzRjZUeUc3NVFmN3VPN2hVdllVRWhtXzk0NUJDbG5TSnVmeXJnX051RUkzd3ZuQzFWZUZjOU1QR1doZ3N0cTVvV2F1S0pNSlNHTk9jcnRjQ1BaWGxIY19JTNIBigJBVV95cUxQZm5HOXBUR0Y4VUpZWnlEWF9JWDd4LVh1UlFOakZnb3JIRkpab3dXcWJaWGtWaXlLMEFESHQ4QzdMS21Ka1UyMXMtUENadDBTRWtPOHhLRnJvbFExMHljeEw2VUFCZ0xnaDZnTTlGTVJPcFhMSUdUY0hMYWlKaWJka0VrcFk4RG1HUndNN3NQalROWHVqZ1VERWZqQ1dTem16OGRodW1vVHZCcHlhNGV6eEpQSWl0c291Ni1WQ2I2MlUzUXRwRVUzRmNDc2tZeUFmNE4tUDlzOE9lR2lVOXUzQndtalJ1ak9MVFRqY1BCREJwb01HWG41cWNPNl8xRXFCcDBzdVBKZ2tGdw?oc=5",
-          "time": "12/07 09:13"
+          "t": "Wall Street begins trading 23 hours a day, 5 days a week",
+          "src": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWZ0bWVRX3UxT3AwbWMweWFjQzdYbmVNZVp4WVI0WUZKTnAtNTNNT3ZwMjA0QjdvWEttTUdGclZET0phRkpRVWZVSmtYZU41NGUwTWtZSkZWS0J4bkM0b091QzZ4UGF4UWxXd0lZOEZEb3d2Z0JXc0FiMm1uUXowcnRveUtCLUc2YTcxUTc5NGxDU3dHdDh2cFNST0dRUDlZWWpvZlJn?oc=5",
+          "time": "12/08 02:38"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
-          "src": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0Q2SER1NVB0TGhYeWdsY3Q1c2JYT1dLRVJNczNhUHlaOUphMTJabmpEMHpfN29NX3F3bUtYdE0xVlpibWtnRWxvNTRuTy1oMXVXTEtvdlFieFduVnRva0xDMndWNURHQk5pX0NIZHExemdUZXRSVndsZ3VUbDNmSUo0SFNVUTJMMGJDV1hQYzhOVmlFMFE2UmEzNjZWaF9wcDlGZTB5cVg3WGpsb1hn?oc=5",
-          "time": "12/07 08:00"
+          "t": "New 23-hour-a-day Wall Street trading kicks off",
+          "src": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xYUVQMDZyZGJCelh0ODkzY2RvSnV0OVNiclZmU05CMlRKNnF1NXJiU2tKTVVyQkF3MlpsWTFuRHpIT3pDOVRCcU1xaTI2U3lBdHBWb29ma2pJUEk?oc=5",
+          "time": "12/07 20:56"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7297.07,
-          "pct": -1.47
+          "value": 7222.54,
+          "pct": -1.02
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24186.78,
-          "pct": -2.37
+          "value": 23826.04,
+          "pct": -1.49
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 50760.79,
-          "pct": -0.77
+          "value": 50420.61,
+          "pct": -0.67
         }
       ]
     }
