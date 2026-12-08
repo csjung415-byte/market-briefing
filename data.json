@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-08T02:24:42Z",
+  "updated": "2026-12-08T07:27:03Z",
   "markets": {
     "kr": {
       "news": [
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "[증시-마감] 외국인 1조원 '팔자'에도 코스피 2% 반등…코스닥도 3%↑",
+          "src": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41U3BHSkRoQ3ZlYmx3SmxabkFpb3F6OXFoVi1YbGx1SjhaUTZadHQwMHhzZXhCdlo1S3FrRF9BeW5CS251YWI3ZXptTnJtMl9EcC1sV3ZCa1JhM0tkSjRabU9lNE5vVk82NW81SUczbjY?oc=5",
+          "time": "12/08 15:58"
+        },
         {
           "cat": "macro",
           "catn": "시황",
@@ -12,20 +20,20 @@
           "time": "12/08 09:42"
         },
         {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“9000억원대 자사주 매입이 살렸다”...2.1% 하락 출발 코스피, 2% 상승 마감",
+          "src": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTms1Mkh1YWN4Nk9CM1pzdGhwaWxUeHFVOXpPTEtlY2tiQlQxVGJnUjRibUw2VExUdk8xa1FEQ3E1Sl92RFVmWlRwdkpYdFdvWnVlMnN4SDNJOEcycDdHd09OS1dFMzI3MEdNcXlPSEdvVjRpdlN5YTExdEN2LXJ3UDJCdDhPaFlu0gGcAUFVX3lxTE53aWc4U1hoYUo1Uzg4dTZhU0cteXFMQU1URmtOVExxZ1pTYVpkNGZzeDh4RDhjdUJUaG5OTXowLU5waER4cmdzTTJJcnBXSW5ObTN3WHFDN213M2pfYUptNjQyRGZnc1RyYjB1NWVMSHZ0aXVBeDBkeWs0cWlxZDMwRkpRd3NoMXFTVFJkOWJQT3ZQU25aUlF5MHQ5cA?oc=5",
+          "time": "12/08 15:52"
+        },
+        {
           "cat": "sector",
           "catn": "업종",
           "t": "\"하이닉스 말고 엔비디아 사?\"...낮에도 美증시 거래, 코스피 흔드나",
           "src": "머니투데이",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iVTROWThhSVQwbHdXZnpYd2FUNUZmYXlTUk9JTktYSHdBTDNab2JQUURhSWV5LUwxR1QtUkZ0WHNjT2ZfeVN6d0E5TExJMm1CSHZwQXROZU93czIwOHNwTmo3OXEySVFC0gFuQVVfeXFMTjZlcE5QMTZaeW1JaW91UzRkaFZmNHBSNFJVelZuS1RDenRfaFlLOWNDbGhWd05HY0ZwWmhvdERWbVBIUDhNalhkNUR3cjlud0ZDMmZ6NVhFMGlLYzVSRjYxTkRkOGMyd2dsV1lZT0E?oc=5",
-          "time": "12/08 08:44"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피, 1%대 하락해 5100선으로 밀려…삼전닉스 약세",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBObnoteHhuVm9SMGdOWkhHLTdvRmgteXk1aTEwWjkyUGxlRWJpOWFVYkdkeHg0WkozNkE1QWRhamNkUVdPaGlZajJkdm8tZmRQUTJRaGV6OTktUQ?oc=5",
-          "time": "12/08 09:13"
+          "time": "12/08 11:44"
         },
         {
           "cat": "sector",
@@ -36,40 +44,32 @@
           "time": "12/08 11:14"
         },
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "코스피, 미국발 AI 쇼크에 1.4% 하락 출발…반도체주 줄줄이 약세",
-          "src": "강원도민일보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qRm1LLUxyTWR4Zjg3eW9IOVp1MWJEeDE2VzdUWHVRanBLR2dRa1lLWmwxbXUwVEJ3RWZIQlBaZXNyUmJEUkxaOFRTZHVoa0VBb1dsMlJJMTg0MFpEMHhuTDZLc29KTVk?oc=5",
-          "time": "12/08 09:45"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "“롤러코스피 장세에... 기금형 퇴직연금이 안전판 역할해야”",
-          "src": "서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QaUhIYmtVSUM1cFVVQUt3TkxBZlpCVGlUbmUzNlFRSkRxLVBwYmg0cFNsNi1yNi1PZTk2OXpkUmFzRGlKMC1UOWZYemhrUlFDRkHSAVNBVV95cUxPNE4xS1FmUUdRM2JHMG11NDJRVFZVSTkyOW1CS2tfaXpxRzMzNVN2ZERBUDNfY284UnJ2Ty1QcVdjXzBmaVRVU0NmTDhrc1hqSVdKZw?oc=5",
-          "time": "12/08 07:30"
+          "cat": "flow",
+          "catn": "수급",
+          "t": "한국 주식 무섭게 팔아치우더니…외국인들 6조 쏟아부은 곳",
+          "src": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ydU1NMGplRjNSMDN3cjNQZWFyTEpQdE5BdjNTblBuWG0tYWNUTWhSY3d4OGpNSWZUNEx3bmpuNUk0MWtTd09Vdkx3Q2N0cGNfZW13X00xdGdudw?oc=5",
+          "time": "12/08 15:41"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5241.36,
-          "pct": 0.33
+          "value": 5328.41,
+          "pct": 2.0
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 707.11,
-          "pct": -0.02
+          "value": 729.53,
+          "pct": 3.15
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1315.44,
-          "pct": -0.04
+          "value": 1320.12,
+          "pct": 0.32
         }
       ]
     },
@@ -100,12 +100,20 @@
           "time": "12/08 09:00"
         },
         {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Dow Jones Index",
+          "src": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bXMzQ3B2T1d2YVMtbGdSQ1VLdGhCcHg5RjJCLWRrUjBibFlUdWJJXzc4NG41Zm9DaEpyMHVQVl9uclp5Zk15X29FNy1rX2pHODZkaWhBVzlkZktBV0ZXenFYMFR1bzFR?oc=5",
+          "time": "12/08 14:48"
+        },
+        {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+          "t": "Wall Street drops as AI growth worries mount, Tesla tumbles",
           "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVV3eUZMNjRxRHFhVEMtYlFsM0dpR0hsdHdBbzluRUZCWktueVNTcUdwLVRoZUNYS01obHVkVEtQRXl0TTBCcEFUemY2VGNTUnhFSG9WZWZibmRhTVExMmFDanNaZTNlSUlxeEdES21CdHRKeHV6aFFoOEZuQzRMN1dMN1RhWkN2UDRfZVBUNGNBQ28?oc=5",
-          "time": "12/08 07:32"
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjB4NjVCSXFTQ3pTd0VQajVSN0dBVERLZm1WTDZXRHQ1UHpGXzZIVWdSek13NFJ6OUw3ek03RU84dkFYWVhXX094S2xDakh5Z0RVNE84NV9hTFBSb1ZlOHNSTUxKb2tJVGVETzMtYzJhb0ZJOUdjTEtFZEhQek0wQnVldTBoYlFWSklnSGRVZUc5MzBiMWxjNHBB?oc=5",
+          "time": "12/08 06:52"
         },
         {
           "cat": "macro",
@@ -114,14 +122,6 @@
           "src": "NBC News",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWZ0bWVRX3UxT3AwbWMweWFjQzdYbmVNZVp4WVI0WUZKTnAtNTNNT3ZwMjA0QjdvWEttTUdGclZET0phRkpRVWZVSmtYZU41NGUwTWtZSkZWS0J4bkM0b091QzZ4UGF4UWxXd0lZOEZEb3d2Z0JXc0FiMm1uUXowcnRveUtCLUc2YTcxUTc5NGxDU3dHdDh2cFNST0dRUDlZWWpvZlJn?oc=5",
           "time": "12/08 02:38"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "New 23-hour-a-day Wall Street trading kicks off",
-          "src": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xYUVQMDZyZGJCelh0ODkzY2RvSnV0OVNiclZmU05CMlRKNnF1NXJiU2tKTVVyQkF3MlpsWTFuRHpIT3pDOVRCcU1xaTI2U3lBdHBWb29ma2pJUEk?oc=5",
-          "time": "12/07 20:56"
         }
       ],
       "indices": [
