@@ -1,80 +1,88 @@
 {
-  "updated": "2026-12-08T23:40:22Z",
+  "updated": "2026-12-09T06:29:30Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
-          "catn": "금리",
-          "t": "[AI MY 증시전망] 美 증시 반등에도 코스피 'FOMC 경계령'",
-          "src": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtenpPcjR1QlUxZjdJdWtfNHVsTjA5ODNISDNTaGh2R2JmZmpiY3lvOHNoaDBuMmg2RUZWdk1hVWYzajZnTjVGR2xsRE5yOWh4R3BoTG9fYUJYV0E4?oc=5",
-          "time": "12/09 07:37"
+          "catn": "시황",
+          "t": "코스피, 개인 매수세에 낙폭 축소…5,300선 회복 시도",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40T0ZwdG9mX2VVSWNaY3czaFI3ZUh5eHBRaUtXTlNyQXBCbGhKVTgxUTlCSmprOFh2aVB6ZllqQlRIeWE4QzR3MF94R2MtcGNNUHhMeUU1SGlZVGltaFBUaGZrNkRraWFHS0QzX1ZzVEjSAXRBVV95cUxPbkJhZzhad2dzaFluVjVmTjN6OGQ1UXlTU2ptb2djNkNWSGl6M2pzcU40cU9NZDc3cHVFTHM1b1V1cGRpaHQ3ZVlJdkt2cF91eDMwSnYwYVdJYmx1UDNaaDdiSFV5VmpSVnZkMlFFeFZEcmVITw?oc=5",
+          "time": "12/09 11:28"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "JP모건, 내년 코스피 전망 12,500에서 7,200으로 대폭 낮춰 |",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DN0lpUXVnN2pTM3VqY0NFc1FDVkpfSUFXRnBFUTM3elZBemJYTlVVNlVfY1BlMmNJUFpxeEtEdlZrdVBIa1RkZDZCcHc0VDNmdDBCQ0FyNGxScXdFbDlfQkd0TnJ4aGZfVU1HU3puQ2M1Y0NX?oc=5",
-          "time": "12/08 20:27"
+          "t": "“코스피 1만2500 간다더니”…JP모건, 내년 전망치 7200으로 대폭 하향",
+          "src": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xVnBRNHJ6SEJmVy1yRFk2YWpxaHBaaVBSZ2VJYnV5UVM3VWZVczQ1ZTFENml6UG5TaHE5d0lMTm1Ba3F5dnZpSEhnWHhZSktNUFNZUG1HUHNld05MTUFudXNRZ2s?oc=5",
+          "time": "12/09 10:24"
         },
         {
           "cat": "macro",
           "catn": "금리",
-          "t": "[오늘 증시 전망] 코스피 5,300선 회복했지만 외국인 1조원 매도…오늘 밤 미국 금리 결정 주목",
-          "src": "업코리아",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FMmpfZVYtTEducFhER1dyZXNIUnVBdEwzaVotX3U5bXo1S040NHhOdHVEaFJxQmlVX0ZWQ0hvNjNJR09kVXQtZ0Vlcm5BZkJEcGhia2EycFBMSEthSnJqcHZrYlNMcjJoU2RLd0dB?oc=5",
-          "time": "12/09 07:17"
+          "t": "코스피, FOMC 경계감에 1.6% 내린 5200선 출발…삼전·닉스 동반 약세",
+          "src": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZMnpIX051N3oyNnA5M0ZybTMyVlBhY29kY25Jd1c5RnNwMmlLSUllVnExaWxKSTZydDdZY0FET1RoTDNNcXcyRkJLRmJLbVd0Tmc?oc=5",
+          "time": "12/09 09:27"
         },
         {
           "cat": "macro",
-          "catn": "시황",
-          "t": "JP모건 \"내년 코스피 전망 12,500→7,200 하향…변동성 부담\"",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52RHZJOE5zQjctZ08yNHV5SUV5dnFXVFhlN19TT1JlZ3o4ek81VDZheUQ3bW9yVXk4MmRoSDNNRTJ1XzVSMThzdWV4VFRWc2RqQmlFNlRZX1FfTFHSAWBBVV95cUxQR1hnbUJGX0VEX1pXUmYtazNBMk5HU0tuX0dZR0g3TUNKNmdnUkp2TXdHcks1OTBfbUpGMGtzY185U3RCYW5Dekl2WGFGU2pua3laenNQZ3M2TWkyeHNSc2Q?oc=5",
-          "time": "12/08 19:10"
+          "catn": "금리",
+          "t": "코스피, 美 FOMC 경계감에 하락세…5,270선 등락 거듭",
+          "src": "프리진경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5talJvYkVPX3BfcHAtdWdydE1yckRLZFRJUGZQc2NaVjI5Qm5LR0I0VGZlRzdZUWJ6NzhqRWdkcGsyUDhidUI1YnFtYWJiN0hrZVhlMVNDR3AtZlBXektnVGJBLXJrX0YxVWRMMg?oc=5",
+          "time": "12/09 11:48"
+        },
+        {
+          "cat": "macro",
+          "catn": "금리",
+          "t": "[개장] 코스피, FOMC 앞두고 5300선 공방… 삼전닉스 약세",
+          "src": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LR2dFb25RYlZTa3V5VkRydzE4V2Nfek5WZ080bVU4VmxpcjZYX2hsQVItQTdaQXJsSFBjYjNpZkFYOU9yc0VWNUlVY19HSTdDVGNZMWtsRm9TTDBLVHMxNWJmdldqX0NUQzlySjZqZzbSAXRBVV95cUxNUXg4bGxFcWs1YXNWaV95Z01iVG43bXZLX0lPbm9ZSHBMT0pNVE1jMFhFdUx1TVQwZl9EU290cWlENTFFRVpQdEZQSWgwMFRlTlQ4dWtod3BWVjN5NmpqTFdRZVJtdWpBMUsyYUN6dUUyQ3BEaw?oc=5",
+          "time": "12/09 09:47"
         },
         {
           "cat": "sector",
           "catn": "업종",
-          "t": "[1209개장체크] 美 증시, 엔비디아 5일 연속 하락 속 반도체주 약세",
-          "src": "인포스탁데일리",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWSEhKRTJ2aFZjRElFWEo1czlXcW9EZk1OTExrcUEtMU9uUS1YRXpEcFM5bEMtaFk2R1ItMmtSN0JHeUZNeER1dU5aalM3eHpuOWFRMEVJVHJnSFBnOGotZUVkR2hMMzd4QkRvbU1EQ04tcUs1M0E?oc=5",
-          "time": "12/09 07:59"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피, 2% 반등하며 5,328선 회복…코스닥도 3.15% 상승",
-          "src": "프리진경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pY1dUekJsRC01S2xlSGxzWEtNUHoxU0Izb2VKTUQwSnRSWUJYb1pxVENFUHpWZ21vVHZVSHBaQS1IbW5HQlZyS29tNWg5a1o1TDlERG5oSTNvbEpFVktJalpaWnlpYWRMYmZYVQ?oc=5",
-          "time": "12/08 16:24"
+          "t": "[심층분석] 오전 11시 마이크론도 움직인다…나스닥 23시간 거래, 코스피 반도체주 새 변수",
+          "src": "굿모닝경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ydXU4MUNWTXh2RmNlcTk4ZHd1azY5NDZ5cUExb3EyaktSYVB3ZDZaVi0zZ1N4cTdDUHVfNmVFZGdfQk51N1JvSGJQM1BMMW5LMGU1TmxLWFFFODRCLUN5dVYyNFZSUHpRTTZucw?oc=5",
+          "time": "12/09 14:16"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5223.94,
-          "pct": -0.34
+          "value": 5255.19,
+          "pct": -1.37
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 707.27,
-          "pct": -0.58
+          "value": 723.88,
+          "pct": -0.77
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1317.97,
-          "pct": 0.16
+          "value": 1319.58,
+          "pct": 0.6
         }
       ]
     },
     "us": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "연준",
+          "t": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
+          "time": "12/09 09:30"
+        },
         {
           "cat": "macro",
           "catn": "시황",
@@ -92,14 +100,6 @@
           "time": "12/09 03:26"
         },
         {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street wobbles under the weight of big technology companies following a two-day sell-off",
-          "src": "LancasterOnline",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeDVlZ1hSNktoUm15UWJKcmU4QUQwUTNwT2RjcllLcGw5MHZtUGRQR28wS05vSFkzd05YLU1WeFpjU1Q1WGtpTFFqTWRabW9SOGVxai1HQ2EwbjE2SXlXbTJ3bFpKa0FLZnhNdDVTOXdLT0lDSUhlSFlfdUdvSk55VEJ4amJpdDF6eC05Q2RtSl9KQmE0eWtXNkVHOU1NSXRMOGIyWFM5a0RJWTlVdEEwZklRcVRyend4eVdoVUIxdVR4amVvX1NDS0FFZVZBeURfSW1Wbk1UTE5LeWJZcFdfTG9n?oc=5",
-          "time": "12/09 03:42"
-        },
-        {
           "cat": "macro",
           "catn": "시황",
           "t": "Wall Street Just Witnessed One of the Rarest Stock Market Phenomena Since 1990. Here's What It Could Mean for Investors.",
@@ -108,12 +108,12 @@
           "time": "12/09 02:50"
         },
         {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
-          "time": "12/09 06:47"
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Technology stocks rebound, pushing the S&P 500, Dow and Nasdaq higher",
+          "src": "LancasterOnline",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRHNxU3BtSEVVWFM0bXltaXU4WlRsY1RpTnJkWE9maDItMlVucUV4QWhqTEZUT2FnMkoxeFY2MEVfSUNkV0RxLXJNR2lqR1BHbUpRRk1SR1FuZEZMYU9hSDJiSm5rc1k5R1k5QUU4cmxnOE9tQmVqcktETHAxZDY0VHVHOEgzU0c2OEl5dzdjRDZ2eEN4Sm9RRDU2bVQ1MERnNmRadHZCOEFRWkhsZzcyWVc5SDk0X1hpV2tNTEpNS2d4TjVvMkNEM3g1Slp6bEZNZV9XQnlneXVLNVVVLXdrTXJ6TnFaLTZMZU5zWWU2RWhJaU1xZ09vY0RZWQ?oc=5",
+          "time": "12/09 11:27"
         },
         {
           "cat": "macro",
