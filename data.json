@@ -1,15 +1,31 @@
 {
-  "updated": "2026-12-10T03:25:15Z",
+  "updated": "2026-12-10T10:12:41Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "sector",
           "catn": "업종",
-          "t": "코스피, 장중 상승폭 축소해 5,330선…반도체주 강세",
+          "t": "코스피, 美 반도체주 훈풍에 1.71% 상승…5,350선 회복",
           "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fSC1DUGZnZVhjSXZXdmRCVF9CZlFrR090elNUbXRhcjhrd2lRYkJoSm1uWExUSjd2T3Mzd3JVQ1ZUNndrRHN5UUY3TjYtRUZocWx2Wl9aY0l4SDVqMlRvRE9qdDZCUFRtcGFaUXA1clPSAXRBVV95cUxPVXhyeUQ1VW1LMnVDSnBrdzByZVFNYTMzNXY5cnI4OTlpVjYwR0ItOFp2M3Rjb0JGeUdOclpVM0VCSmlBUU5SSFJyX21HMUVSTWs1VW53b0ZvTkM4TzFJay1ya0pwMUtueEY3dDFocXFQYjNXNA?oc=5",
-          "time": "12/10 11:33"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQ1NMMWZaUC1SV2dZTEVMZ3hPNVNTZlI2cDdfNDNRRGdlXzMwQXJDTWwyakx6YXp0dmNUMEF1MTE1ZTh3RnRJZ2dtMENjRnVuci0zb0dXOC1XU2xrN0tCeFI4cHk2N0NRUXBCSHNJRF_SAXRBVV95cUxOWE5vMHBrOS0yb0xWaVRHNGhpdjBxaV9qMFh6OU9rRE0yYlFmMnpkMGhEMEpKVGZxblBFWDc0cERVM2l1a1EyTlRTeW1WM3lTR0h2dm5lYUR3WDJ0d3VfMl80YzNNdG40TVB5OFk0OEZKXzJpVA?oc=5",
+          "time": "12/10 16:12"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피, 장 내내 강세...코스닥, 다시 상승 전환",
+          "src": "YTN",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjVLUy1SUTdZYUdtM2xGQmloendxYnpUMk1CeVA3UTlreDlEbl9OREZwNnRmUGEtdnFDUU5uQXBGYXF2TDZHSEtPdHdaaHJWVm1wc3ZLdmEwM2ZpcWx3?oc=5",
+          "time": "12/10 14:32"
+        },
+        {
+          "cat": "sector",
+          "catn": "업종",
+          "t": "美 반도체 훈풍에 코스피 강세 전환…코스닥도 동반↑",
+          "src": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxTXJSUEgxbFRDVWROTHlqTC1Ld3h4NmZ1YmtWR0VndkhDRHZGOXBIbFB2UHI5MmdKdm5NeHhFUDA0eGp6NHh4d0taaWFMcDlmOWdROVRvODZ0NGdfc0NtelFTZFBDam1i0gFuQVVfeXFMTnNNTW40WU5qR1Z2Yzdodzl1bUM4Y0kyci13NEVwLVZqVHBTTFowSDVDLWg4Sk1tdUFzYkdpMUZpYXhEczZjN3lBRUZJMEljVW40X0lEaE00NjRhVXJKT2xNemYteFNUTU53TUpMV1E?oc=5",
+          "time": "12/10 16:00"
         },
         {
           "cat": "macro",
@@ -20,56 +36,40 @@
           "time": "12/10 08:50"
         },
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "한투證 \"코스피 저평가에도 美주식 더 매력적…반도체 편중 부담\"",
-          "src": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44OE1XM2NYOFlzVnduZHBxZWRzQU5NdlM5QTEwZHdhNXFSNVVaX0t5WEFfaGEyRGhFb29FczRQLV9oR1dzWVZjUkVFSUc4TVFkc25fYzUxSTFjeUFfSUZRRNIBeEFVX3lxTE8yZmdNdXkwOEFaLVMwR1BENEx6TWlENnc5OHpqZEwtc2dUTXA4aVlMNy1mNkFsTUVHbG9pR0tTYjBTRXFabEJjTkRLb0ZqLTBfNHJ4eEZzY2FteE03ODNNMnd1a3dPRDl1UkRleWx4cnppeWYwYzZsSw?oc=5",
-          "time": "12/10 08:14"
-        },
-        {
           "cat": "flow",
           "catn": "수급",
-          "t": "코스피, 저평가에도 반도체·외국인 편중 부담...美주식 더 매력적 보고서 나와",
-          "src": "증권일보",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15YzQyYzlycmZURndka2xPTzFNU1VDNnVPZGFDZnk4S0pVdFNoX2pkd3NabklZVGU5UnE1UTg3OTZVLUZHS01CWGFJYWFjb1pGRm1yc3UyUkZzWlV6WHhHZg?oc=5",
-          "time": "12/10 09:05"
+          "t": "“오늘은 5400선 넘나 했는데, 역시나”…외국인 매도에 밀린 코스피",
+          "src": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96bVlHeTBBWU5UM1ZMSUV0MmZWeDVQV3o4VmZqVjY0b1pScjRzb256NzU4LUM1by1HMkJtR1JjQzgxOFgybFVnY2NfSUpOZFhUcXc?oc=5",
+          "time": "12/10 15:58"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[마켓뷰] 엔비디아발 최악 시나리오 피했다…코스피 상승 출발 전망",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13NXdFZ1VNaG1EQXFMb0loUDdmUV9IQWlpMTU5MEZVbVFrNVlydFNWZzRGaW1JUXNzY2htVU9TS3VZLWptaThuYzFOT1ZXQUExZlY3N28ydnFKTU3SAWBBVV95cUxQWEdrR0NFNmxObWgtQUxvNXpYMnNqQ24wSVMwb0ZBa3pQRUJtZXlyQmE4RjdGRks0b29TWWxzcUx0amNGLWNQb0ZReWs4Tmk2MUR6Z3l2WHR3R2N3d0tSREI?oc=5",
-          "time": "12/10 08:03"
-        },
-        {
-          "cat": "macro",
-          "catn": "금리",
-          "t": "美 매파 연준에도 국내 양대증시 강세…코스피 5400 회복",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2UG5ya3ViSk55VWhDaFpwallCanRHTnpnMnVzd3ZTNjR3blJyTlU5QnNTem5xN0tNT29KOFpjTVBkOFdNczZWbVhybmJLS0NZcWVwZG9tV29jOGJnU2hfZ2h5a1paUDZT0gFuQVVfeXFMTkhrVVVnRHhCQmxCekxObzdWWDZ1QVh0OUhhcDExamVxV1AzY0tZdkpqOVAwX2JybDQzN243d2o1azlvTExhWmt5UTBMa3FnNnNmTC0zTFBOR3pIMFZaclN4Qmk5Y3dZRXZiczVOSlE?oc=5",
-          "time": "12/10 09:29"
+          "cat": "sector",
+          "catn": "업종",
+          "t": "[1210마감체크]코스피, 美 반도체주 강세에 1%대 상승... 5300선 회복",
+          "src": "인포스탁데일리",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HeW5ibWxRUTZXY3FzZ1B0SEdBaV9mcFhyRzN0aWMyNEtnRkljWXhuS1VRc0RyejJKR095Ti1uTGI5dW1YY2xuR2plSEEyOEdIU24zY1hlQmt0SHpqTTNrZHNULXAyQU5EY0pzT09BQTJMWkVwZFE?oc=5",
+          "time": "12/10 17:29"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5369.08,
-          "pct": 2.06
+          "value": 5351.09,
+          "pct": 1.71
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 730.3,
-          "pct": 0.78
+          "value": 733.78,
+          "pct": 1.26
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1319.41,
-          "pct": 0.16
+          "value": 1321.08,
+          "pct": 0.29
         }
       ]
     },
@@ -94,34 +94,34 @@
         {
           "cat": "macro",
           "catn": "연준",
-          "t": "Warsh’s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
+          "t": "Warsh Signals Fed Won't Rush to Rescue Stock Market After Rate Hike",
           "src": "Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSXhTVDlKR0kyVjBac3Jjdy1OcjAxT1R3clhHM21mZ3VET25oRUNxSlAyVDhVekktY3h0MHIxRXktR2RoaGRzRHlOMFB2WlBBQ2MyU0Z5Q1pZVHRWX25DN2k3a2o1UVVpY3FXUVA0R3FidEZxM1VlQUlpb2VOZlZjYVVhSUpFMG1waWFKZTFLdW5ZdW1wY3l6aDRmQ0pib2pqcUREVXctVVE5SkZDaDV1TWVYRVR4QQ?oc=5",
           "time": "12/10 10:14"
         },
         {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "This Discount Retailer Stock Is Gaining Momentum With Consumers. Wall Street Will Soon Follow.",
-          "src": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQzhTUS1FQmZKUnllOVREMzRtS2t2QnY3UDhiY3hia0FqenpXQUdmNTJjWVVxWVNRN1BnZWMzV1o1cGNhbGJPY1JHdG53dUVIWVE5V0pTckM1TjVkRlVGX0lTUFgxNFE2M0h5MWpJX2lRcjhWR3ZEbmR0MUxPRkQyU0llSXlvaUtWd1hsVkw5cGk1WWNnYkJXQk9DNzl6UGJidDd2WVdmbVBBNHlkMFVPeFZMMUJEVUpHYXZfS0RwRFk?oc=5",
-          "time": "12/10 10:00"
-        },
-        {
           "cat": "macro",
-          "catn": "시황",
-          "t": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWmdaQjNGemZNSXFzcnppSmdrNTBrYVJjVjIyLVg2QjlZQmlvRmF1d3kyX0tnZDlzUjM5WFVxLWkweVdFRTRxQm1weGJCSDRtb0p1RHV3VnJCSTJTOVVKRzNuWHhHbGFYdlU3cjkxYVBwNnNMbkNCTklJUzYwYzl6dWtsRVAwaHFITXMyNkQyNVY3RGxQbjdVbVU0N3JjZkNObE8yMldtMmtNQUdkT1A3eWNpSnAtQQ?oc=5",
-          "time": "12/10 00:18"
+          "catn": "연준",
+          "t": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+          "src": "AFP.com",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5",
+          "time": "12/10 06:56"
         },
         {
           "cat": "macro",
           "catn": "연준",
-          "t": "Stock Market Today: Wall Street Steadies Before a Make-or-Break Wednesday for the Fed and Nvidia (NVDA)",
-          "src": "ChartMill",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZnR3QmRJd0t3RG1Nejd3ZVhuTExKSDBPLVJLV0FqTTdOWWpfelV3VU5qRF9rM0UwZ1ZLSDFRWHRPRVpENmZFRVEzc0VqMEQwcnNtYkloVzIwUHktWDZxWTlCbnpiVkpqaEw1Z05TTlMwM3IwZko3cU5xMlU5RkJheXBIWGFfVld1NEU5VFBBdnZOajEzVjZrb0xXUEJxSHhfd0R4d1NrRFUxSzg5ckMweGIxa3ZXcHFjSEVJMmc5ZEt4dnVZTy1yNG5zUkFFQTJvcTYzdw?oc=5",
-          "time": "12/09 19:41"
+          "t": "Asian Stock Markets Rise Post-Fed as AI Gains",
+          "src": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTRmOTVuWHR3VUZ5ZFBhU1F5MWFZb1VtVmNmM3NZT0VMWkZTbGk5SVlKMUc5NlpOMFlid2syRHhteHRPTVVOYzg4c2JyVUlBODltVXFpalcxbm9JTU1pQ1EyVjl4MXlLVTR2NDMyRlZJYk1sZTBFR2Z2cmNFRUFKbE90QUJaSXhNcDIteUJXcmU2S1U?oc=5",
+          "time": "12/10 15:03"
+        },
+        {
+          "cat": "macro",
+          "catn": "연준",
+          "t": "Warsh Raises Rates and Downplays Stock Market Concerns, Wall Street Reassesses the \"Fed Put\"",
+          "src": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UlNfX3VMd2dUZUNZYXpyUWptM0g0cmdSWnRqLXp1dWdwOVNtam1CdE5lX2VRTTZMaUJVVFg0QUV5Mzh0VmgzeTA1blN5cEJicy1mc2VzcW95Z0JTeTl5ZzJpZWMyamtQazQzcHpJMzFHY1UtdFE?oc=5",
+          "time": "12/10 12:35"
         }
       ],
       "indices": [
