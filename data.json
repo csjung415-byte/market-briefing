@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-10T10:12:41Z",
+  "updated": "2026-12-11T06:01:09Z",
   "markets": {
     "kr": {
       "news": [
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "코스피, 美 반도체주 훈풍에 1.71% 상승…5,350선 회복",
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피 장중 4%대 급락…AI과잉 우려 현실화",
+          "src": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iRG1nX3JjVzNncTljSG9qaWRPRElHbXlZb1VJOUJyMTlJRjhnUnE0MWh6RjBVZU5FNi1mNXBJNnFFR19YUmN0SUlkVVlzN0tv?oc=5",
+          "time": "12/11 12:01"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피 장 초반 4%대 급락…매도 사이드카 발동",
           "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hQ1NMMWZaUC1SV2dZTEVMZ3hPNVNTZlI2cDdfNDNRRGdlXzMwQXJDTWwyakx6YXp0dmNUMEF1MTE1ZTh3RnRJZ2dtMENjRnVuci0zb0dXOC1XU2xrN0tCeFI4cHk2N0NRUXBCSHNJRF_SAXRBVV95cUxOWE5vMHBrOS0yb0xWaVRHNGhpdjBxaV9qMFh6OU9rRE0yYlFmMnpkMGhEMEpKVGZxblBFWDc0cERVM2l1a1EyTlRTeW1WM3lTR0h2dm5lYUR3WDJ0d3VfMl80YzNNdG40TVB5OFk0OEZKXzJpVA?oc=5",
-          "time": "12/10 16:12"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피, 장 내내 강세...코스닥, 다시 상승 전환",
-          "src": "YTN",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRjVLUy1SUTdZYUdtM2xGQmloendxYnpUMk1CeVA3UTlreDlEbl9OREZwNnRmUGEtdnFDUU5uQXBGYXF2TDZHSEtPdHdaaHJWVm1wc3ZLdmEwM2ZpcWx3?oc=5",
-          "time": "12/10 14:32"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3clpwRm56QUdrOTlhczBHMDkxdHZfbHY5SHd2SGVsdWhaLWpVdjhvbnVFc0RaR19MczZTczZFN1dlM1AwZHoxRFJtTW5XWHJiX0ZmWXBpemJwV3pxd3dZVTE3U05HUmFpQ213ck1CdjTSAXRBVV95cUxNY2xKRjlzTlBTLW5FZTJ0cl9LZWZKZlVMV1E4djB1bjlEaXo5VFRvcEotZm1vUklkeTRfSVJ1U0YtaEZwZU1fOFBJOUxZUjRrbzl4TjFwQlpNX0lBOUdYM0pHdFJEN3VVSnA4aEltV2MwS3FXWg?oc=5",
+          "time": "12/11 09:24"
         },
         {
           "cat": "sector",
           "catn": "업종",
-          "t": "美 반도체 훈풍에 코스피 강세 전환…코스닥도 동반↑",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxTXJSUEgxbFRDVWROTHlqTC1Ld3h4NmZ1YmtWR0VndkhDRHZGOXBIbFB2UHI5MmdKdm5NeHhFUDA0eGp6NHh4d0taaWFMcDlmOWdROVRvODZ0NGdfc0NtelFTZFBDam1i0gFuQVVfeXFMTnNNTW40WU5qR1Z2Yzdodzl1bUM4Y0kyci13NEVwLVZqVHBTTFowSDVDLWg4Sk1tdUFzYkdpMUZpYXhEczZjN3lBRUZJMEljVW40X0lEaE00NjRhVXJKT2xNemYteFNUTU53TUpMV1E?oc=5",
-          "time": "12/10 16:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[롤러코스터 韓증시] 더 많이 벌어도 더 싸진 코스피…무너진 밸류에이션",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmeFRXcFJkUGFISGd5UEw2V0F4cUZsU0xiMVV6dHptV1lWeGFjNHdhQUdKbFFIMHFjSGRPNFBraHBLdzdWSjlKcEhITXB3YlM2dlhMRXNuVmdlOHN2UVVKd1YtWUpoZ1lJS2ZtM2tPMUY?oc=5",
-          "time": "12/10 08:50"
+          "t": "[속보] 美 AI 자금난 공포에 코스피 4%대 급락…삼전 4%·하이닉스 6% ‘뚝’",
+          "src": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nVUJpY0p6bGVaTjNTNzNxb0ZkNUFyWVUwZWJuT3BHZkpUUU5IOGFPTW5lUUpwdjhKdnZJazF2WGZCcnlWOGlXUmUwdE9lVC1xQkE?oc=5",
+          "time": "12/11 09:05"
         },
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "“오늘은 5400선 넘나 했는데, 역시나”…외국인 매도에 밀린 코스피",
-          "src": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96bVlHeTBBWU5UM1ZMSUV0MmZWeDVQV3o4VmZqVjY0b1pScjRzb256NzU4LUM1by1HMkJtR1JjQzgxOFgybFVnY2NfSUpOZFhUcXc?oc=5",
-          "time": "12/10 15:58"
+          "t": "외국인, 지난달 주식서 19.7조원 빼갔다.. 채권도 순유출 전환",
+          "src": "스마트투데이",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SZEFqajZFNlNwOTdRMUo1U0NUUzA1Zmg0cTZLd2dhblJsamJ2dEF4WmxELVVNWVRCR19UaGpjYktmQ3ZIeHU4MGhVdF9uekk2V2NNd1NSeHFQbWtmUFNn?oc=5",
+          "time": "12/11 14:20"
         },
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "[1210마감체크]코스피, 美 반도체주 강세에 1%대 상승... 5300선 회복",
-          "src": "인포스탁데일리",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HeW5ibWxRUTZXY3FzZ1B0SEdBaV9mcFhyRzN0aWMyNEtnRkljWXhuS1VRc0RyejJKR095Ti1uTGI5dW1YY2xuR2plSEEyOEdIU24zY1hlQmt0SHpqTTNrZHNULXAyQU5EY0pzT09BQTJMWkVwZFE?oc=5",
-          "time": "12/10 17:29"
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[주식시장의 대전환①] 증시 급등락 속 두 거래소의 엇갈린 성적표",
+          "src": "위클리서울",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wZzVIdXZaN2R3Tlo4bnN2VUNaVTNCbU4yaV9aY0tqZ2ozbll0YVhwNkRUb1dWNDNOVGk2MzYxU0xfQkdyd3BrTWZ2U2p0SjhOR2VPSDlkMnlzVHhQYWZuNkpQZGx3M0F1Z3ktSw?oc=5",
+          "time": "12/11 10:58"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
+          "src": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5",
+          "time": "12/11 13:44"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5351.09,
-          "pct": 1.71
+          "value": 5086.19,
+          "pct": -4.95
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 733.78,
-          "pct": 1.26
+          "value": 710.8,
+          "pct": -3.13
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1321.08,
-          "pct": 0.29
+          "value": 1329.14,
+          "pct": 0.91
         }
       ]
     },
     "us": {
       "news": [
         {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
+          "time": "12/11 06:31"
+        },
+        {
+          "cat": "macro",
+          "catn": "연준",
+          "t": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+          "time": "12/11 09:32"
+        },
+        {
           "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street Won’t Sleep",
-          "src": "The Atlantic",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVWhIYm9mUUg4d2U4SkczeGRBQW5JaGlWZ1h6c20wdzJ2THR6WXRpc09uYlctcDFDeVFLaXQ5N2dXakZfN0hCdTZzalRjMzBTak92WTg1V1BVaWVsdjk4aS1ORF9JRUIwdXREdjRrWGd1cHc5NXdvMGZHY3VUMzFzTlhDTnVaUUdJNW9GN1NJQThJQQ?oc=5",
-          "time": "12/10 09:52"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "S&P 500 finishes near flat after Fed raises rates, flags more hikes",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
-          "time": "12/10 10:16"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Warsh Signals Fed Won't Rush to Rescue Stock Market After Rate Hike",
+          "t": "Here’s What Wall Street Is Saying About the Stock Selloff",
           "src": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSXhTVDlKR0kyVjBac3Jjdy1OcjAxT1R3clhHM21mZ3VET25oRUNxSlAyVDhVekktY3h0MHIxRXktR2RoaGRzRHlOMFB2WlBBQ2MyU0Z5Q1pZVHRWX25DN2k3a2o1UVVpY3FXUVA0R3FidEZxM1VlQUlpb2VOZlZjYVVhSUpFMG1waWFKZTFLdW5ZdW1wY3l6aDRmQ0pib2pqcUREVXctVVE5SkZDaDV1TWVYRVR4QQ?oc=5",
-          "time": "12/10 10:14"
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2FoSm9hc1R3Wl9malpOcDhJdmFVbnhpd0MzWExaa0tCME1NeVVLd3hoSHlHenVyLXpERUlKZlFyQng1UWpkY2cwejBDeDRIdGd1eXBxeU1DZHlwcTc1YVNpc083aXZRS3JsbE5NMkFweUZsSFhlRU5xRk05bFI2Q2JkcHIzOTFsSGFad0lEeWZmd2V1eTFhM2RUbDBTUUhxUGJHbFJXd1BxOGF4MWtHZw?oc=5",
+          "time": "12/11 06:32"
         },
         {
           "cat": "macro",
           "catn": "연준",
-          "t": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
-          "src": "AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5",
-          "time": "12/10 06:56"
+          "t": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high",
+          "src": "Scripps News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdnozZXZXeEU5SnRRR3VIMkhSLW5xeHNXYjkzX0ZaVlFqMnRyVmVoNElOU2NYUjNrLXlSTnhfYmx1aHIwMkRjQUpVaTh1OTVxUWN6QllTVWNIcXZ4bVprME9aQnBZZVFoelBaQzgtUDNmQTItNElYTWlZd1RZbXBEUHQwNS03eFJ5VE94Y0ZKX3czbENXelVKN2VCQUVJc3FQeklDOFgzMEJaQkNkeWpwUkhqUGo2ZTlLLTZKSmFR?oc=5",
+          "time": "12/11 12:51"
         },
         {
           "cat": "macro",
           "catn": "연준",
-          "t": "Asian Stock Markets Rise Post-Fed as AI Gains",
+          "t": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
           "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTRmOTVuWHR3VUZ5ZFBhU1F5MWFZb1VtVmNmM3NZT0VMWkZTbGk5SVlKMUc5NlpOMFlid2syRHhteHRPTVVOYzg4c2JyVUlBODltVXFpalcxbm9JTU1pQ1EyVjl4MXlLVTR2NDMyRlZJYk1sZTBFR2Z2cmNFRUFKbE90QUJaSXhNcDIteUJXcmU2S1U?oc=5",
-          "time": "12/10 15:03"
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0YxYUJkQXhGanNuMURsajNiQVdWcFplVmwybEFxajYwUTFRNXdSYjVZd3Jqa2RIY2ZFMlFiMVdJNWJZYnYtbDZ1bDhUOFdyVGpVZHlhX3kzZ2lEOG5HdG9OTnk0RWM0eUdrTkxmRVFhUDUxZ25ocHpsbm50dWhicnBsRFdiWms3aHB2bkZ0cmc4ckgyUVVlT09HUmZyeGtPbFN0X0NoaHJYWjBqNF9OTzM4MkRNd2VUZTJLZkgxQ0Jodw?oc=5",
+          "time": "12/11 06:58"
         },
         {
           "cat": "macro",
-          "catn": "연준",
-          "t": "Warsh Raises Rates and Downplays Stock Market Concerns, Wall Street Reassesses the \"Fed Put\"",
-          "src": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UlNfX3VMd2dUZUNZYXpyUWptM0g0cmdSWnRqLXp1dWdwOVNtam1CdE5lX2VRTTZMaUJVVFg0QUV5Mzh0VmgzeTA1blN5cEJicy1mc2VzcW95Z0JTeTl5ZzJpZWMyamtQazQzcHpJMzFHY1UtdFE?oc=5",
-          "time": "12/10 12:35"
+          "catn": "시황",
+          "t": "Nasdaq to launch tokenized stock market in 2027 Q2 amid Wall Street digital trading race",
+          "src": "CoinDesk",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT3hWR3N0WnBoWkFoNzA1ZmQySnNZWGIwRzlUSEJ4aWtDRW55Y1NTaHVYVlpycUJ1VldlSDFhWXNueVpUZlJrM194NmFTSGNJWnk1ZERqOGtZSTlqUnM5RE9NbHRSUnJmZVctam5ha1BWMG1lem9PLVNmaUhfUEZ0V0xLRkE1a0xaX05STFlpYjBjRERUcVdFTWFFbEVwbzN1Tm5Sb1NyZW9YclU0UE9scVFlWTJrcmQ2TnpWVUN2NmNGZTNVbTNpeERBcDV3SjdRU3c?oc=5",
+          "time": "12/10 22:55"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7258.07,
-          "pct": 0.01
+          "value": 7046.57,
+          "pct": -2.91
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24063.38,
-          "pct": 0.16
+          "value": 23334.34,
+          "pct": -3.03
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 50735.17,
-          "pct": -0.01
+          "value": 49148.59,
+          "pct": -3.13
         }
       ]
     }
