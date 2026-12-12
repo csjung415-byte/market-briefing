@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-12T05:59:21Z",
+  "updated": "2026-12-12T11:43:48Z",
   "markets": {
     "kr": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“1만피 간다더니 이젠 4000피라고?”…내년 코스피 운명 가를 세가지 변수",
+          "src": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4TVhQZ285N2NDZkNkMDFVcnVwVkhUeHJTTU8zck9WUTRFODlrOW9taE90TnBmbmRLTlItTW9WWFB5MjN4djJaY3NjWnA0MTdlMkE?oc=5",
+          "time": "12/12 06:12"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“팔자니 오를 것 같고, 버티자니 무섭고”…한국 개미들의 잔인한 12월",
+          "src": "경북매일",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYckVfdWU5THhzbWFsTXVsR0FLNm83ck9VSFZ4ZkM3NHJuM2ZwSm5RVDlDMkwyUzNxTzZ1ZGNBOFBQMTBuc0FDNURZRS03c1NrQkhIYV9ZZ2hadw?oc=5",
+          "time": "12/12 17:42"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "‘만스피’ 꿈꾸다 5000선 위태…2027년 코스피 반등 가를 5가지 변수",
+          "src": "데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iVXNDM1FENmYydFliOEpSSkRiNFZwNDRndDZ1cDkyalNKMEI0UEVkY1VZQ010dUt2Tzk3V2stOHFHbzVsbUdaaHVfaGJrWW93YnJkeTN0cWR6aE9tMzl0MnV1aW1ZS2loVjZGMl9n?oc=5",
+          "time": "12/12 18:30"
+        },
         {
           "cat": "flow",
           "catn": "수급",
@@ -20,36 +44,12 @@
           "time": "12/12 08:10"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[머니플로우] 서학개미, 3배 ETF '속슬' 6.7천억 넣었는데…33% 급락",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5RejRzMVk1Y21USU4tOHhYUVZMSm9mVFpfZS10REExeXdWc1F3U1FwWHdiWnpoNG5HUmhodEpTR2FTeXVLb3lSSFlaUW1JSUFaQlE?oc=5",
-          "time": "12/12 08:00"
-        },
-        {
           "cat": "flow",
           "catn": "수급",
-          "t": "\"2008년 금융위기 때보다 5배 더 뺐다\"…외국인 韓 증시 대탈출에 시장 '패닉'",
-          "src": "파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTc1J5NWVERkdyR055eG1vaXhXV2stVEpvOXZKYVlpdk95WHprSDJ4anVTVEdlYWJ3REJsNDJ2VW9BV1Q1ZFZWYkhPSWVYUl9ZWERuWjFES1d6dw?oc=5",
-          "time": "12/12 05:10"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "'설상가상' 코스피 -5%대 하락↓",
-          "src": "KB Think",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RblVKdXNNbnk4Tlh6SGZLNEVtSXR0SkZJaTEzRTNOYzNfR3UtREFYZ1dueXlnNzY3ZEVzZ19qZFNsS1k3VWN0V3dUR0V1U2Zfd0tIU0luRWs1VXFxVFFfVzBGbkZSdW4xcVJKTQ?oc=5",
-          "time": "12/11 16:01"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "외국인 주식자금 올해 237조원 순유출… 증시 고점 6월에 최대",
-          "src": "세계일보",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05VExacXBZV0dCWEhlMGlJYTdfX3dCWWVNTjBWRjI1VlNmaUNQaE1aU21zWEpPTlVSczVvT2xPanBxN2JhSHhlRmNtMXhRTDJwWW1BZUJnaC3SAVRBVV95cUxPeTdiODFzV3ZuZnZjdXR6NTVrUG5tNkN1eExRTWpwWVV1UnM0YzRTNDV2YUV0NlhIODJOaEhFdkdZUVRxMzVEc3UwTXVXakRNcE9Zdkw?oc=5",
-          "time": "12/11 16:22"
+          "t": "[김이코의 시장분석] 외국인 투자자, 국내 증시 엑소더스…이유는?",
+          "src": "미디어펜",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02N1FrNUlOQ25kdFJaa0E4M05sa2E0aXNDMzVsZkZqLTJJeGJRemV0TnJWWVY2alB1dkgtU05BbUZNbUs1ZkVDNTB2MFVGTXJEa0RHQw?oc=5",
+          "time": "12/12 09:13"
         }
       ],
       "indices": [
@@ -84,20 +84,12 @@
           "time": "12/12 10:16"
         },
         {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
-          "time": "12/11 19:06"
-        },
-        {
           "cat": "macro",
           "catn": "연준",
           "t": "Wall Street’s ‘Less Hire, More Fire’ AI Strategy",
           "src": "Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmh6MEZqcEVzX1p3MGFoVjdpX1c4YXNkZWhoekdNRmtDMWFFQ1prZGRpX2JKWHZGUkxQQTdJSXJlNk9yaUVSTUNhOW4ybzRma1F2VEgyai1MaXhVZ3d3dFRCUjlmUU91Qm5RRm1CWG5NOWZxN2JiMTJZOWxpZVNQWVVNU1dQMjNNUlRGT3g4N2ZMVC1KQnk2VDhyb09jZkRlZXVyS1VmR2pSVXB2b2o0M1l2VVFBTVJz?oc=5",
-          "time": "12/12 13:50"
+          "time": "12/12 19:50"
         },
         {
           "cat": "macro",
@@ -116,12 +108,20 @@
           "time": "12/12 06:47"
         },
         {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets",
-          "src": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
-          "time": "12/11 20:22"
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027",
+          "src": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcG5QWVp5YjdKT3JhTFdGcW9PakxmZjZRVUxKQ2hIcndDdTdHaW80VWxXOC1laDNYeEtiQ3g4ZFlLS3lVUXlzMEt6R2t1a0ZGUFFoM1Z1Uk9LOFB2WXJLU2FmRDJlZk52SkZGcWExNXNzT1FwWktFcDh1aHQzbGI2QlhQSXloYnkyNEpFZEtNclhNeDFRRVNneGo5QmQxS2g4OVN2NG5HSVIycGVERnBsN0M4bWxFNHNrZ2RGTnNYN3JqNWxCY0o5bjJDSmJ2dw?oc=5",
+          "time": "12/12 18:04"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Wall Street stocks stage partial rebound after AI-led rout",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcm5HQ0hpWVRUUmY2ZTVoTHVCd3VMZW5XRzN1RjlLTjNYZGxIU01CN3VoRklxN0N5QzNKYThNVm45eUVpc0JDbUkwZEtGVThUYXp1V3JIcmZIWERHOVh3UmNRUWQ2NVhtOGJmUnQwU2I5alhJMXZTUTJfM0hEWXJMUVZIcGlvTWR0NmhKZ0oyeWxMZ0FkYXJDZUJzeEp3U1MyWXc?oc=5",
+          "time": "12/12 06:38"
         }
       ],
       "indices": [
