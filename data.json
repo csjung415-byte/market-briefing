@@ -1,23 +1,15 @@
 {
-  "updated": "2026-12-13T09:28:25Z",
+  "updated": "2026-12-14T03:53:48Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "거래도, 손바뀜도, 관심도 줄었다… 코스피 ‘3중 가뭄’",
-          "src": "서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ub2EwbVgxZ0h0NkpMc0dRWlE1cnhpN3JmUGRQSUYzNzAtTUU2WDNJMTBTZldveGdndno5MmNYUGUxSVdwZGFFd1FvM3VnZjljVnfSAVNBVV95cUxNQnYxdWZXdlprYm9NdG95aFJmcGZLejhQTnF5QkxnMnFMckZCbENLSGNzcm9CMjNwbzVPU2hMWHBVTzZzY2Y1QjloNXZybDFFaEgwaw?oc=5",
-          "time": "12/13 18:12"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "지수ETF 쏠림에…실종된 순환매",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWWlFHN2w4Mkp4c3RXNHRmbHFodFBoYmZMZmtRdmdZeC0zOWRmZ1lJekFhYjFUMDhSY2htTlZKUEhJQ0R2SF9BWHR3Y2gzSkFqVFE?oc=5",
-          "time": "12/13 15:09"
+          "t": "11월 9% 빠진 코스피, 12월 ‘산타랠리’가 구해줄까?",
+          "src": "네이버페이 머니스토리",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5nMDZObXNDeEdRaEFxYjBZbXZPdDY0MlJ5bC1aQzdZZEJheGU2TWNlRktad3RLSzVfQktCemdxbDN5dmY0d2NiMC1PMzhSbDJRNHFiNVFtRFU?oc=5",
+          "time": "12/14 12:09"
         },
         {
           "cat": "macro",
@@ -25,103 +17,111 @@
           "t": "\"1만피는 간다더니 왜 이래\"…갑자기 말 바꾼 증권가 [투자톡]",
           "src": "한국경제",
           "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Xd3FuclJjRk1xMjc0M3p2SWYzQi1iWXY4STdhT3NIMlVaTWJETmEtQTFZN2pTdm1GdmtTSml1WnliTDBmWTcycy1mVFA4NHZNOVBkcmQ2QUdIdw?oc=5",
-          "time": "12/13 16:00"
+          "time": "12/14 11:03"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[주간증시전망] 코스피 5000선 위협…美 기술주 반등에 회복 기대",
+          "cat": "flow",
+          "catn": "수급",
+          "t": "코스피, 기관 매수에 5,100선 유지…코스닥 3%대 강세",
           "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jODBVUG0waGR6X3pRY3kxcEg1cFc4NlRMbG56eFUzSy1BUHRXbDlnbDJJdjJ4MDhpX0wyOEVNYTZvZzlnWjEtbjNzNWx0TlVET2xWcHBYaVBPeVI4dGtjQmtITEgxb0V2bTVQb0xIUWXSAXRBVV95cUxNOGY0QWNJVXppYUg0Y21FdWpNZTJHQVI2VWNueXMzQktPMG95MDU2dElFWFJjRUs5Qk9Id09lUFJlQWNLMk5hZ05JSWg2a0RRZ3lqN0I4REhIczhqMHdhcFJubGRNRUliMmpDUmp5Tzdiak9GZA?oc=5",
-          "time": "12/13 10:11"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41Z29OQkV2MWVXWmZPSTlRdmJJVG5yLUYxMjlqc0Nzb0NkdjMwZDhZazY5QUFWV1ZHb19sbW9BNm1odW12OHdQYm1Mam9Ua3pheEJRSDk4WlN6eVBoWWhmaTBWOV9ZNGtmc3l1NTgzYm7SAXRBVV95cUxOQzRuYnZSYXZ0RGotM3dMS1lKM1g4NlBVTjQ4SVhiTW54cTNBV3RwT25pYVhSOEJRZmlwRE9nSk05U01JZTh0TFdGQWdDb2hJaGQ3elhSQ0dDRkV5c25hWUF4ejZSVVhkWTlPUnQ0VGl2bHpKVQ?oc=5",
+          "time": "12/14 11:15"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "“코리아 디스카운트 해소하면 뭐하나”…AI에 발목 잡힌 코스피 [머니+]",
-          "src": "에너지경제신문",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAybHh3MDE3cEVSZmdraE5RMzhTemludFhtSUQwUEZtVVA0UlFGc3JPbTd0N3gyckJ4SGJGaEotTGRYekpncXd1NTB6MWJTMjU1d3FSWVVjNlRRXzE4bjY1Y1hpbw?oc=5",
-          "time": "12/13 12:23"
+          "t": "李대통령 “韓 주식 지나치게 저평가…지금이 가장 저렴한 매수 시점”",
+          "src": "경기일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUmo1YlVYaE5UeVQ0eFFTbHV3Q1BZWlZ3VVF1TmhGdXhTZmVwcmg1Vm5yd1Awc2NUQjdFYXgwYWxIanlrOEliZnR1UGtQU1lERHFLZ2g3OVBYRGM?oc=5",
+          "time": "12/14 09:49"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[마켓스토리] 아직 오지 않은 산타…연말 산타랠리 가능할까",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saFdIZWRjVU9ZQTBQLVBPT3JJaXl3NENLU1A0NHZidnVoNVNLSThXSW9ZbzA0b0ZGOXg1RWdjaVctZnVMTUdROVY0bS1XMmVydEVlSmZiOHl0Vk3SAWBBVV95cUxQaXBYN2UwUGhLV2ZXY0FWVHVYNTByNEN4eFlPVkNBMlN2REVfWFdHYmszYzl6SjhFMmlSbk5qWXJwSGk4LWZ2b0NZa1ZpWFQ2YktaQ0FVT0tBSE9mVmhuclE?oc=5",
-          "time": "12/13 07:05"
+          "cat": "flow",
+          "catn": "수급",
+          "t": "코스피, 기관 '나홀로 순매수'에 1.89% 상승…장중 5,150선",
+          "src": "프리진경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IRkppdzJudTU3RTRqZ3BZLWROUF9PV1JGVGtwS2xiNUI0R1BBR251ZEN5Vkg2SzlEeVl6QVRaV3R1blpoVDAxR0l0SjAtaUhlMXpGNXM0TER3N0V6VTBHTlFGUHlKaUFJN2RhWA?oc=5",
+          "time": "12/14 12:02"
+        },
+        {
+          "cat": "fx",
+          "catn": "환율",
+          "t": "[외환] 코스피 오르고 환율 내리고…4.30원↓ |",
+          "src": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5QWN6SzFqOTh2RDBSdG0xbHZtV3AwYjVhLVByOWhkaU5rY015bTBjTXc4X2xLOGVKb1NPT3BBdHBFZjlYMjhjVjQwT0VxOWtRLXpWV1oxb2ZBOXEzRjU2bUJzTHhpVU5kZFdaajhpbnNIaDJk?oc=5",
+          "time": "12/14 11:27"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5064.32,
-          "pct": -5.36
+          "value": 5153.4,
+          "pct": 1.76
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 707.88,
-          "pct": -3.53
+          "value": 732.93,
+          "pct": 3.54
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1323.7,
-          "pct": -0.17
+          "value": 1320.16,
+          "pct": -0.43
         }
       ]
     },
     "us": {
       "news": [
         {
-          "cat": "earn",
-          "catn": "실적",
-          "t": "Wall Street Sees the S&P 500 Near 8,600 by the End of 2027. Earnings Have to Do the Heavy Lifting.",
-          "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaFZQUWRfMGxXVkd6cFNCSnllYkZteXl6SXR2VVlWNmNMV1l2V2JVQlYySkl2SFNLdEEwdS1OT3RNYzZ3YTBVakhOcExpc0h5X3kyZ05KV0E5bzRxLW1BRFpJQWY3OWZFWVJfY3pLMldieGNPaWhNd0lfWHdxUVpHWnVFaHdCQjBlc3NMRDBkZlZ1Y251MHpubmVOZ0tWOFZ0SHZ3NGUxMmotU1F5YTBaTEoxbmdUZVlnTXJLWVFIZ3E3TG9MSW40LWhlNkw5ODllTi12LWcwSWNCdw?oc=5",
-          "time": "12/13 17:00"
-        },
-        {
           "cat": "macro",
-          "catn": "시황",
-          "t": "Bear Market Worries Are Growing on Wall Street. Here's the 1 Portfolio Move History Says Is Key Right Now.",
+          "catn": "연준",
+          "t": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
           "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0NPMm1PbFFoZ2FfaW53MmxVcmJ2X1NxYjdxWWJ6M0dnNVh4X2xGbFNncFpOclpGWktIOW1wYUYtODFIMUlDV1luNGUwSEdIcHBTUGlDYnlZb3FDMHNpeFZWT3lkanVDNVZsQlpOV2x1SDJWNVNtemVRY1dxQTlfRkUxM01RTWU4MjhLbk1UcEtXOW5nWEdVUVhwbXVidw?oc=5",
-          "time": "12/13 01:20"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wells Fargo’s 2027 Playbook: AI Leverage Hits Dot-Com Extremes as Wall Street Bets on Another Bull Market",
-          "src": "The Dark Side Of The Boom",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWV6YjBaWkZLd0I3QWkySHNpby1WNG5oSElJQXBJSGJZQU5SYmZDVWtyMkl1NGRRUVJvZE9SaHNud2ZxTUkzcm94ckxrVXBnWlJfSUsyQUNkUjlDcWsxRWU0YWQ0eUYtLWxxMTFWTUFfWk56R3NrVVNOU3ZlRUdzRnJxbll0U2MxNGc?oc=5",
-          "time": "12/13 14:00"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEV1dEZNclZtbnpRemVNNlJlZDBpWTZsa3pCWlhVckpSVWJnTU1TM0d6VXA2U3FPaTZLTG5GNkl4c1pBQXdkLW5wbUlTMFdSaE4zVDdhak5YMVRMV29ac2QybmV6VW9zVHdBZVR4bks1VkgyUTRSbTEyYldwYTRMZjFEOUZha3pPYnpybzY1NkVYQmdo?oc=5",
+          "time": "12/14 10:40"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Stock Market at Close, December 11, 2026: Nasdaq Rebounds 1.1% but Wall Street Ends a Rough Week",
-          "src": "Eurasia Business News",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeThLcER3R2pnTjZvejBHQVE2S1czTEdlRDNqcXlIN21pVmFZU0wyYURhV2pzZWw1VDYtMDZNdEhGU1VyTEVwRmNOVDg0eXhlS2J1b2pfc1pUbndLdmNLZlpjNjF2b1NqOXJ2MFRsajJNdUw0SzlaaHgxdVRMRU51RVZSWTJsSmRVeFI4MDFER2h4eFg3eXZEWFh2VXhGanQwcmpJRmswRG1lbG9mQ2RJblNmTWRPQW5OY2V4UmVGWGJJcGNLYXFWNlppcTRZZlViUEE?oc=5",
-          "time": "12/12 20:47"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "The Trade Desk: Wall Street Is Betting On A 2025 Repeat (NASDAQ:TTD)",
+          "t": "Wall Street Week Ahead",
           "src": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOFNPOWJIempNUnZudGlLYzRwcnN0d0kzSExXS1NVbXZSZ012aHVmUFNMTUtfZ2MydEV2dTIzNEd1UC1yRU5SR1hrUnVUYlhMMUI3dUpHZG9XemkyYi1HUEt1WFZObDlORG9DY21NRFZzakpLZHJUSjNDN09tMWpsZlhwSXo5WkxxeGtmMjdVS0Z4dlktWUJWZXV2dlM?oc=5",
-          "time": "12/13 13:37"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PWUYzdlM3Q0wyT1k1aUFLYVRMNk1SR2xaS3YtVXNuQkptcXVVMzNXZExPaFM0Z3hjUmZqWldEZzV3b1R2ZFVoaEptNWZpLVJSTkhmS1JGbjRDQlh3X28ydmp1OEx5VTRZQjVON0NMc0U?oc=5",
+          "time": "12/13 21:04"
         },
         {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
-          "src": "Jamaica Gleaner",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSXd1M29BMU9kWTkyUVBxMXRwXzVaSUl3eklUQnV0UkpmcllJam96YVZ1ZDVZYlhRUjd6alpVTVRNa3VPU1NvLTJDMVFFZk9VTnIyTEtYTTZwR19Ic2NPX2xEY0EzQ1VscVpZU3RWYTFoNDZFeTNzNlpoak5lYWtPOXFWbkdyMlZMMTNhQzRqelhDcHp1UFVwMENaOUl4bzc4WXU2dGdhQ0RGS3BnU1RZdjhPQkFzblNIM2c?oc=5",
-          "time": "12/13 15:06"
+          "cat": "macro",
+          "catn": "연준",
+          "t": "Wall Street Sell-Off : Stock Market Drops Sharply Amid Sticky Inflation and Fed Rate Hike Concerns",
+          "src": "Crowdfund Insider",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5",
+          "time": "12/14 05:05"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street Fears the Worst May Not Be Over as Farmers Reassess Their 2027 Budgets",
+          "src": "AgroLatam",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVE1lWW12TVAybGpralFaaFphYmxiT3U2MnNWbUN3a0dweS03aUJIYldmYmdKSHVPRDlwQXFjNFZWOUxwendTOG5iX19MQnpGWWRPbDJVdTdFMjc4Q1FuZG9JWVpWTHJHUjRkM3RSOTZaclJLVnhNWnR4dzFmWHFvSndMQk8zOWlqZTMyVGVDbGwwb19uVW91a1FtSVNGZXc1cEVaT0pMdlNSWlE4MmktME9PYzhiMjBjZ3c?oc=5",
+          "time": "12/14 05:46"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says This Happens Next in 2027",
+          "src": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZW5LSklFZE1lUGpKUzRGd0g1OU5JU1daTlF6a1pxcjNUaHdwZTFoUHNobU1RbTlVUnpyY2RncXJYVEF5bXh0ZTZuVGFnS3o4cjlINkxzenFwLUgwb0E5amgzenctM2RWdThYbk9rTkN0MWdqd2l1V0ZUaXgtUzNLb1hxcm84ZUU5QktvUDlYMU50OEhPRGFYN3BvSnBqOXFEcFltWDg2dm51Nm5ydW5lZHl2ZXhTVm9GUjNDWFNTOA?oc=5",
+          "time": "12/13 19:08"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
+          "src": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5",
+          "time": "12/14 01:00"
         }
       ],
       "indices": [
