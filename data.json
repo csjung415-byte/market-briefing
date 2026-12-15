@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15T10:12:22Z",
+  "updated": "2026-12-15T15:56:20Z",
   "markets": {
     "kr": {
       "news": [
         {
-          "cat": "earn",
-          "catn": "실적",
-          "t": "증시 전망 보는 법｜기업 실적·금리·PER로 읽는 코스피 전망",
-          "src": "KB Think",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DTmQ4R3hmaElxZFZ5R0pib3owTGFwMGdQSDZaZERMYTlZMVliMXEtZ1FPNTdGSl9Da0tKX0VMQk8yelVXM2dra2JVZ04yVEhycFJYSmhoQmdKNkpPV3dFZk84dw?oc=5",
-          "time": "12/15 13:52"
+          "cat": "macro",
+          "catn": "시황",
+          "t": "지금?…맥쿼리 “코스피 5000선 매력적, 삼전 44만·닉스 360만 간다”",
+          "src": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRnFUcFZVdEROajd0WTQ5aXY1Yks5ZVE5bFFla1lSUkJ2NndmakJfTjRTaUlQV05MTFRGdjE3QUt3d2ZUSjJ4OWlKSlNGVjRl?oc=5",
+          "time": "12/15 21:30"
         },
         {
           "cat": "macro",
@@ -22,18 +22,26 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "돈 몰린 韓 최대 ETF의 역설…분배금이 코스피 흔들었나",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pN1VxUk5TSnFHX21aX0hRLW5nZzNWaVphQWxHRlhCNGluVExqYUxFeVFIS2ZZZDF3S3gzbnhBOUF4Q09DLVNiNnNNc2RMS1REMVdmX2QxQW9TR1hzYXV1T3F6T1M5blBU0gFuQVVfeXFMTWFLRnZRVUlaRkhHMjZKdy1YbHNBSzdvSzRCZTZmeUhYbmtYTk1IY3d0NUh0d3lKd3pTUm5VcU9KcHVPNDJ4NHBfOERqeG1sYzFZU1RjN3lVSTRwZVFCeGUyZkQ4WEE3MjBEWjhzLUE?oc=5",
-          "time": "12/15 16:19"
+          "t": "\"13억 계좌서 10억이 사라졌다\"…코스피 9300→5000 급락에 멍든 개미들",
+          "src": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwUzF1eTVUaUJWRWcxX3dOWk5kVVoxS2hMTmttRDczQ0VrYklJT2pOOHoxN3QyQzJIVERMZnk5UUZhd19sUUQ5X1pGMkRmckpIYjI2RXVlZWgySnd0eC1QRdIBeEFVX3lxTFBFZzh5RWlQcDBNUl9xTWhXYWNIdkhoTjhoZHp1cUhSTDljazRLT0lrNlF0LTNieWpzUk15N1JUYzRWVXBEMlRQZGFqeEtXT0dKRnlXaDJVZlJSa2FSZXB1Zm15OTZDRmhWclRQZHV2VjNQOXVYRkFreg?oc=5",
+          "time": "12/16 00:00"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피, 간신히 5000 사수...2.4% 하락 5010 마감",
-          "src": "파이낸셜포스트",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UdnNqOUtuZW5sak1uRmdjbGhDdlpzMVc4RFZEQlllY0xwbjFGSGcyem9aVlh0TktVcDF6YmRkbzR2OXJuajBld0FoZjlpczVTRm5DX2tHRnM2QzU2QXduMnlTSFRWZV9OenBER1FWa0l1b3hv?oc=5",
-          "time": "12/15 16:38"
+          "t": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
+          "src": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jd2NxcjFJc244dWNfYmZnQXhWbVpWUjM5aGxiaEJkTkMySlhTWVVJbFZjU1RMaHNiV3I2eVJKZGotSmtRMDNUN3RuWEdEVnJXeFI2UnVUNndDdw?oc=5",
+          "time": "12/15 20:00"
+        },
+        {
+          "cat": "earn",
+          "catn": "실적",
+          "t": "증시 전망 보는 법｜기업 실적·금리·PER로 읽는 코스피 전망",
+          "src": "KB Think",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DTmQ4R3hmaElxZFZ5R0pib3owTGFwMGdQSDZaZERMYTlZMVliMXEtZ1FPNTdGSl9Da0tKX0VMQk8yelVXM2dra2JVZ04yVEhycFJYSmhoQmdKNkpPV3dFZk84dw?oc=5",
+          "time": "12/15 09:30"
         },
         {
           "cat": "flow",
@@ -42,39 +50,39 @@
           "src": "산경투데이",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRjR5LWdOQzlKcXR5WWtKY1NFdGpublhmeF81QS1WYm1UbklvX1JjbjZxbndfWFZnckZYVGFUZlVkRmgyU0lpRVc0OWIwQk5FdDlWa0Fhdmlra1JtOG56ZXRBZGVGMDY4bzFJZXhyUmLSAXRBVV95cUxNemJvb1JXbUJDdUJ6VUtmdE9qMnhyNC16WDBkOGVyYWhZaFBQcXdRaGdGcHZGODZsQVcyY1dnVUVTVms2VEo2SDJKd0lBaFZSQjhuaDZZVExiS2g5YUdkbzRKTHctZGpQVWRGM2paY1BVQURhSw?oc=5",
           "time": "12/15 16:40"
-        },
-        {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "코스피, 5000선 ‘턱걸이’ 마감...삼성전자 2%, SK하이닉스 3% 하락",
-          "src": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1pPQ1AzSEpPWkhrRGF3QWh5YkY4OE9VdkVTY3duUDJMbExKYlJrOUNldzgtMzRMRmh2OUJwc1FTTGl3amNXLUk2TloxbTItMXNIaTQ4bnRwOWNuakVCLVpKMnZkVEtBUnFZVm90SXM2dTFfX3BYMHRFdzd5VFVjdg?oc=5",
-          "time": "12/15 15:53"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5010.04,
-          "pct": -2.36
+          "value": 5131.24,
+          "pct": 1.32
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 740.52,
-          "pct": 0.86
+          "value": 734.17,
+          "pct": 3.71
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1339.58,
+          "value": 1339.59,
           "pct": 1.23
         }
       ]
     },
     "us": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street’s New Problem Is Too Much Stock",
+          "src": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjlmbDlCTnVpaGlScU9Rb2pHYTFtY1VPSUxlYjRveW5CUlJ3SjRyWWMwVmZieW1fQ1UxclN0alZLcTl1ZjBKdDc4Z0kyRlBETjFJdXllVXl2QTlQR0pwWDl6V3kzQy1jTmpKanc5bEJxTHF0ZnlrTGc0a2FvaUZCd3l5S3ZXekwzeWlmTUVkRkdNY0d3ZjJ2MjhuT0Y2Zw?oc=5",
+          "time": "12/16 00:24"
+        },
         {
           "cat": "earn",
           "catn": "빅테크",
@@ -86,62 +94,54 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks",
-          "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU8xVkNRZkZKdHotVjVUYy1CdF9WYW83NjVYX1FaMFZJcWdDMjJqQWoxZ0F4RXIyVTNrSW0tRW5tUkZvN3dMczdVVWpJU3JkbHU4X0JSSzJXd1ZvLXV6aGlPaUJLMDR0aWE1eG5kTm5LVS1WejdKQ2d0N1JwNFBQeGtyNUlVa0E3ZHN0Z1JPUGlVaWl6MHM0ODF1NG5VMEh1c251d3EtNkR5OTF2VjVJWURjb0NqSUs0X1Nvdm9IRjBkOEI0?oc=5",
-          "time": "12/15 17:23"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "European stock market open: A tentative start as Wall Street looks to bounce back",
-          "src": "investingLive",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWmxNTjFoblBtQkV4dnAtY09jVXpySWVFNDJwZUt1Z3ZVeU1FOERRTHdkVGRkeUZHMjNaNU5NVnFfckdSVm9mU1M4OUFLVG12U3g1YVZQeFJrb2tKV2lwV2pCRjJiRUVQOWdlR3dobWQtTmtZNnFEdXNfMldSLVR3Uk5ZVTYxY04zX0Y4U25yLVc5cXBCckhPQlZoX0NZaW5WaHZ4alFLSUs5UzJQSmRZa09UUUw?oc=5",
-          "time": "12/15 17:24"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "World stocks drop after Wall Street ends lower in a shaky day of trading",
-          "src": "LancasterOnline",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPamkxdUlMSkxpZUk0TnlFYnNUUzJsVHZYVXZvbHRJb3l2RjRock9rRzdTeUFXR2R6aGM4dWhiZEZBWXZQekw0YXhRTjBTcnlzUnR0eU5IbVF3YkVzczhWbkUwRWFRQUFEQ2s2MFFqdnNGNm12QVMxNDI1ZDYtMVdydGlXVS16NjdZX2thak9fV2FacUY1ak41d1BzSVlUNVJ2QVFpMzVFZmF2akZVMm9SRTkyYjQxLVJ3T1FQM0VDS0VoWDQyNDJWaklRNjZJb2x0a0toM3dxdDlkZ2czMURzLXFhZUJONkhqY1dBX2RKOEJpWXVmUnRLUnZmTVhwVGktWkE?oc=5",
-          "time": "12/15 18:51"
-        },
-        {
-          "cat": "earn",
-          "catn": "실적",
-          "t": "The stock market is pricing in an earnings collapse that may never come",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYnhsMndERlRRN293SmhLSzVsQnRCOUFqSDdJWGhwT1pOOUphbVotU195a25mb1kySVB3VWg2b0xuX2ZPRldkODBhNU1Ydlc0dERKLWtvT2YtbzlTdWlVS3l5NEhhOWFQcFhRLXpkVmh6RXFycmFRMW9wdEtXdlJBbVJsM3d3Ymw1emNzZUpxQVNDMlRDcFNZa2Fmb3dseTlrNm1walZTWVhhZU0xS0N4TW92cldlVjNkZ0VaeXFzNmFsY0JGa0s4?oc=5",
-          "time": "12/15 18:42"
+          "t": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
+          "src": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQczA4RnJtcDY4YklWQjZGcFphS1ZHMTdRWDdnT1ZRRGhSSEhwRDZTaDBQM2F5ZzVwdE5vQjFZYy15LXNXY0g4dnE4b2tCYlotU2xIZTB6MU94cEc5d3A5SGNXa1R3cUphY0hnSndQd1ZuVmtGekcwUkczSXJLS0htTmNVak13WVFMSnI3OGE5QlF1REVZdTM3QXJWQXBkVF9KcHBqOU9UWGhGVXN1N29N?oc=5",
+          "time": "12/15 23:36"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "UK Stocks Beat Wall Street as Ultimate Hedge Against AI Turmoil",
-          "src": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUElvM1o1ZVFQOGtaMHl3M3pJWVZVQW0wRXBqdlpZTE5ISUwxRDhKbk4yQ2tYZWduSWt6V04xNEdkOFE4WDZ6ZEtEcTlRZVNUUTJ5MjdOdFJhcldDaVdyclJwT3B2U3lCNnNsWFRBZDFITGRWbEJSemNjd1oycVFWZlB4RGtiRGE5ZWx5akY2ZlQ3N2ZmTzVmcExCQldpM252UFVkZXlYT29xWWpneUhQWA?oc=5",
-          "time": "12/15 16:25"
+          "t": "Stocks waver on Wall Street as Big Tech remains unsteady following Monday’s slide",
+          "src": "Idaho State Journal",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbFh5WUFCcTV2MUVaU2lsb0dxTWVXc2xJMVN1TjBFRG96WXRKZjJjVDhjR2VPQlpwUEhYZFRCYmVKVVhFbzRmb054UVFVc2d6bzlINndhSXNKMXVadmxxWTcwM25NN01zbXJSeWttYjh4bGdaNlpvZVpTemZZU0p3dU9MYUxVQ1A4aTQ3ZUZ6SDlNcFNoM2lfZGRiMi1KN1VNOVAxU2Z4SE5KOFR1WmctbGpJOFhadkFqVUV2bFFqdUhLQnVmUkx5a2J0cmZta2xVMTBzVElYTTJYd08yb2VYM1BkT0ZYQzF2ckVlbnFHaWQ1Um1oQ0FNVHlTa0M5dw?oc=5",
+          "time": "12/16 00:15"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Why Wall Street ETFs May Rise in 2027 Despite Growing Market Fears",
+          "src": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcFdrcnFWQWNtWV9fNHlkRnkyQlZpSFZPSzkzRUpGWHZ0cEoyZGF3Njk2aVBVX1lPLTlWbmJKdnF4cmZJZVNHRTdlZkZTdXdsemxzTS1aeG9FcXpDeE5Vem5xb01pOEcxcHhMMDBKSGZSYkk0WmE5dWZrZlRMUkJIcUJDUktjMnFVSmRET2ExOGFyQzdoRVdZcDVzT1VHbVF3eWNMaDFUTnhYa3VfZUZ3alIwYTFlMFFxWmVsRXdlSQ?oc=5",
+          "time": "12/15 22:00"
+        },
+        {
+          "cat": "earn",
+          "catn": "실적",
+          "t": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5",
+          "time": "12/15 19:02"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 6984.58,
-          "pct": -1.15
+          "value": 6953.64,
+          "pct": -0.44
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 23308.75,
-          "pct": -1.18
+          "value": 23320.24,
+          "pct": 0.05
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 48499.55,
-          "pct": -1.01
+          "value": 48051.15,
+          "pct": -0.92
         }
       ]
     }
