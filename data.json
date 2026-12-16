@@ -1,80 +1,71 @@
 {
-  "updated": "2026-12-15T15:56:20Z",
+  "updated": "2026-12-16T06:01:22Z",
   "markets": {
     "kr": {
-      "news": [
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "지금?…맥쿼리 “코스피 5000선 매력적, 삼전 44만·닉스 360만 간다”",
-          "src": "문화일보",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkRnFUcFZVdEROajd0WTQ5aXY1Yks5ZVE5bFFla1lSUkJ2NndmakJfTjRTaUlQV05MTFRGdjE3QUt3d2ZUSjJ4OWlKSlNGVjRl?oc=5",
-          "time": "12/15 21:30"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[증시-마감] 코스피 2.36% 하락…막판 뒷심에 5,000선은 지켰다",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rTjRiYWljUVZnd1NQdkNtWnJWMks2Z2dyT184bVNVenBKMDB0N0hGN0JEeXFqcDl1S3B1SGZPeW5ISVpvSTFrSjU5dkNJbC1TeWt5bTFyMjhteEM3LTZJeThmdmhjYkdIMzdySnoybXg?oc=5",
-          "time": "12/15 15:55"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "\"13억 계좌서 10억이 사라졌다\"…코스피 9300→5000 급락에 멍든 개미들",
-          "src": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwUzF1eTVUaUJWRWcxX3dOWk5kVVoxS2hMTmttRDczQ0VrYklJT2pOOHoxN3QyQzJIVERMZnk5UUZhd19sUUQ5X1pGMkRmckpIYjI2RXVlZWgySnd0eC1QRdIBeEFVX3lxTFBFZzh5RWlQcDBNUl9xTWhXYWNIdkhoTjhoZHp1cUhSTDljazRLT0lrNlF0LTNieWpzUk15N1JUYzRWVXBEMlRQZGFqeEtXT0dKRnlXaDJVZlJSa2FSZXB1Zm15OTZDRmhWclRQZHV2VjNQOXVYRkFreg?oc=5",
-          "time": "12/16 00:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "'5천피' 간신히 지켜냈는데…개미들 술렁이게 한 보고서 [분석+]",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jd2NxcjFJc244dWNfYmZnQXhWbVpWUjM5aGxiaEJkTkMySlhTWVVJbFZjU1RMaHNiV3I2eVJKZGotSmtRMDNUN3RuWEdEVnJXeFI2UnVUNndDdw?oc=5",
-          "time": "12/15 20:00"
-        },
-        {
-          "cat": "earn",
-          "catn": "실적",
-          "t": "증시 전망 보는 법｜기업 실적·금리·PER로 읽는 코스피 전망",
-          "src": "KB Think",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DTmQ4R3hmaElxZFZ5R0pib3owTGFwMGdQSDZaZERMYTlZMVliMXEtZ1FPNTdGSl9Da0tKX0VMQk8yelVXM2dra2JVZ04yVEhycFJYSmhoQmdKNkpPV3dFZk84dw?oc=5",
-          "time": "12/15 09:30"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피, 외국인 2.8조 매도에 2.36% 급락…5,000선 턱걸이",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yRjR5LWdOQzlKcXR5WWtKY1NFdGpublhmeF81QS1WYm1UbklvX1JjbjZxbndfWFZnckZYVGFUZlVkRmgyU0lpRVc0OWIwQk5FdDlWa0Fhdmlra1JtOG56ZXRBZGVGMDY4bzFJZXhyUmLSAXRBVV95cUxNemJvb1JXbUJDdUJ6VUtmdE9qMnhyNC16WDBkOGVyYWhZaFBQcXdRaGdGcHZGODZsQVcyY1dnVUVTVms2VEo2SDJKd0lBaFZSQjhuaDZZVExiS2g5YUdkbzRKTHctZGpQVWRGM2paY1BVQURhSw?oc=5",
-          "time": "12/15 16:40"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5131.24,
-          "pct": 1.32
+          "value": 5048.2,
+          "pct": -1.62
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 734.17,
-          "pct": 3.71
+          "value": 732.89,
+          "pct": -0.17
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1339.59,
-          "pct": 1.23
+          "value": 1349.68,
+          "pct": 2.0
         }
       ]
     },
     "us": {
       "news": [
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+          "src": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5",
+          "time": "12/16 06:37"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Oracle jumps but US stocks close down as energy shares weigh",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+          "time": "12/16 09:55"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year.",
+          "src": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQnF3UzdWNjl5SGtWb0hJOFdIc1lsZWJmMG9yRWhuZ09vMzN1a2pLWTZod0o0T0ZkVXZXemFDakhVblZVcndqMEx5WDVEb1hUOFFNc3l5ZlhETUNHUm15Zl9MUEVsV0pMWFBjd1hXM2M0cHR6X29YT2dpakJDdnNOeDhGZmtoM0ljbWFHc2NCak9fdjBwZEtNblFNaXdtSWhSMllyV3hyYWNyNGE2TElSalNJSWhiYXllQXNqREpIMkR5TUh0b09Waw?oc=5",
+          "time": "12/16 05:16"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Wall Street falls as Nvidia, AI stocks lead market selloff",
+          "src": "The Journal Record",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelRyV1JNYjAzeE9DWDU2eTRVdjUtY09nRnpELVpfZ0ZlYlB5Sk9DanRLeURGcTlEYjg1SmFhdm1MRUd6VEI1d1dyZjBNcnhkbEFFeHpjbmJtaEtFSnlVQmRUV2ZkOU9saVAxLUZUb1kzY20zd01pRWtobEVtTnJFR1JjQW1JUGFXV3JrMXJWZw?oc=5",
+          "time": "12/16 04:52"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Stock Market today, December 15, 2026: Dow Erases 2026 Gains as Oracle’s Rally Fails to Lift Wall Street, Gold at $3,695",
+          "src": "Eurasia Business News",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVnVmOE9RbzhaTjVZVW1TdVVLS0w5cHJnWlpGS25zMmk4Uk50aXVQMkZITUdPSjFkUGtLMnA5Y3V4cDd4TWhhUnZfYURaRDVfRjMxc003UnBFajN1TkowQmRoR0wwYzFxdmdrQlIwc1dHNVNxM3Q1VXNUMG1hckVCenUzaGlQV0trRllVTlY0UEd3U08yVEpMS3ZJaThobDRjdlA4d1JSY0trWWlWS3E2UHBXUlgzc2dxeDB2dFdSUG1jYVFJTU9NcDNMUkQ3ZFN0RXB0NGdVU2l5NFlBeUVzanBkWWdhQUs1dTJCSVNB?oc=5",
+          "time": "12/16 08:36"
+        },
         {
           "cat": "macro",
           "catn": "시황",
@@ -82,66 +73,26 @@
           "src": "Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNjlmbDlCTnVpaGlScU9Rb2pHYTFtY1VPSUxlYjRveW5CUlJ3SjRyWWMwVmZieW1fQ1UxclN0alZLcTl1ZjBKdDc4Z0kyRlBETjFJdXllVXl2QTlQR0pwWDl6V3kzQy1jTmpKanc5bEJxTHF0ZnlrTGc0a2FvaUZCd3l5S3ZXekwzeWlmTUVkRkdNY0d3ZjJ2MjhuT0Y2Zw?oc=5",
           "time": "12/16 00:24"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street indexes fall 1% as AI concerns persist",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-          "time": "12/15 09:41"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQczA4RnJtcDY4YklWQjZGcFphS1ZHMTdRWDdnT1ZRRGhSSEhwRDZTaDBQM2F5ZzVwdE5vQjFZYy15LXNXY0g4dnE4b2tCYlotU2xIZTB6MU94cEc5d3A5SGNXa1R3cUphY0hnSndQd1ZuVmtGekcwUkczSXJLS0htTmNVak13WVFMSnI3OGE5QlF1REVZdTM3QXJWQXBkVF9KcHBqOU9UWGhGVXN1N29N?oc=5",
-          "time": "12/15 23:36"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Stocks waver on Wall Street as Big Tech remains unsteady following Monday’s slide",
-          "src": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbFh5WUFCcTV2MUVaU2lsb0dxTWVXc2xJMVN1TjBFRG96WXRKZjJjVDhjR2VPQlpwUEhYZFRCYmVKVVhFbzRmb054UVFVc2d6bzlINndhSXNKMXVadmxxWTcwM25NN01zbXJSeWttYjh4bGdaNlpvZVpTemZZU0p3dU9MYUxVQ1A4aTQ3ZUZ6SDlNcFNoM2lfZGRiMi1KN1VNOVAxU2Z4SE5KOFR1WmctbGpJOFhadkFqVUV2bFFqdUhLQnVmUkx5a2J0cmZta2xVMTBzVElYTTJYd08yb2VYM1BkT0ZYQzF2ckVlbnFHaWQ1Um1oQ0FNVHlTa0M5dw?oc=5",
-          "time": "12/16 00:15"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Why Wall Street ETFs May Rise in 2027 Despite Growing Market Fears",
-          "src": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcFdrcnFWQWNtWV9fNHlkRnkyQlZpSFZPSzkzRUpGWHZ0cEoyZGF3Njk2aVBVX1lPLTlWbmJKdnF4cmZJZVNHRTdlZkZTdXdsemxzTS1aeG9FcXpDeE5Vem5xb01pOEcxcHhMMDBKSGZSYkk0WmE5dWZrZlRMUkJIcUJDUktjMnFVSmRET2ExOGFyQzdoRVdZcDVzT1VHbVF3eWNMaDFUTnhYa3VfZUZ3alIwYTFlMFFxWmVsRXdlSQ?oc=5",
-          "time": "12/15 22:00"
-        },
-        {
-          "cat": "earn",
-          "catn": "실적",
-          "t": "US Stock Futures Rise After Oracle Earnings Beat as Investors Await Inflation Data and Bitcoin Falls: Dow Jones, S&P, Nasdaq, Wall Street",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcjNqTUV6SlZKV2lrVVlvdUszSjJpTzdCVkRjUUdNZTF0cERPek5aZS0wUkEwVWR1Rkd6YlpBVVdfcEdIX0FwQXlCQ0dlOE9nMVo1WjRxTEZNWEdkVURJZktRcng1U3lMSEx5cS14N1N5aDB5d0lEdFFsNmhYWlhkTUxUMGVFd3M3LW9SWVVFc1Nwa1JPWDlNdQ?oc=5",
-          "time": "12/15 19:02"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 6953.64,
-          "pct": -0.44
+          "value": 6984.58,
+          "pct": -1.15
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 23320.24,
-          "pct": 0.05
+          "value": 23308.75,
+          "pct": -1.18
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 48051.15,
-          "pct": -0.92
+          "value": 48499.55,
+          "pct": -1.01
         }
       ]
     }
