@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-16T21:17:13Z",
+  "updated": "2026-12-17T02:04:56Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "돈 몰린 韓 최대 ETF의 역설…분배금이 코스피 흔들었나",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pN1VxUk5TSnFHX21aX0hRLW5nZzNWaVphQWxHRlhCNGluVExqYUxFeVFIS2ZZZDF3S3gzbnhBOUF4Q09DLVNiNnNNc2RMS1REMVdmX2QxQW9TR1hzYXV1T3F6T1M5blBU0gFuQVVfeXFMTWFLRnZRVUlaRkhHMjZKdy1YbHNBSzdvSzRCZTZmeUhYbmtYTk1IY3d0NUh0d3lKd3pTUm5VcU9KcHVPNDJ4NHBfOERqeG1sYzFZU1RjN3lVSTRwZVFCeGUyZkQ4WEE3MjBEWjhzLUE?oc=5",
-          "time": "12/16 18:33"
+          "t": "이광수 “한국 증시 성장통 겪는 변곡점… 회복 시 코스피 80% 이상 상승”",
+          "src": "천지일보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBORXRTUTV2b2pVN1dBYUlrMW9fWldDcGtIX3NDVEV2UDJDdzlUekhyZXRYRDR6LXpOM2t3TlZhY2lxWlVJdXlEZmJqbEd3NnBUUURLWFI0UkM1TGFyRlNWSU5EclB1MVZ6bFE?oc=5",
+          "time": "12/17 09:54"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "떨어질 땐 ‘팍팍’, 오를 땐 ‘찔끔’…코스피 반등장에도 속터지는 개미들",
+          "src": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55SXZ3dlRXaHduVlFhSnlqNFdvU0J6TC1uTXVQLVlqbGNyTFIyb2FBM0lHOVNyTXNDbVE2ZGQ2S3cyaWt0bG16aFJOSGtQQWJXaFE?oc=5",
+          "time": "12/17 08:29"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "2026년 주식시장 30일 폐장",
+          "src": "스마트투데이",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tTC1hajR0d2lOUjMzclROTEZqMVA5ZkE1bDRtSzFRYkR6RUQ4UkE1d0hJVDZsMWs2UTFtZWlvS2ZWNmRYVlhCZjZPZndsRjZuVVB1dHJpeXRhUmFneTRr?oc=5",
+          "time": "12/17 10:19"
         },
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "코스피 2.7% 급락, 4,800선 후퇴…외국인 9거래일째 매도",
+          "t": "코스피, 美 반도체 훈풍에 5,100선 회복…외국인 10거래일째 매도",
           "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3OWd6WFZlVnhXdVRDOU9WR18xa2oxelU4Zk5SVXc3cHJqd2NUb1VRM2dxeEN6WDZPa1hmdHA5MXNtcWFxa1lHbzJmVExURDdYNHZJRUluUFRBcHY4R3NNT2lwY3VUSUxibnp6cGZqUFXSAXRBVV95cUxPeUJ2VjRfMkF0M003ODJjMmYybzZmNTd5UlZkbmJORVE2WFZpRWhKMGVKYm43a0pjTnZXYWYzbjluekpVdy1vOEZxQ0o1cUE2TlJEb1dQNXE2WHBBcGV6b3Z0WWI5ZTRfZmZDLV9iSklCTzJrbw?oc=5",
-          "time": "12/16 14:04"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSUDN4dktfZU0tU25qd1lJMWh0dVB5MUdDMEI2UjJGdnUxa3pwVEpqV29SaTkwVHBka2RNQmZGdy1kWVBheFoyRXB2ekQtbTNsZjhfWlVUS2pSTkM4RnFDbHFvRjg5Y0p2dTVHbE5OYmzSAXRBVV95cUxPRUpRemgwVWJraHNialFyOTlsaHBIaC1zd01LQlFDN1BDOFdtbHhqOVVPYlIwbTFrWG9TVjM2RG4zRHFNSXJMUU0xZ0gtZ1QwU3licGlKd3JfYkhpb29Cb1R6SHdENF80NWhxc0hEczltd0k1eg?oc=5",
+          "time": "12/17 09:42"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "전약후강 코스피 반등, 코스닥↓",
+          "cat": "sector",
+          "catn": "업종",
+          "t": "메리츠證 \"코스피 급락은 글로벌 반도체주 재평가 여파\"",
+          "src": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1cUFrTVFXOHFzWnQ3NTNPTEpiWHFVUVpGV3dNSW94YnJIbXVvZmwtUWxhbmdFREcwbWdpWjFoLUp0dk9zUFZLbGt5Q1ZEamVtQU13YnFUWWU1MVdMVG5kWmlrMkwyQ040Q2YwSm95bWQ?oc=5",
+          "time": "12/17 09:49"
+        },
+        {
+          "cat": "fx",
+          "catn": "환율",
+          "t": "[외환] 코스피 강세에도 소폭 상승…1,350원 초반대",
           "src": "KB Think",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YNHZGZDZxY1ZRQWhiRkpReHQ1bmdOUlNHRlN4TktQUlBpdFFleW1sZlNzWWJnUmNzakFqLUhadVduVG9zNW9UVVNURGV5bDZKNWFaaGVvX2ZUSXRrWmxKZUFTWkl3VXVIeVFwbw?oc=5",
-          "time": "12/16 16:08"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피보단 코스닥, 대형주보단 중소형주?…증시 판도 바뀌나",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nQVRUTXA3dlBTY2NSZXp6NkJoZ2ZCeUtiX0VSTTR6UkVIUG8zOHlDcFduUkExblMtVW5xaXZTa1BJVDNYRzRYX2gxYUxmZWhMM3c?oc=5",
-          "time": "12/16 14:25"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[증시 마감] 코스피 1.78% 내려 5,039.69 마감… 코스닥도 소폭 하락",
-          "src": "CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LWHZYRzJIZ0RITWFlSlRlZGN3NmNraW1VeDZyM1dDNEtrQlZOdWczZy10T2RmcUZ6QlBPYV9LeHpsdnZkOW93YmRqSFZqanA2T3JQRDRlUnAxX1J3VGktZ3A2bw?oc=5",
-          "time": "12/16 20:10"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[1216마감체크] 코스피, 장중 2%대 하락 딛고 5000선 회복... 코스닥은 하락",
-          "src": "인포스탁데일리",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZEd6TllPZExTV0w2bnd0c2lRbjQzZnRfSEpQd2VPUHBvWE56ZkQ5bG9ldGtKQUFCRFBxdU9rS2RaRGlNS1AwQjZ2N29HZlE2NDlBR0c0dV80bU1xbVNONEhaZ21uUzdfZUpSUEVwaHpTRkhhVHc?oc=5",
-          "time": "12/16 17:08"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WMTdfMnZiMXJSNDhaNjllNnFzSWIxNW9SWXFwRW1kTG9JTnAzM2Z6RHROMDJfbXBzemYtRHpfUkg1NTFSclJ4OG1LdVpCUHYzTEYtclhockUyNURjaWpnS2Vza1hQMjdmWDNuS0JtbUVhdw?oc=5",
+          "time": "12/17 09:25"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5010.04,
-          "pct": -2.36
+          "value": 5138.54,
+          "pct": 2.56
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 740.52,
-          "pct": 0.86
+          "value": 741.86,
+          "pct": 0.18
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1355.61,
-          "pct": 2.45
+          "value": 1351.95,
+          "pct": 0.82
         }
       ]
     },
@@ -78,10 +78,18 @@
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "U.S. Stocks Rise as Tech Bounces Back",
-          "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
-          "time": "12/17 04:19"
+          "t": "US stocks rally, powered by tech shares",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+          "time": "12/17 09:14"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+          "src": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+          "time": "12/17 06:44"
         },
         {
           "cat": "earn",
@@ -92,12 +100,20 @@
           "time": "12/16 20:00"
         },
         {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "2027 stock market outlook: Wall Street sees gains but cuts forecasts amid rising risks",
+          "src": "Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0drUl9FbmxkSVJ6SC1QVTFPbWd2TVRBUzYtNVVBYUhpRzR5MDFpLWhBNXF4aEd6azFGQkxJYXEyVm9OVUtOUjFwc0hBdG4xdVlmR2dZdEFYYkNuTFFiazVJM2pqOUNFOHhDdS12WHEtNUJWbDhGTC16Q2dBOEFEMQ?oc=5",
+          "time": "12/17 08:23"
+        },
+        {
           "cat": "macro",
-          "catn": "연준",
-          "t": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
-          "time": "12/17 02:23"
+          "catn": "시황",
+          "t": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks",
+          "src": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG9Vd2JMX0xhRWlzRm9SMUpFMDhGa2EtSS1LME5LNzhOczF2b0dTOEF1MlUyb2ZDMm9ka0FFcEgwamdjNndacXBWcVVUQmRSMUhiMGVXdVQ0UEhncUxXSWtkT2dfTVBoZUZPNVA4QkRJa0NLa1hNVlJqZWpOR2xmdTllNGhlOXYySTZZVk5uSnU?oc=5",
+          "time": "12/17 06:39"
         },
         {
           "cat": "earn",
@@ -106,22 +122,6 @@
           "src": "Idaho State Journal",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQUJmNWhIckcyeVlNMXJENkFMZXdYZFA0dUFFRHVxY2NFT0VGV0Z4R3BvbFJDZjYyUFJqZ2dhNE5YLThZVzZzWjBxLWV0aWlNU1lKUGlWRmE5SW1faExPa1RhdHktM0xVelR1ZUNzSmt5VHNQUFNxSHRWV0V4TUZXTGM0RzBybEhPWm1EaXM5Z01HS3pBSlRPcFZDYjY3Zk5wQ0RrYzF5QU14YmN0cmNIQkxkYUNuWlQ0alBsUEF3U09VZjdpZUpWcDY5ZWYtTjFTOUdWVmRLTWczMnlJUGw3eHBpLWhWRkd3RmtBZEw5NkVfQQ?oc=5",
           "time": "12/17 03:34"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Nvidia leads Wall Street higher, even though most of the US stock market is falling",
-          "src": "San Bernardino Sun",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MOWp3MVpUNU5BQi1UVWpQejZqTFAxQXpQaXRQR2ZldTJmbTYtTXJEZ2xyYzRmSGJWbUkwQ3BHNDNlTzFuTzZzMjBfNDlMMWdwdnRMSk9DY2dSQlhmRGgyZVJwSnRJMko0UXVJOG9zcXM?oc=5",
-          "time": "12/17 00:56"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks",
-          "src": "Barron's",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG9Vd2JMX0xhRWlzRm9SMUpFMDhGa2EtSS1LME5LNzhOczF2b0dTOEF1MlUyb2ZDMm9ka0FFcEgwamdjNndacXBWcVVUQmRSMUhiMGVXdVQ0UEhncUxXSWtkT2dfTVBoZUZPNVA4QkRJa0NLa1hNVlJqZWpOR2xmdTllNGhlOXYySTZZVk5uSnU?oc=5",
-          "time": "12/17 00:55"
         }
       ],
       "indices": [
