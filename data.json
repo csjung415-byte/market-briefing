@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-18T01:16:53Z",
+  "updated": "2026-12-18T17:46:49Z",
   "markets": {
     "kr": {
       "news": [
         {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피, 美 증시 급등에도 보합권 등락…외국인 11거래일째 매도",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QMThkNVA2N3dFeExWWmxFQmppdndzZ2hfZThXNHdtdkYzLUJwZTNjbGtCRVU1M29JQS16TFctdFFmQ3JJdDBRckgwZ1JXZmdjQ2otZExJOUhaR19fWGFNd0lOeTRnaVIzWmxVcEVHVmrSAXRBVV95cUxOdDVsNkIwTEFhNVRTZjNBX1NpdGlpUGRvUzVTWmFibmY1Z2tUbmVsTHFkc0g1V3duUUhQYjFWNEx4bnBaTWxiZ1JGOGFfVWQ2cHNnZkwxajRFdzZGaG1XM2UzeERyQTBqWEVuV29STW4xdzlVbg?oc=5",
-          "time": "12/18 09:54"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "외국인, 11월 국내 주식 20조원 가까이 팔아치워…석 달째 순매도",
-          "src": "경기일보",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hdWZJeERvTm9DbC1lRU44ckpGSUYyT2F5Y0VrbkpBeEh4T25NMUtwYm1UZUJGR1BIV28wMVF6b3FDRnF4OVUydnZ1LVAtUDV4aWYwZXAzR0dJWFk?oc=5",
-          "time": "12/18 08:08"
-        },
-        {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피, 0.16% 하락한 5,145.57 출발…코스닥은 0.55%↑",
+          "t": "[증시-마감] 美 증시훈풍에도 갈피 못잡은 코스피…사흘만에 소폭 하락",
           "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ydzExdTE5SVNBVXAtcVU5N3ktcWhucy1aUm1UXzZvdFd0bGk4dElseUhicExzOFpCcjdyNzVYdEp3ZVFjTE55M0VXMzZhZ1I5bVdsUXRmYlN4dUd3NFlTY2xEQ1ROYlhzZGJ1djVKN0bSAXRBVV95cUxQc1B5S29UYXZ4aV9abWM5eTNzdTcwY2FaTGRCVHc2aWUyQmUxcm5URVZJbzdLZHp1NGFpamZPQUVGR3pBZ1kteGYtcjBIbE96dFhPMlpPRVRMQmhZbFl4SE9BcVRadWNWRU84eHB6eU5IX1Q3NQ?oc=5",
-          "time": "12/18 09:02"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52S01OclBEWVNndW9JWEc3alJ3TmExQmpwZi1nS0JfREhCelNvRHNqa0pnb1p0TS0tYVBYakp5Nk5JQmtOOXRzTFgyc0sxbjFRYXRBaHZ1Z00wVHpBcjd2UElmQVcxeE00YjV6dHFxaHQ?oc=5",
+          "time": "12/18 15:55"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "코스피, 외국인 11거래일째 매도에 하락…5,150선 방어",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05eUF5QVJnbjduNVFSWGRBNVFWbjVfMnF0MDdacEJuSnFaWHpXOVlxR0FLVXc5aDVaUTZhTjVQTEVjVjVuX3lTdlpmWE81eWlFSXFHT0V1WFpqblJValloWWFCRjJyNjBobkVKZnZ5TDbSAXRBVV95cUxQdHlvdFVoWHZXWm5LZ0pjeEdreGkxM0FvR0hMMVpESGtJdjNJUDVQX0hORUNrZzUtVnlVZ3NxMkxHYTJYcHlseEM0Yms0VERpUmN6M21SRDhEVUVrOHVGRHBvZ20xMEszZElMWjBtNHk1ZEpSQw?oc=5",
+          "time": "12/18 17:14"
+        },
+        {
+          "cat": "sector",
+          "catn": "업종",
+          "t": "[개장] 코스피 상승 전환… 美 반도체 회복 기대감",
+          "src": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MVXNRX3JadWZaaUVfbmtwdWtsMXhUVzZ2bHVIYkN6SHc3MGNrN3JqUTNNc1BibkpjaXI5SWFrZUlkdl9QZWUxOFA5Y3dsZ0t4Q3ZRaGhHZWQwdVVWNzY5Q3kyYndBS0VfakhVWXdob1_SAXRBVV95cUxOMDBsV2hLYTZUSXMwU1dsYjB4dUkwdlVaSWJTR08xWkNzMUpoQzdJdWFWQ1JHWDZjNVFfempGazhoVHhPeVVyVFoxRlFEdXR1czVCX1dIOVk3TDRELXJUaFlVbWtIR2R5NG84cjU5YjgtS1pSeA?oc=5",
+          "time": "12/18 10:23"
+        },
+        {
+          "cat": "earn",
+          "catn": "실적",
+          "t": "5조5000억 외국인 순매도, 마이크론 실적 전망 부진에 코스피 주춤",
+          "src": "주간동아",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TdnJiVTlVY3VQU0cyWXJFN1hQcmFKTEFJSjQ2bTVqM2tXZGRBVXYxQnpDeGtUS3dVU3JVc002NXM5MS1BZ0RaTlF0eWIxUDBWOEk0TEhVajhMU0dhQXNGNlEyZVdzc2d2?oc=5",
+          "time": "12/18 17:25"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피 회복에도 내 주식은 제자리…반대매매 현명하게 대응하려면",
-          "src": "아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYRTVDcUZkLXN2SUsxekJsS2NGc2xESW9PNmZYeFdCLVIyZEJ6SHVaRERUTHZ1dzdlRnNGSVdKaEs4WmxLMXByQkw5RTRUZ2pWLTZXd3daVE54UmxaTjRxOA?oc=5",
-          "time": "12/18 09:27"
+          "t": "미 증시 반등에도 힘 못받은 코스피…마이크론 '셀 온'에 상승 탄력 꺾였다",
+          "src": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rV1NSUnBkVWZ0N2JtZk00d3ZWRk0ySFRUbUZUV3pSVUpHS0xXeE5Sdy1pOERoTXRfVVBHbmJhZXdZeWRHRkVQS3l0dVFGTi15andMZkVnWWY5UQ?oc=5",
+          "time": "12/18 16:03"
         },
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "외인, 석 달간 국내 주식 65조 순매도",
-          "src": "스트레이트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnNm52czhaR2EzajdUVU9lSmlqcExWT1AwN3Rqd3N3V3JnOW0xemcyWU5EcWRiVW9rOW1zRnRVdTViZ2R1bVJKOE1GTEEtOVhXNF9YSF9rbmlLczRXOFJ2R25JQlNXeFVzZENPZDB3N09yOFHSAXdBVV95cUxPN1F0NmEwZ3RxYV81aWN0REJuOTltaE85ZmZIRDlRLWlCN1dNZnFJeDBKSFJlVndsMklrMGNZZXU2V05paU1jdldKZlQwZERxeVNOTXRuOC1YTnlIckUtM2gxQ1UxWG90dTdJdDNxRG41ZkxpZTNzcw?oc=5",
-          "time": "12/18 06:41"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "외국인 주식 팔고 국채 샀다…코스피 반등 열쇠는 자금 귀환",
-          "src": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6U3A4TGoxWlE3bVVLejdjMUtXMGdSOTRna0RlT1NZWC1nWVlIaEl5YVdSdzllSUlnLWhyNjBOLUhlaEREczIta3BSQk5uMV9WbE5Rak1kVFBBd2lramZPbjNLSWNoWElibm5iclE2Z0FHUHfSAXdBVV95cUxQUG81enNFRm1BVWNjOHJUT0xWQ0w4a2J4dGZVWVctNnI0aURLSTgxM2QteXlTVXltdDZRc3dEdHpvZElHT2NVX0tZRFJXQTRJMHRfQVV5UUNuMWdsZ3JkdGhRNnF6eUZ5ZGVhYUgzUHJ5WjRTT3Y5bw?oc=5",
-          "time": "12/18 07:46"
+          "t": "코스피, 기관 매수세에 장중 5,160선 강보합",
+          "src": "프리진경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IX09oczEtTTNRTE10bXlndlpOWWQzQnJ0WGpRSUh4Q1d0VkVMSW81UmE1SEdEMGdSTENTaUpoYmk2U00yeFp6bTFrRjVHc2hmUFRlY2pWRW9BSm5jSUlYajVEVFh4aF83eXpsQQ?oc=5",
+          "time": "12/18 13:32"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5228.53,
-          "pct": 3.75
+          "value": 5153.66,
+          "pct": 2.26
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 756.03,
-          "pct": 3.21
+          "value": 743.46,
+          "pct": 1.49
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1338.64,
-          "pct": -1.08
+          "value": 1341.58,
+          "pct": -0.86
         }
       ]
     },
@@ -81,67 +81,67 @@
           "t": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
           "src": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-          "time": "12/18 06:44"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over?",
-          "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY0R0Ty1MT2I1V09ZenBLRmd3Q3NsR0NGN0xBVXVETmF1MUN5N2w1SU16MXM3V1E4ZHVLTVM1VG5ZU3R4enZSaFNMNGFNYklBZXYtOFpYM3NpMmZNb1R3dmJsQ1FnQUlUb3hUZlV6OW5QcEJhVTM1YkNlenN0d2d3b2JiZTlqV3U1TDVUb2h2OGFYaEdjNEQ0Q0pFOEIyaHVxbURXdk9EUk1TMWx6M0tUUUEwT0UxTnhEN0JGRE93U09LQ2xrS3FTdUlEUkVjZ0ZoVmYwTUVXSzJzcDhrRzROeENCVHRaUHctMERhV1pocHM?oc=5",
-          "time": "12/18 07:34"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street rallies as Nvidia fears ease and confidence returns to AI trade",
-          "src": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xT0psVjV0ZjZsc04wR3k3LUlQOXl4UkZEWEZnWVdpYU1UTzJISE0tcVhMU05xMFBDNFRJVHlMQlBQQ2g4T1N0cTlsRWt1TS1nVmp3ZV9UVlFvUDhBVFBZRmV2S0JVV1ZPeFBNd1BmRzkzOThE?oc=5",
-          "time": "12/18 03:25"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Stock market rides high as Wall Street looks to sustain rebound (COMP:IND)",
-          "src": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNXNCV1JrRm12NVhya3dzUG5WeW9YZVh5V1oyUVVjSXNzY09OMkh0U24zUVNXcGJsVVIyVG56SldydDVpNVpzQVVZQWNKcWN2SmJ6UGtmQ1l1R005MnJqcGctSGg0QlpvLTg0aVlxXzBFdXk3MTg3RHhxTm9qSXlZbzgtX2tPRF9I?oc=5",
-          "time": "12/17 23:31"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street stocks stage partial rebound after AI-led rout",
-          "src": "AFP.com",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OZkd0ZVZSQ1djakFZQ2xBTTlxUlFFRjVNazl5OVFMQUxSSXNDNWNRT1haMUt4MFBqMTNnZzgzTC1jbG5mV0FHdGNSSQ?oc=5",
-          "time": "12/18 08:42"
+          "time": "12/18 20:11"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "The Search for Value in the Stock Market Has Become Really Weird",
-          "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1BPU1JtNVkwd2pCN29nMEhHQ2V3bDg0a1FWWWZjbnJUTHpXX3NPTTBpQTJuN0hmRmdTVktLWnZ4clBlV2VYUlFQeV95NlI1WFQ5cnU3Wjk1N21xTlhxUy1QeEljay1QelRrNlUxY3hBcXdRWVNEYm9CYjJhVWtIUXBsQmQ3NDIxMDRELUxpamxZOU02cm1tQVVTSEZRVldPc0Q0MGV4ME15d1RB?oc=5",
-          "time": "12/17 19:30"
+          "t": "Wall Street stocks rally rolls on",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeUs2NVc5djR2ZnVKRHdBTmFMQkdQMDlGeHZMcXBjNXExV1JnX0pWV2ttNC03ZndUSGliME9TR0JnTm96SVF1alVZQ3FZVU9YR2hTZVVnNkFGMjJhN05UTmRPSnNuRjUtXzdHWkhyNlE1YWoya0tmWmktUy0yc2dLbXVvTUp3TmRiQ050YjFxREU4WVhaSHFTSnN6ZFBzU2NuVHZyN0VVTQ?oc=5",
+          "time": "12/19 02:08"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Stock Market Predictions Are Pointless. Here’s What I’m Focused on Instead Heading Into 2027",
+          "src": "Substack",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXNiS1ZQUnJ5bzh3RDhrWWJkZ094a2NmU2stTy1OZnhiZDRVcjJPTDNSWERRYWdaLWtpdDFzNVFfQmx5ZlhDNUNQV29EV1NlWlc0YXVSenQwWU96Ynp0Z1ZaT3MyS0tnbVVGQ3NrTXY5V092aW0zZnRRS29hVTk0eE5oU3ViWGNOeVZXbXczRXFnUmxy?oc=5",
+          "time": "12/18 23:50"
+        },
+        {
+          "cat": "macro",
+          "catn": "연준",
+          "t": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+          "src": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
+          "time": "12/19 01:34"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+          "src": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXRDQlczbnplbXQxU1A1azJGNDVCRlNMNnQ5aDJ0azBPaGFPLXBmZm9QNWEtS2ZoVU83SVlEYzk2UGVVS25hMVlySXZQUmxlV1JOUFBxODVjTkVJR3pyMHlWWVhlajliMzRrbWVMMnQxcll6dF8tWk5rbmVibkhtWkVzYnRNb0JNUWpsYnpGcTJMemRCejVpMC1iN2pJVHFrSjNxQ0V1Vm1yYjd2aFd6M25jeUYwYmM?oc=5",
+          "time": "12/19 00:08"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "US stocks are drifting in mixed trading after Wall Street's euphoria fades",
+          "src": "Idaho State Journal",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSGpwUmtvTlAwM2pYLWFJOEozLTJkUHdRZ3podDlpYThRN1hWQ2s5aVJzelNMbGRYZ0Z0Q2FsdEs5ZmFTRUdpWDdJNWlEY2w5Wk5hM1V1ZkMtZlRiYkZJTFJOLTRSS3VVdmp1bFNfSU44UklZVFIteGRrYjkzX1AwVHdHRUxNdklqRGJxSmhPeUliQ0VBcktVeE9NdUxodzBNX3NwUWNjZk11eFhvdXdCZGdfdHhzYXNITHVnX0ZTc0UzeUFaSVJXMG9ISGFCVVJjbW1EYkI1a1k5OUxmYWxzTjBORlg1X0NWN2dYZ0owbmI5bHg1?oc=5",
+          "time": "12/18 23:42"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7196.6,
-          "pct": 3.19
+          "value": 7297.91,
+          "pct": 1.41
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24420.18,
-          "pct": 4.14
+          "value": 24777.45,
+          "pct": 1.46
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 48973.79,
-          "pct": 2.21
+          "value": 49694.37,
+          "pct": 1.47
         }
       ]
     }
