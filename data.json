@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-18T17:46:49Z",
+  "updated": "2026-12-19T01:03:01Z",
   "markets": {
     "kr": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "금리",
+          "t": "산타 랠리 불투명···K증시 수급 회복 관건 ‘금리·환원·제도’",
+          "src": "시사저널e",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JLXRhMGJoSlQyeUF4dlBZeW15OGNkU1kzMXpIaHNHbG02Z2VIUTUxLVd6U2FSRzFlbHQ0QmlRTjZ4cnpsY2ZmNWpzNE1HQmlZNzRIdW9CaXBoZ1RRYk5EY0NOZnFVX21PZVpFWFY2WlppZ9IBdkFVX3lxTE51eEFGNGNZZy1SeVkybkFDTE1qSFhwNFNVS3VIRGd4TGk5TzFPYUcxNy1GZzRJM25jcUtIQTZGX09TQVEtRFBZUnZ5YVExeDY0UmUxaWNQRVBnNVZ2MUJwd2RBdk5aUTBDWS05YkExY2h1N21rdWc?oc=5",
+          "time": "12/19 07:10"
+        },
         {
           "cat": "macro",
           "catn": "시황",
@@ -10,22 +18,6 @@
           "src": "연합인포맥스",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52S01OclBEWVNndW9JWEc3alJ3TmExQmpwZi1nS0JfREhCelNvRHNqa0pnb1p0TS0tYVBYakp5Nk5JQmtOOXRzTFgyc0sxbjFRYXRBaHZ1Z00wVHpBcjd2UElmQVcxeE00YjV6dHFxaHQ?oc=5",
           "time": "12/18 15:55"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피, 외국인 11거래일째 매도에 하락…5,150선 방어",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05eUF5QVJnbjduNVFSWGRBNVFWbjVfMnF0MDdacEJuSnFaWHpXOVlxR0FLVXc5aDVaUTZhTjVQTEVjVjVuX3lTdlpmWE81eWlFSXFHT0V1WFpqblJValloWWFCRjJyNjBobkVKZnZ5TDbSAXRBVV95cUxQdHlvdFVoWHZXWm5LZ0pjeEdreGkxM0FvR0hMMVpESGtJdjNJUDVQX0hORUNrZzUtVnlVZ3NxMkxHYTJYcHlseEM0Yms0VERpUmN6M21SRDhEVUVrOHVGRHBvZ20xMEszZElMWjBtNHk1ZEpSQw?oc=5",
-          "time": "12/18 17:14"
-        },
-        {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "[개장] 코스피 상승 전환… 美 반도체 회복 기대감",
-          "src": "IT조선",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MVXNRX3JadWZaaUVfbmtwdWtsMXhUVzZ2bHVIYkN6SHc3MGNrN3JqUTNNc1BibkpjaXI5SWFrZUlkdl9QZWUxOFA5Y3dsZ0t4Q3ZRaGhHZWQwdVVWNzY5Q3kyYndBS0VfakhVWXdob1_SAXRBVV95cUxOMDBsV2hLYTZUSXMwU1dsYjB4dUkwdlVaSWJTR08xWkNzMUpoQzdJdWFWQ1JHWDZjNVFfempGazhoVHhPeVVyVFoxRlFEdXR1czVCX1dIOVk3TDRELXJUaFlVbWtIR2R5NG84cjU5YjgtS1pSeA?oc=5",
-          "time": "12/18 10:23"
         },
         {
           "cat": "earn",
@@ -46,10 +38,18 @@
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "코스피, 기관 매수세에 장중 5,160선 강보합",
-          "src": "프리진경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IX09oczEtTTNRTE10bXlndlpOWWQzQnJ0WGpRSUh4Q1d0VkVMSW81UmE1SEdEMGdSTENTaUpoYmk2U00yeFp6bTFrRjVHc2hmUFRlY2pWRW9BSm5jSUlYajVEVFh4aF83eXpsQQ?oc=5",
-          "time": "12/18 13:32"
+          "t": "코스피, 외국인 11거래일째 매도에 하락…5,150선 방어",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05eUF5QVJnbjduNVFSWGRBNVFWbjVfMnF0MDdacEJuSnFaWHpXOVlxR0FLVXc5aDVaUTZhTjVQTEVjVjVuX3lTdlpmWE81eWlFSXFHT0V1WFpqblJValloWWFCRjJyNjBobkVKZnZ5TDbSAXRBVV95cUxQdHlvdFVoWHZXWm5LZ0pjeEdreGkxM0FvR0hMMVpESGtJdjNJUDVQX0hORUNrZzUtVnlVZ3NxMkxHYTJYcHlseEM0Yms0VERpUmN6M21SRDhEVUVrOHVGRHBvZ20xMEszZElMWjBtNHk1ZEpSQw?oc=5",
+          "time": "12/18 17:14"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[마감] 코스피, 마이크론 시간외 급락에 0.06% 약보합…5150선 마감 By 알파경제 alphabiz",
+          "src": "Investing.com 한국어",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQU3R4dURVek1XaHhlY1dwcF9aUHQxWVhWQ1c2MnlZQmFOb2FLcllOdTRiVGZfRHliWDZZa1BfcURjTjhSci1EVHMxMnRjOXNlQVVhcmJ1YzAzVjZzNjhxNGFpSTZHOUJjbXJHejhCMXA?oc=5",
+          "time": "12/18 19:04"
         }
       ],
       "indices": [
@@ -68,13 +68,29 @@
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1341.58,
-          "pct": -0.86
+          "value": 1344.02,
+          "pct": 0.39
         }
       ]
     },
     "us": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "The stock market is not the economy. Or is it?",
+          "src": "Marketplace.org",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
+          "time": "12/19 08:17"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street Playbooks Unravel in Year of Reversals, Rotations",
+          "src": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5",
+          "time": "12/19 06:23"
+        },
         {
           "cat": "earn",
           "catn": "빅테크",
@@ -93,55 +109,39 @@
         },
         {
           "cat": "macro",
+          "catn": "연준",
+          "t": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+          "src": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
+          "time": "12/19 06:26"
+        },
+        {
+          "cat": "macro",
           "catn": "시황",
           "t": "Stock Market Predictions Are Pointless. Here’s What I’m Focused on Instead Heading Into 2027",
           "src": "Substack",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQXNiS1ZQUnJ5bzh3RDhrWWJkZ094a2NmU2stTy1OZnhiZDRVcjJPTDNSWERRYWdaLWtpdDFzNVFfQmx5ZlhDNUNQV29EV1NlWlc0YXVSenQwWU96Ynp0Z1ZaT3MyS0tnbVVGQ3NrTXY5V092aW0zZnRRS29hVTk0eE5oU3ViWGNOeVZXbXczRXFnUmxy?oc=5",
           "time": "12/18 23:50"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
-          "src": "The New York Times",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
-          "time": "12/19 01:34"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMXRDQlczbnplbXQxU1A1azJGNDVCRlNMNnQ5aDJ0azBPaGFPLXBmZm9QNWEtS2ZoVU83SVlEYzk2UGVVS25hMVlySXZQUmxlV1JOUFBxODVjTkVJR3pyMHlWWVhlajliMzRrbWVMMnQxcll6dF8tWk5rbmVibkhtWkVzYnRNb0JNUWpsYnpGcTJMemRCejVpMC1iN2pJVHFrSjNxQ0V1Vm1yYjd2aFd6M25jeUYwYmM?oc=5",
-          "time": "12/19 00:08"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "US stocks are drifting in mixed trading after Wall Street's euphoria fades",
-          "src": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSGpwUmtvTlAwM2pYLWFJOEozLTJkUHdRZ3podDlpYThRN1hWQ2s5aVJzelNMbGRYZ0Z0Q2FsdEs5ZmFTRUdpWDdJNWlEY2w5Wk5hM1V1ZkMtZlRiYkZJTFJOLTRSS3VVdmp1bFNfSU44UklZVFIteGRrYjkzX1AwVHdHRUxNdklqRGJxSmhPeUliQ0VBcktVeE9NdUxodzBNX3NwUWNjZk11eFhvdXdCZGdfdHhzYXNITHVnX0ZTc0UzeUFaSVJXMG9ISGFCVVJjbW1EYkI1a1k5OUxmYWxzTjBORlg1X0NWN2dYZ0owbmI5bHg1?oc=5",
-          "time": "12/18 23:42"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7297.91,
-          "pct": 1.41
+          "value": 7301.33,
+          "pct": 1.46
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24777.45,
-          "pct": 1.46
+          "value": 24888.18,
+          "pct": 1.92
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 49694.37,
-          "pct": 1.47
+          "value": 49574.63,
+          "pct": 1.23
         }
       ]
     }
