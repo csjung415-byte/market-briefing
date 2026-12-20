@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-19T17:13:15Z",
+  "updated": "2026-12-20T00:32:57Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "[비즈토크] 李 \"한국 주식 지금이 가장 쌀 때\" 발언 무색…코스피 5000선 붕괴 - 경제 | 기사",
-          "src": "더팩트",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnV2lKM05VSTVUN2kyZTVzQXdRR2NoV2MyRUR4WENDYXByVFJLY0pBMFNKR0JhcWV2TTdpS0NoaTR2bndJbTNiZWplYlV2UFhDbVUycGdyMmp4Zw?oc=5",
+          "t": "자사주 매입 한도 완화 한달…코스피 상장사 5곳 활용에 그쳐",
+          "src": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZDFod1ZHMHA3MnRvXzJvOVZwRm5PZUU2M1RGclA3WUx5aXFNMkZzcDdvRmE0UW9ScWloOFVrS3JDZ1pjazQwTGNHR1ZNNU1wR1IxWHhESFcybTY3Zm1YQdIBYEFVX3lxTE5vZDFod1ZHMHA3MnRvXzJvOVZwRm5PZUU2M1RGclA3WUx5aXFNMkZzcDdvRmE0UW9ScWloOFVrS3JDZ1pjazQwTGNHR1ZNNU1wR1IxWHhESFcybTY3Zm1YQQ?oc=5",
+          "time": "12/20 06:40"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
+          "src": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYT2xjeVJmMzZ5Y0ticzAwOG1DM0dWZVpWV05pQmc1cTZOQkVxTUxKcHRnb1VBUU03VHd3dmVoLXdGYXozb2pVR2RHMTAzUjVlSkE?oc=5",
+          "time": "12/20 06:00"
+        },
+        {
+          "cat": "sector",
+          "catn": "업종",
+          "t": "[2026 증시 실록] 4월호 국내편 | 코스피 한 달 30% 반등…휴전 기대 위에 '57조 삼성전자'",
+          "src": "https://www.theconnectmoney.com/",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ibkd6NThrZDhWRjNoV3dDZS1rc0FFc05CdFQ1eVZKVk9XOXZpQlkwNTBhTWlWb21zS1JJTjNlUERYSHpSWGVqc2ViUEdQZjA5SGdsYUpodzUxRmVyYTdIMg?oc=5",
+          "time": "12/20 08:15"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "뉴욕증시 급반등에 '산타랠리' 기대…코스피도 연말 상승장 열릴까",
+          "src": "전남일보|진일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15UWE4YlRBU3h6YVF4aVl3U2oyWlAtSHdYWWZxc2JSOW9BbG9GQWtKUERpYk9GbDJWQkFHQ3U3RkVlcWQ0UElzaVBGU3pNUzdtRGdFOTZNaGdfQl9yOHgwZTRlU21aTHY1aUpYbE5QYw?oc=5",
           "time": "12/20 00:00"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[2026결산/증권] 1만피 꿈에서 증안펀드까지…증권업계, 새 수익 공식 찾는다",
+          "cat": "flow",
+          "catn": "수급",
+          "t": "“외국인 12조 팔아치웠는데”…코스피, 연말 산타랠리 올까 [증시레이더]",
           "src": "디지털데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QN3p6eWlSOEJPM1Y1REZhZGhOT3ROMDRVLW1WM3JKTkgtSjRaQmtDUmxWUGJUckdLc0dIcXRscVNZWGJQY2NLWFFDMmZpdHZIVThIcXR5S1B2Y2pBczJMeFdHdUg?oc=5",
-          "time": "12/19 14:00"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aalNETTJqSmIyX2N4OVp5bzlGSDFwdFNtVlo5Y0RjWjFTOGloTWdSVm9OWUI5bUloeVlURVh1eUZqTFF6S0ctdDYtMVhmUGlsd0RrcWkyaWNONXp1MlR3Y3Y3X1M?oc=5",
+          "time": "12/20 09:00"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+          "t": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
           "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTVVxeVV1cWtfeGp0aGljTklSbmROX2RLeWg4a3R1cGRGWTVIcXEySFVySDRnWC1JSklKdGQyZkhCZHZiWWJyeUJpS0pQX2JNMkg3TGQ5RUlYQQ?oc=5",
-          "time": "12/19 16:27"
-        },
-        {
-          "cat": "macro",
-          "catn": "금리",
-          "t": "산타 랠리 불투명···K증시 수급 회복 관건 ‘금리·환원·제도’",
-          "src": "시사저널e",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JLXRhMGJoSlQyeUF4dlBZeW15OGNkU1kzMXpIaHNHbG02Z2VIUTUxLVd6U2FSRzFlbHQ0QmlRTjZ4cnpsY2ZmNWpzNE1HQmlZNzRIdW9CaXBoZ1RRYk5EY0NOZnFVX21PZVpFWFY2WlppZ9IBdkFVX3lxTE51eEFGNGNZZy1SeVkybkFDTE1qSFhwNFNVS3VIRGd4TGk5TzFPYUcxNy1GZzRJM25jcUtIQTZGX09TQVEtRFBZUnZ5YVExeDY0UmUxaWNQRVBnNVZ2MUJwd2RBdk5aUTBDWS05YkExY2h1N21rdWc?oc=5",
-          "time": "12/19 07:10"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[2026 증시 실록] 3월호 국내편 | 하루 12% 폭락·이튿날 9% 반등…중동 충격에 멈춰선 코스피",
-          "src": "https://www.theconnectmoney.com/",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51OFJUSVpYZlN1X2ppMW5vdlVIbEpwanFHQzZrWGZPdWJ4MDdyTW0yT3IySVNfMFhCWk1aNklMTzY5ZXFLTUVnNXUwTEU1Y3U2RmxzYmlXNjB6b1dmYUdaYQ?oc=5",
-          "time": "12/19 14:15"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[주간증시분석] 코스피 4,800선 추락에서 5,150선 회복…산타랠리의 조건은?",
-          "src": "강릉뉴스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSQkUzdkFSMWVjYkZMdW41cXN5ZXdYVm44dFFvRE5XVi0zVVczZDR4VXNlTnc5cjhkN0E1djdqTzgyWElWOE4xV2l5MXdCejNSVWJjVTFFQjd0Z2lKN2dTN2ZmYXBKdzN0akFkSEhwdw?oc=5",
-          "time": "12/19 15:47"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMmN1a0owUEJLX1o2Rm9jSEw1RG1rdnoxanBYOTRVWXIyU2V3a3ZXVFZOLWttazNoZ1doX0lLZWJFaTRBMlBvTXIyeFVlbnR3cVh2T1R0RHM1QQ?oc=5",
+          "time": "12/20 07:26"
         }
       ],
       "indices": [
@@ -78,6 +78,30 @@
         {
           "cat": "macro",
           "catn": "시황",
+          "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "src": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
+          "time": "12/20 03:19"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
+          "src": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
+          "time": "12/20 09:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "연준",
+          "t": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+          "time": "12/20 01:08"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
           "t": "If Wall Street Is Right, Here's What Robinhood Stock Will Be Worth at the End of 2027",
           "src": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZGVwREJTRThvTUlSd054VWxITWFnaTBreHNiRnVFNi1Ubk1RVDZhNE83Rlp1b1dyNnYxcTkxNlBpZnk1aFU4QXI3eGZVUzZTWWZrVUJZbHhua2Z5N1JCLW1wRWpmM3gwN1JmdnJJLTZibFJwWGxhU1VEZGwwZ085REhhS0lMSlV4M2pCSXVHMWRndzNBVUdKbFYzc21KaVJFcVh1VzBtZE1OSXU4OFctUnNDa0R5VDNxaE5qTU1jWENsMUFFMEE?oc=5",
@@ -86,34 +110,10 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "The stock market is not the economy. Or is it?",
-          "src": "Marketplace.org",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
-          "time": "12/19 06:31"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes.",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGg0OVhlN3J5eTlkMmJuR3RCMFdQZ1B5N2Jyc2xBT1ZMNkVBWDNnWWM2dnk0dVVvUGZHWHRXbkxxWGIyZVFGcXMtRzNncnVFdWNxdVFzVnpjQW1lWG1INUFLbXo1Y1pLRHpiaWpUN3EtNEFDUnhLV3RtSUhNcnBBazJCLVJTdjVvWDk1QTQ5OGZiOTkzelE?oc=5",
-          "time": "12/19 23:26"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
           "t": "5 Wall Street Banks See the S&P 500 at 8,700+ in 2027 — and History Backs Them Up",
-          "src": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGdqLUdrS3B6dWJXZ2FUaFVEOUd1UGZhZ1h4bk9CZ2JLbGQ4ODM0c2VuODEwUmtNcUhWdUJaX1FhWlBrN0xoQlUwbWU0VDBfbmRvRDNkeWhRbzF2YUZWYlR3Mm40a3hGZEs2dFBpVVRRZ3ZTREVjYlQzdHZpcjZUNW9tM0VMbFpPLUxvcXFzMUFmSEMwQXRPb2ZCTQ?oc=5",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPalluNFRZYUhPSUN5d2Jhdy1JVlhmQkRyYmxqWXpvYk9NSnp0amVuYUxuR0w2SmtNeUsxdnBDaTQzai14d0F0Z2paTlpZQ3JVaF9jRlVFMzdZNllFQlEzbDh4Zzc3MVMtQmp2OFllREdhR1A5Q3RYUU5DaGgtMkgxTGVQMjUtQ25td1VSeFNINXNTZw?oc=5",
           "time": "12/19 19:20"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-          "time": "12/19 11:21"
         },
         {
           "cat": "macro",
