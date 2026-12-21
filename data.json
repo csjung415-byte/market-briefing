@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-20T17:25:46Z",
+  "updated": "2026-12-21T00:57:38Z",
   "markets": {
     "kr": {
       "news": [
         {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[개장] 코스피, 1% 상승 5200선 회복… 美증시 훈풍",
+          "src": "IT조선",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13VUFYNmtrWE0xU0FZVFo4bC01QmxDa3FpcExxQUw5SVd3emh1ZHVKSFJiYVo0bXpSLTdiSzNYM1oyeVlkLVN3T21DVnB6b1B4aHZiWHJVWVNtNVN5dDQ1cWVYOGxDczBsMEhYVkxvdjfSAXRBVV95cUxQOTIyWmwxa0NCZXZlZ1NVYmQ1RkhIYXZPV195dXRGVUZKdnpBVHROcTNqUWhPb3NZbHVhV2NVZnFwT09QRTNneUcwVm45RXp3bmNhZHlTb2FKWG1jeFU0VHFmZ3VZb0otY3ZWQTQ0TTIwQTA0SQ?oc=5",
+          "time": "12/21 09:44"
+        },
+        {
           "cat": "flow",
           "catn": "수급",
-          "t": "외국인 12조 팔아치웠다…개미가 버틴 코스피, 산타랠리 진입할까",
-          "src": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1JSFRVdXdDZjRhcVhpMGFHOFBacG5mY3picHZHMzhOUGZrbnVWeXFXbnpSMTYyd3dXWlBCZG5pVXFVOFVtWXNNdmp5TXZ3dw?oc=5",
-          "time": "12/20 19:18"
+          "t": "“이달 9조 팔아치운 외국인 돌아올까”…코스피 산타랠리, 이번주 분수령",
+          "src": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LeHM0bkFGa1A3RkszWjZxVk5DVFNmdXd0US1RRmU3em5raDNxYU1oYmM0SzFHNW5WMzRsVFFVejMyLWRnOUxVRS1xM25RQ1FZSGc?oc=5",
+          "time": "12/21 08:08"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "[마켓인사이트] 美증시 사흘째 상승…코스피, 산타랠리 가능할까",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qcW5WU2pza2V0YmtuakFsYVdPWHV6T0JrMkRKMGt5Z1BZRGY2NXdYT3NFOE16R3dMVk1EWjVfYkVDTW9YbEpPaUxaN2tpMVBydGVmRG5ITzhLRDDSAWBBVV95cUxNSzlocmZBMUNRUVRCUHlGTndFRUFHNkVKdW10MG1MOWJFSVFtSzY1Q2RQQ0xIZ2ZHekpNMmNZa1lhQTB0RDJJX29HYW1xb3p3OTZEeWZrV0x3OXl4MTZSNzA?oc=5",
-          "time": "12/20 06:00"
+          "t": "미국발 훈풍에 국내 증시 '활짝'…코스피·코스닥 동반 상승",
+          "src": "nbn 시사경제",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WN2JPVjE4TEdwX3VuZVczUlFERk1TMThfNGVkcXQwbWRIWEdSTWIyWHFkRVJ2MUdoZWVqM0VZM3BweE5oNXlMWVB3NW1BaHM3R1dRbFRSdmZCMUw0YnpRdWJIR0MyT0lYaUE?oc=5",
+          "time": "12/21 09:18"
         },
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "삼성전자 7% 빠질 때 중소형주는 올랐다…AI 불안에 코스피 순환매",
-          "src": "Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZzg2d0taRUpseTh1M3Z5OWZ3c1VUVlk5SzlrdU5iX29QNnQ1T09Kbl9VYkN1SEluVFVPTjZ3UHJOY05MLUdQMjBLemNyc2RsbENSZmh6MkRiMzJlRDZJWHFOT2wxZ005bmNJbC0xQVI1b1dqWVFDdGhnTVlHbW1FR3FiZm05Q2VU0gGcAUFVX3lxTE5hdDE3SXZuQmRHcThrZmtUZXp1cV85YzJSNUNxZm5Kck9tU3hsM1NhOWdUeGhFel9hMndYbnBCdmItX2NZN3R1T3VwRFJTRXV4ZkhrM2g2bTJIS0VtWVkxZDYzcENFYXJGVDdOd1ltUFpobW9OZy1WYTJCNlB3OWpuZkJzU3ZDRU9HQWQ1UTF2ekRiMS1rMG5xZWlpUg?oc=5",
-          "time": "12/20 17:11"
-        },
-        {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "일주일새 100% 뛴 주식이…반도체주도 웃었다 [김근희의 증시 랩업]",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NbXBfbXN1a3NxdGdudnA2Y1ZKcUhZOEd5SjBiVHlEOGpYbXF1M1N3UzhUYkdGNVVtNzFhd1BMWWNEUEtmdzRNVHhmSnhjV2NzMm1EQlBHMG9LWlB6TXRNdlNDaHhfeFhm0gFuQVVfeXFMUENKTW9jWFFoZVpMWTh0RW1ReDdkSzktMFVMTHpEQjdWZXVHMkdaMzFXaDBHdHl5cEQxd0V5RTVqVFJUelRuazc4UjdnWHU4M1c3aHI4Q1FrVmdDLXpwSGZKVkhTSS01bXlYdUh0SkE?oc=5",
-          "time": "12/20 08:26"
+          "cat": "macro",
+          "catn": "시황",
+          "t": "국내 증시, 개장과 함께 '활짝'…코스피 1%·코스닥 2%↑",
+          "src": "내외뉴스통신",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vdnFCckZJb2NMNkVIRkZ4QXZUMmNoTXZRY180UXFhUEk1T2kwbGR3V25lajg2UzZiQS1tVmpSMGtSNkp6Mkdma3psSEJ2dDlIcmxlM0J4T09jdGJQdGctZ2ZJMFlCLTdRUWNqMtIBcEFVX3lxTE1heHRPcHVsMS1UNlRPNFZxYmhvNlJVTHRBczFXOXhIVVROUVgySFZXZEhfTWxNa1N2UFZZMjF2cnNZbmFiSzlDWGFTTWk0UEtpeTZTUHZfMmlYYmxDRy1GMmRzdDhWMGVzXzdQdmt2Snc?oc=5",
+          "time": "12/21 09:18"
         },
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "‘1조’ 넘게 쓸어담은 외국인…이 정부 첫날 코스피 ‘축포’",
-          "src": "JTBC",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42b2EySzRoY2ZYd2J3RW1jS1hVQ3NlWHJfck1BRVJJVVNwNXJyQVh6VkgwVTdrVlpReTl6bWctdXVEOUpIWG1uSk5aSS1LbmNDSkwxZlVWNFgwNk1Td1RsaGZPc1prbTZjUGlrblVlLVpqNElJMG1ZbWZJSQ?oc=5",
-          "time": "12/20 15:08"
+          "t": "`산타` 기다리는 코스피…외국인 귀환에 달린 연말 증시",
+          "src": "매일신문",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hV21TZlhmeDFhbklabkk3a3BCRzdJa0I4RTNlaGk4R0tMcnZMNnhnNG04REdFZWlweGJCY09XMFNTN0o0NWp3VDlvbzFzQ2RSeWJVLWx4cE1DTUpzSFpTdDBB?oc=5",
+          "time": "12/21 09:27"
         },
         {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "외국인 12조원 매도 공세…내년 코스피 반등 최대 변수",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQb0oyZkZIYndJNURqWG9JdklCNmhLT2xoSDYtYzlUcjVOUm51OWk0YzZmUUlTWU51RHZjMjFhWnYtbjZpWUpoR0JGQWNid2c4VUtqTlo3Ry1zUmZBNlUyTzdSZmx3UHpDLVAyZGxLbGjSAXRBVV95cUxOTFhKbzN1RGhOVlpKYUJlaXpzYWxyY0t4NUZESFUxS1MyTUNMdU00QlpGbEpQWkpDWmZwQWlhV3piRGthTjJKeWhBZjdYelZ4djdRSGFFdXFNVXRTUVRIdUhlZHhLQ0ZpemxIVjlIbzdMWTJYMg?oc=5",
-          "time": "12/20 12:29"
+          "cat": "macro",
+          "catn": "시황",
+          "t": "\"AI 거품 붕괴론은 오해\"…외인 복귀해 가장 먼저 담을 주식은 [2027 증시를 묻다]",
+          "src": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91ZTc4UG02WTRrZDl2T2Itb0RVaThjemJvTnQwQnNlYWc2a1ppWWUxbmN4emRwbjBJM18xZ0FwZUJvMjRSc1A0SFdzVDROeDNVZkpjcE52OTB1dw?oc=5",
+          "time": "12/21 06:30"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5150.48,
-          "pct": -0.06
+          "value": 5201.0,
+          "pct": 0.98
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 746.92,
-          "pct": 0.47
+          "value": 762.12,
+          "pct": 2.04
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1344.02,
-          "pct": 0.39
+          "value": 1338.58,
+          "pct": -0.02
         }
       ]
     },
@@ -85,11 +85,11 @@
         },
         {
           "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff",
+          "catn": "연준",
+          "t": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
           "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUU1GS3VXWkF5SS1WNDVVeDZZN0pDVk9DOF9ZVnRfcGVLNzV3TDdBTjE0WFRJSzAxTFYtYWhNNFVHN01QOEZubTZJMmJOa1BkTXJZRks4WTM5aEszb2VHVDhNa21GdTR4b3lpa0NxaFpMdUE2djFHb1U4RjRSRF9NeGVWZ0IxXzVQVUVpZ3lzX3N5dWFpU090ZGdmQmtidHg5ZmdYOA?oc=5",
-          "time": "12/20 11:15"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUC1xdUpQelBJQWR3MnREakY5RmpDZGpFakh1eTloR1VOY0s5U28tVElCbzJ4dWJQamlnSWdmQ195djBYMktPcGJkQlRLck1GTlFqQ3pCcVpDei1CN2JONFBaNlZVN2RIRzdmeldSRi1oZTZDaTh4ZVR6Y0RDLVB3YlRtQWVkSmJSSTVCQUd3NENja05BcHAwOWZCWnRYVnc?oc=5",
+          "time": "12/21 06:08"
         },
         {
           "cat": "macro",
@@ -97,7 +97,23 @@
           "t": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead",
           "src": "www.stonex.com",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEJhZUdHdGxXQTRmYmsyUjFpV2lQMGlETHBYSDJMVnFmWjhGTmk0XzhzaXlnYU43eDBDRzN3aTAxZ1hGWTRkUktUT09NUlE2akswQnp6ckp0c2phRUlYVFdjSFpSSDNUeTRTMDBMQWlLOFNBZXhvZm5iMWFrN0J5aXQ2bGI3ZDFJWjV1Y05fSUlyRWF6RzFqTmZOcC1LTWtsWUZTSGY0UHRzUHZMN3N0UTBTNm9QTTl4Q2kzR2lQWEx1Z1lKSUwtRjVRWUxYanc?oc=5",
-          "time": "12/20 18:46"
+          "time": "12/21 06:36"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "US Stock Market prediction: S&P 500, Dow Jones, Nasdaq set for positive trading on Monday as Wall Street i",
+          "src": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNc0FpNEw0WWFEUTBnNnM4MW1ubjZwaHlTT011RHA2YW50T2VvLUQyWXhVc0hqeDd6ZHNCT1F2b1R3OGNBQm80N3hFdy15d19pNzF0bmlkU0VweFNJbnc5RnhkaHdlUW84UVp3T1BVcEQ5cWFLU1VCQ1ZjVk81WXZVc29iUFBDRzhFUnJ0dE9GcThsM2s3bVRtOVp6dHRfVE5ZMzJpc2VUY29yZGF3ZzY0eGtQYUF2NGdUMnBmbzlNTXFNVkxkN20wRlh2TGJReXhBTzhSdlI3RXNWbEZDRERFcE9UVk9zbXlONmM3em9zaG4tanlUcnBkamJ6dHBTT0w0bHVWUVBMN01BeWtZX0FxVHI0djZQc19KLW56NmFDX1ZrSGR2eFHSAasCQVVfeXFMTUE3YlFiXzU3cUxCVzdtQ3dlLWhjdnhpQ010WF9vRkpBWXk5UmRNUndSWG1yUEpwbWlxcjBHLVNiaEs3MnBnUm5DQU5pWDVpMm9fTDBRS1ZKNnVHQnQta1NaU3R4YlZKVF9TZGFkVjVXTHl3WlRsMnBhZjU4TWpFS2xYUGQ0YzRVOE5NZXlWNVd0aXhnOVB0ZmZ5Q19GV3JKYjdUM1BreHJkTWMtZmw0dFFNTXNrTDlyMTRscDNxMThkVDh5Rmh3TEJBTjZlYlRTTnFrelJDeHg4NHFsLVFNem9hdUVvRUZBOFdLOG1nWTQ0Z2F4YVNvcUMyTFk1MTBpeURnV1FnT2JZNV8xQUdoUGFUTEZnc0VIQVozbTlCQ3hEbTE2LVluN3Y4Y3M?oc=5",
+          "time": "12/21 09:01"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+          "src": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+          "time": "12/21 08:21"
         },
         {
           "cat": "macro",
@@ -106,22 +122,6 @@
           "src": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSDJvajc0UV9TXy1YclpQSGtfMmV2VjNLQnBwakNnREZNbFBOSGN0b1dvSW5TcTNYUXRmY0F5TmhSZzdqQ2lObTRQaE9ZNEFTbl85YnpvbnRxRnJKUkM5V2FKbVJIcTJhV0pUQUxDRVp1YXJ2MU5Lc2tJUi1sbXptRzNjQnlpaEx4aVhyX1lrUEVnNEZPN0E4WHJ0dzZxNGgwMzNpZlJxajVLWVY0VFU2U3VWTUozZlFKSFNFM1Jpc29XUXNidmw2MjktSXF1dllaazdRZ3JtQmRDS0Y5NGRwOUp0eXZJdw?oc=5",
           "time": "12/21 01:01"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout",
-          "src": "Bloomberg",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
-          "time": "12/20 09:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-          "src": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
-          "time": "12/20 03:19"
         }
       ],
       "indices": [
