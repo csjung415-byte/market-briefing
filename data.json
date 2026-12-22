@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:05:18Z",
+  "updated": "2026-12-22T19:30:55Z",
   "markets": {
     "kr": {
       "news": [
@@ -12,64 +12,64 @@
           "time": "12/22 06:30"
         },
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "美 증시 상승에도 반도체 수출규제…코스피 상승세 이어갈까",
-          "src": "산경투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0MkdZaFBlZEVXaXpnZ1NCOURRbHRsMXl3Z19mNzQ2MmRxcFRnLXcxekZTODQ2RXQ5X3dMQTZWVGJhWmdyS0FDWjR3RFdEQ1p4ZWJwQlRhYnlOMjE0NF9kbVZxSUhvT29RTDdoblNETTfSAXRBVV95cUxOdVJJdkRRZlk4YU1GYzRocjlKcU13djlTVV9LcXVncnhFV3NZR3VqZ2ZLT0JSaEpNS2RQb2xtTzNTTXRncnZMaHV6VFl1ZzN3VmtNQm92WEtYWE9wLTc2TEt1UVFncmdwVG5qdzRhVlZZcGtNNw?oc=5",
-          "time": "12/22 08:30"
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피, 2.21% 내린 5,170선 마감…코스닥은 740선",
+          "src": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94ZFVNN3Z6dkdlaHpBYU9aWmVXSVFudHhqcnROMGk5QzMzdTNGbGhyR0gxUDc0SEtFLThaYy02cUVFSDFjNmZiN2t1YS10MUswOEVNUXRqUjVZZEx4ejdGMEJJajF5WjA?oc=5",
+          "time": "12/22 15:34"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "유안타증권 \"산타랠리, 코스피보다 코스닥 주목\"",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91S2NmcVEzcDdYbWswcm96M1I5UHVFMG5KVGd0bUwzamdJa2UweUYtckNONVloWlJOQm1tQWFhcUlkZjlPOEpid2dUaFpOcEtPWTNQWnNEcTJyblnSAWBBVV95cUxNVEdNNFdLQ1hmcWttbUc0U09YMmJQdTJlcHA0UzV1ajEzYWpBc2hwWUhQSHNiS3lsd1V6U002NkFqdmpob3I5V1hYdHBOSHNyYlp2TllQZ2gxdGotcndreW0?oc=5",
-          "time": "12/22 08:47"
+          "t": "[증시-마감] '산타랠리' 언제오나…'삼전닉스' 약세에 코스피 2%대 하락",
+          "src": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rMTBxNGJsWmZySm9DTHA3LWRkVWpuZWdvUmJOSkZ5eEFlNjN0X1I2QV90ZEI1WFlqeEcxN3o0SVo2NXMtMlh4ZXRuTnZKTUNybmZrOHE3RDVlRFF1VjRfekY5QVl3MnZVQkNNSVdIc3I?oc=5",
+          "time": "12/22 15:57"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피 폭락때 120% 번 고수 “고점에 팔고 이것 사 모은다”",
+          "t": "개미는 안샀고, 상위 1% 쟁였다…폭락장에도 189% 번 종목",
           "src": "중앙일보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zS0VsYjAtNmswQXpNd2VqMXVUYTRhMnZtYzVidEkzdThYMFRub3hIUURieTNjMzM1UC1iQ0wtanM2bnBBVmZhdlotMmFaYTNiOU9HQnpB?oc=5",
-          "time": "12/22 10:55"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YVHhtQXhIRHlSR3E1RXF1TUdMUHJrYTNsUVRJYXpMSlY2TU1ueVp2aTNKVjFPYUhNLW5ZWi1PREpwUk8ybjhCX3JvSzk4dlcySlROQXV3?oc=5",
+          "time": "12/22 19:01"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "집 팔아 주식 투자한 금감원장도 “요즘 계좌 안 본다”…‘코스피 1만’ 외치던 월가 전망은",
-          "src": "서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NOVcyaGxubDBhcFk1SkJvVmhCanRYa1pLQ1VSMTN6enFxcU9qdnNTejB3TmpsSFcteE5RdlZNeWlFNGt5cW1ieEp6b3RVT3JJbVHSAVNBVV95cUxQSjNkU3pTWnBzTHFGaUpQVDlma2p2MW93R3BpMW55ZG10T012WXpNM0c4ckp5b3JUaG1iczFOVWsyNkVSeUxadXp0QXBWTF9Uc1ZuQQ?oc=5",
-          "time": "12/22 08:14"
+          "t": "증시 출렁일수록 밤에도 주식 샀다⋯KRX 애프터마켓 100일",
+          "src": "이투데이",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wTDcwYjhJak5hczdzTEt2V0V0dVJwbXkxRTRWUDIxZlFUTnVhdWg5SFJseFh4R0ZSc2lSeXZiRmZkckdDTnVLNjQtckNfNV9PNURSbA?oc=5",
+          "time": "12/22 18:00"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "[1222개장체크] 美 증시, 빅테크·에너지주 강세 및 4거래일 연속 상승 랠리",
-          "src": "인포스탁데일리",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wV2laeFVwN0FPMEwxLVVVdF9KWWlfWDczSzRIZkl0LVJ1RXc4X2JuTjQ2akRqbml5NHFqLVU4Q1BtdDdZVWFiaG4xUHBGcWpNUlJ4N1U0Rnhia0ZfRTBVQTlXdUI0QUdxVDVzWG1yamozQjA4Tmc?oc=5",
-          "time": "12/22 07:59"
+          "t": "증권업 지수 코스피 앞질렀다…중소형 증권사 재평가 기대",
+          "src": "핀포인트뉴스",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6aVlGdTBLWjJDaWQ5OU9SbVNUa1JKRUl2ZXM3dGktTXZXeEd1SVQ3M3RfYVZaTE5ISFl4Z2JCLVFJYlJ5anp6amlVSWtEejBNOXVPOVdGQ0otRUdWUDVRT1FHNEFMc1NsbUJvbkF0aVRvNmvSAXdBVV95cUxPTXIxNDhQU1RlVURTcTdqT3FWaUV0LW5UYkIzdDliVjVPUDNQSGtGWk1PRVo1NFhwelFDTDk2a0ZOMnloNEs5NGhpbkpOZHFsV2JfNHJMc0NyZGY0djBqS0l2M29iWmJLN0wxQTRUYmZqbV9iMWR1RQ?oc=5",
+          "time": "12/22 16:08"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5202.35,
-          "pct": -1.66
+          "value": 5290.34,
+          "pct": 2.72
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 749.08,
-          "pct": -1.33
+          "value": 759.19,
+          "pct": 1.64
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1338.78,
-          "pct": -0.27
+          "value": 1337.49,
+          "pct": -0.37
         }
       ]
     },
@@ -78,70 +78,70 @@
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+          "t": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move",
           "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
-          "time": "12/22 09:04"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+          "time": "12/23 03:22"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap",
-          "src": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
-          "time": "12/22 06:14"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
+          "t": "Wall Street’s 2026 boom has given way to a rare market reversal not seen since 1987, when stocks plunged 33%",
           "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlRlTlR2WlpoblVISlhmYW9mN0ZQeXRJSzFPcWthWEhBS1VlUGFPWjBKYmZaQXNGRmljRWRvZ1VwN1JwRkFNVWtQOXk0Rl9PQ3NjMGdIaDVuYmxqaVlIeVBuSVlhU25qOFNHV1FlaW52M18xNFZiaG44T09TX2QwSl9yejNuQjlLaWRFa3d6eXI2VkJyS2Rz?oc=5",
-          "time": "12/22 09:38"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYngtSG5EMWZNU3RHNG1fR0hiaW5oTVdyR19WeWg0ZjJtNEhqM3lvUEJuWGI3VnM1Zno4Q0pCZEpGalhmQ0tVcXlSRk45QUZrNEtuU3BqZ0Jwb0IwZEpsTktMNlpoZGVDS2NSNGs1WjdvVV9oQkNQVTRROUFoOXVIQzduS2pIX2IzalI2UG1WcVhVRGFDVHpn?oc=5",
+          "time": "12/22 20:15"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+          "src": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc29UNWkwUGw1d2NLWGYtRUJ6X0w1MVkyeHEtbzRmOXA3MmcxUGl0MklDVFB2T18wdUNrZ1RqR3l1dER4RWkwbkJNdGlrbzJVR205cHF4dG9oeUp0QkVBcFY1X3EwYWhHMnhGU05rNW1XNjZpM0tFaXJuYVBJbXI0bmpxOHFrV3BlYUlEeVBnZ0RXNEU1RWNabUdKWVVMMXc0REswWVVLYk9ETWRBWTM1d2lHOFVJQXlIMVZMa3BPcWZvMzhfTlhZbV9QOTlLQ0F1UlZTcXFBSXlwVFJocW80Uy1qWkxDS3U2OUdUbUpWM0hHWVZEa1V0d1ZmaEozb3c?oc=5",
+          "time": "12/23 03:04"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "How the SEC's Rule 611 repeal could spur competition between Wall Street and crypto markets",
-          "src": "CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLThGUjZJNklMblZpc3NOU2JuQUhtZzFZOEFQNkhhMGFkUTZtRldNcXBXbTlSTkZfbXFOVEktMjE2WDc1VzExZW85V0NOZDNDLXFNSXZMS0lHOTI3Vm9lNFJST0RsaTE5emFrTS1ETEFoLVRTdE0zM1dxdllESWUxV1pBaFVZTDFyT0dEajJMSlVlaXBNNDhEOVNYUzJvdmhfNkdTTHNJSjc5NXotWE42WEd3NU4xd3ptamw0c1o3a2lFMDVaeXJwWW5pdFNxUQ?oc=5",
-          "time": "12/22 05:48"
+          "t": "Arm Holdings Is Building Toward Its Next Big Stock Market Moment",
+          "src": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOREtRNEt4Y1kyekN4bjJfSko1Wm1KMEdTQVZnR01VSEtvM0FWYzF5RFNLUkZlcW9SRkEyTHUyYUxYZ055Rjd2QnhSYzdkUlVkUUY4NDlPdmt1dXF0Y1ZYS0t4R2RrcXdDTnJjZ09MeUFLUFZvVWZrRWRuQkxEcGZzT3hrOExlZ1l1SDEwTmE4X0ZOczRoNWttYWgyQy12RkdkaS1oYkZiclpUMlZ0?oc=5",
+          "time": "12/23 00:03"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "U.S. stocks roll to another gain and Wall Street’s longest winning streak since October",
-          "src": "Toledo Blade",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZmJic2cyY2NHWE9RbEkxZGlRd2FsTmYtZjZFUUszcmx1MEo3QnQyOHg2MWhUR0JnVVg2bWpmMHZnWU5iZkdESlNmSk1qV3NWNkFZTmd2SHZZQ2NqVXdpMXhVazRPTnk4TGQwZFJHNXUtQUhVbXZEdVdIS05ORUdhZkZwU19KQzltLXVubEFEam4xVldpV2JrcVBzTjFITzdmNkFnVEtOS2t5UElkTnRFMUpFUlA0cHREbFdUc3Q3R192cEVhbTJrZGdHVm10SG9LZXc0di1PZ0dEQ3g4bHBEWk1hUlptdVgw?oc=5",
-          "time": "12/22 06:58"
+          "t": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak",
+          "src": "Idaho State Journal",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMkdBT214WEVZcmxna3QyU3lZcDZsa2NXZWY3dkhWNHRrTUV5aU1UcG5nOWtxaU8tcnQtVjZjbUdmMkdmTzRQOEc4dGNHUGI5Tm84R2xnM25Ncmlxb1Q2M2xLaWQ2bzVQeUNOM3RmYTZDMHo3OWlGV3FhOGhzMDF1Rzg5cUpkcEdnWENoV2pBMmhzMGVLYmR5amJiU01IZHluZG9qb1RERkwzbGNqZldMWW9sdDZzWV9sX1BHUzBzVmxha1U1VUxGTnZ5TXBqZlVqQnd4R2tsc0dxelAwd0ZtNkxyZzEwNldkUTktdTEzVFNPSWVjRW9jZzBzbERkWVk?oc=5",
+          "time": "12/23 00:10"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "US stocks roll to another gain and Wall Street’s longest winning streak since October - Union-Bulletin",
-          "src": "Union-Bulletin",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSnNmSG9pQlhzVkZqWmJJV1RwREJ3SmU0MHhoSXNWczBERnpfUGtHQzJhd2psek1ldjl0WUtwSzR0SjdnUGlEMDBYUDlZZmxvRDFBUXNVODI4SzF6TnRBZGhiV2ZfUHMxUng0NGFTbUItazNHbTZSYXR1dGJMX19iVll2WER4OWVUVUQ0Q25YWFpFU1lHTWVyeE5mLXQ0Nmh3TFgybEhBUEhCZXpKdnNhTFhwNnMzWkQ1TzM3clNXSFNWRW5NeUVHVjlIVUNpOWlrN29DNmF2bzlhM3h1Uk5NdXBxTEsyM1J2cXVjMEdYNzlrcUdkOHZBMVRkcWpYdEttdFVhZlduc0E?oc=5",
-          "time": "12/22 06:01"
+          "t": "AI and Rich Retirees Are Powering Britain’s Stock Market",
+          "src": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXEtWVpSd191YnZ4ZGRIWnJIc1FYR3RRanBxQjByS2pJMDFuSWJPVnJVVTdiSFk3dHpBQWlJQ0ZudUFIZXlqM2dsejdRZjkwaXh6bzYtNmhMRC14am9RRjg2VENMMlJaajRtYmEtdTdtS2kzQmhyTEFtTUN5LTdhdUwyWHZhcS00VnZlZDJNeVBBYkRqcklwQktCN1JlN05NMkN1MGRmbkg?oc=5",
+          "time": "12/23 04:22"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7349.16,
-          "pct": 0.66
+          "value": 7305.52,
+          "pct": -0.59
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 25017.28,
-          "pct": 0.52
+          "value": 24705.13,
+          "pct": -1.25
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 49799.83,
-          "pct": 0.45
+          "value": 49707.19,
+          "pct": -0.19
         }
       ]
     }
