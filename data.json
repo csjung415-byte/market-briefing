@@ -1,15 +1,31 @@
 {
-  "updated": "2026-12-21T21:12:20Z",
+  "updated": "2026-12-22T03:05:18Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "[증시 마감] 코스피 2.72% 올라 5,290.34 마감… 현대차 15% 급등",
-          "src": "CEO Economy",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1LcXJTTTdDb25NVDNNNmtNaUhlMk5PRkcydDkxTGJ6UXZ5bXQxVHBiYW1obzJHZ3BqbDhwN0ZLU2IzVjZoYlo2UTRqTUhuY0ZGR0hveFFrSkd3bDFYZE9HSnJMaw?oc=5",
-          "time": "12/22 04:23"
+          "t": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
+          "src": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UMGZCYlhIYnZDM192dUJ3TVpobHpqdzFVamx0WlJpZG0yaTJ5NWtrOGg2ZjFGUHFrbF9JMmo5bldTRkpWZ0ZibzhVaEhjT1dLdnFTYU1jd2lYUQ?oc=5",
+          "time": "12/22 06:30"
+        },
+        {
+          "cat": "sector",
+          "catn": "업종",
+          "t": "美 증시 상승에도 반도체 수출규제…코스피 상승세 이어갈까",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0MkdZaFBlZEVXaXpnZ1NCOURRbHRsMXl3Z19mNzQ2MmRxcFRnLXcxekZTODQ2RXQ5X3dMQTZWVGJhWmdyS0FDWjR3RFdEQ1p4ZWJwQlRhYnlOMjE0NF9kbVZxSUhvT29RTDdoblNETTfSAXRBVV95cUxOdVJJdkRRZlk4YU1GYzRocjlKcU13djlTVV9LcXVncnhFV3NZR3VqZ2ZLT0JSaEpNS2RQb2xtTzNTTXRncnZMaHV6VFl1ZzN3VmtNQm92WEtYWE9wLTc2TEt1UVFncmdwVG5qdzRhVlZZcGtNNw?oc=5",
+          "time": "12/22 08:30"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "유안타증권 \"산타랠리, 코스피보다 코스닥 주목\"",
+          "src": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91S2NmcVEzcDdYbWswcm96M1I5UHVFMG5KVGd0bUwzamdJa2UweUYtckNONVloWlJOQm1tQWFhcUlkZjlPOEpid2dUaFpOcEtPWTNQWnNEcTJyblnSAWBBVV95cUxNVEdNNFdLQ1hmcWttbUc0U09YMmJQdTJlcHA0UzV1ajEzYWpBc2hwWUhQSHNiS3lsd1V6U002NkFqdmpob3I5V1hYdHBOSHNyYlp2TllQZ2gxdGotcndreW0?oc=5",
+          "time": "12/22 08:47"
         },
         {
           "cat": "macro",
@@ -17,71 +33,71 @@
           "t": "코스피 폭락때 120% 번 고수 “고점에 팔고 이것 사 모은다”",
           "src": "중앙일보",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5zS0VsYjAtNmswQXpNd2VqMXVUYTRhMnZtYzVidEkzdThYMFRub3hIUURieTNjMzM1UC1iQ0wtanM2bnBBVmZhdlotMmFaYTNiOU9HQnpB?oc=5",
-          "time": "12/22 05:00"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "코스피, 장중 1% 안팎 강세…외국인 매도 지속에 상승 제약",
-          "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wSUZkZlVERXY3c0ZwN1E4U2U3SjBSN1FZVnVHLWxSUmFCVldCMkhKRFVsYWJCX01kQzZPbXNrZzJneW1WV0hEU1oxWi1BUlROOHRHa1JHNktZRG44SndRR9IBYEFVX3lxTE5wSUZkZlVERXY3c0ZwN1E4U2U3SjBSN1FZVnVHLWxSUmFCVldCMkhKRFVsYWJCX01kQzZPbXNrZzJneW1WV0hEU1oxWi1BUlROOHRHa1JHNktZRG44SndRRw?oc=5",
-          "time": "12/21 11:26"
+          "time": "12/22 10:55"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "눈뜨고 코 베이면 안돼! '파인(FINE)'으로 지키는 내 주식 자산",
-          "src": "대한민국 정책브리핑",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wNnpNazdPWk9Ha09pM3RMY1UwVm9Jcks0cGtUSXB1RFBSd1gxc3BXbF9kX19XSUZTSl9HcEQ4R2ZRdWtKTTRyYjNMUHRPa3dFd3QzbUVsSmFkbWVWMlBGWG5BbWZmTjV2MkE?oc=5",
-          "time": "12/21 09:56"
+          "t": "집 팔아 주식 투자한 금감원장도 “요즘 계좌 안 본다”…‘코스피 1만’ 외치던 월가 전망은",
+          "src": "서울경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NOVcyaGxubDBhcFk1SkJvVmhCanRYa1pLQ1VSMTN6enFxcU9qdnNTejB3TmpsSFcteE5RdlZNeWlFNGt5cW1ieEp6b3RVT3JJbVHSAVNBVV95cUxQSjNkU3pTWnBzTHFGaUpQVDlma2p2MW93R3BpMW55ZG10T012WXpNM0c4ckp5b3JUaG1iczFOVWsyNkVSeUxadXp0QXBWTF9Uc1ZuQQ?oc=5",
+          "time": "12/22 08:14"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "[개장] 코스피, 1% 상승 5200선 회복… 美증시 훈풍",
-          "src": "IT조선",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13VUFYNmtrWE0xU0FZVFo4bC01QmxDa3FpcExxQUw5SVd3emh1ZHVKSFJiYVo0bXpSLTdiSzNYM1oyeVlkLVN3T21DVnB6b1B4aHZiWHJVWVNtNVN5dDQ1cWVYOGxDczBsMEhYVkxvdjfSAXRBVV95cUxQOTIyWmwxa0NCZXZlZ1NVYmQ1RkhIYXZPV195dXRGVUZKdnpBVHROcTNqUWhPb3NZbHVhV2NVZnFwT09QRTNneUcwVm45RXp3bmNhZHlTb2FKWG1jeFU0VHFmZ3VZb0otY3ZWQTQ0TTIwQTA0SQ?oc=5",
-          "time": "12/21 09:44"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "SC제일은행, 코스피 6000선 근접 땐 국내 주식 비중 조절 권고",
-          "src": "뉴스웍스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UMzJ0SjhIdUppYzREQkxXc0laZkIzVzBNWi0tTTVLQ3NzLXdQVHlBUV9TX1JIdmU4eUU1eDYtUm1CbnZoOXg1TjJpNUVXMUxUSm5EanZfX0kzVlBVOVBrTzRFZjdad3NLMWpZY243VQ?oc=5",
-          "time": "12/21 18:07"
+          "t": "[1222개장체크] 美 증시, 빅테크·에너지주 강세 및 4거래일 연속 상승 랠리",
+          "src": "인포스탁데일리",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wV2laeFVwN0FPMEwxLVVVdF9KWWlfWDczSzRIZkl0LVJ1RXc4X2JuTjQ2akRqbml5NHFqLVU4Q1BtdDdZVWFiaG4xUHBGcWpNUlJ4N1U0Rnhia0ZfRTBVQTlXdUI0QUdxVDVzWG1yamozQjA4Tmc?oc=5",
+          "time": "12/22 07:59"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5150.48,
-          "pct": -0.06
+          "value": 5202.35,
+          "pct": -1.66
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 746.92,
-          "pct": 0.47
+          "value": 749.08,
+          "pct": -1.33
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1332.63,
-          "pct": -0.46
+          "value": 1338.78,
+          "pct": -0.27
         }
       ]
     },
     "us": {
       "news": [
         {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Wall Street higher as investors eye AI, inflation risks",
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
           "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
-          "time": "12/22 03:51"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+          "time": "12/22 09:04"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap",
+          "src": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+          "time": "12/22 06:14"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlRlTlR2WlpoblVISlhmYW9mN0ZQeXRJSzFPcWthWEhBS1VlUGFPWjBKYmZaQXNGRmljRWRvZ1VwN1JwRkFNVWtQOXk0Rl9PQ3NjMGdIaDVuYmxqaVlIeVBuSVlhU25qOFNHV1FlaW52M18xNFZiaG44T09TX2QwSl9yejNuQjlLaWRFa3d6eXI2VkJyS2Rz?oc=5",
+          "time": "12/22 09:38"
         },
         {
           "cat": "macro",
@@ -89,39 +105,23 @@
           "t": "How the SEC's Rule 611 repeal could spur competition between Wall Street and crypto markets",
           "src": "CoinDesk",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLThGUjZJNklMblZpc3NOU2JuQUhtZzFZOEFQNkhhMGFkUTZtRldNcXBXbTlSTkZfbXFOVEktMjE2WDc1VzExZW85V0NOZDNDLXFNSXZMS0lHOTI3Vm9lNFJST0RsaTE5emFrTS1ETEFoLVRTdE0zM1dxdllESWUxV1pBaFVZTDFyT0dEajJMSlVlaXBNNDhEOVNYUzJvdmhfNkdTTHNJSjc5NXotWE42WEd3NU4xd3ptamw0c1o3a2lFMDVaeXJwWW5pdFNxUQ?oc=5",
-          "time": "12/22 05:34"
+          "time": "12/22 05:48"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "Wall Street Analysts Say This AI Stock Could Double by the End of 2027",
-          "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXRpWnhDekFVUUVGdm9EN19FalhFZnQ0LWxVRDV5aUhHVXExUW9zR0hmNUQ5RDVPODAyeWhaTHZ3NUhDMmNaRVdCQ0t1S1plSjRZOHhtSHFNZWwyaHVQeFBPdUFtZFNtSmg3Ukswdkc0VHV0OWxLeGR4VmpBNmk5c01LR2Q2MWZOY1ZCdno0TEZDMUlVUEZqcUJVOWpIaUZhTGxPcEZwT1c0bnl5cXV0U2RxTQ?oc=5",
-          "time": "12/22 04:22"
+          "t": "U.S. stocks roll to another gain and Wall Street’s longest winning streak since October",
+          "src": "Toledo Blade",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZmJic2cyY2NHWE9RbEkxZGlRd2FsTmYtZjZFUUszcmx1MEo3QnQyOHg2MWhUR0JnVVg2bWpmMHZnWU5iZkdESlNmSk1qV3NWNkFZTmd2SHZZQ2NqVXdpMXhVazRPTnk4TGQwZFJHNXUtQUhVbXZEdVdIS05ORUdhZkZwU19KQzltLXVubEFEam4xVldpV2JrcVBzTjFITzdmNkFnVEtOS2t5UElkTnRFMUpFUlA0cHREbFdUc3Q3R192cEVhbTJrZGdHVm10SG9LZXc0di1PZ0dEQ3g4bHBEWk1hUlptdVgw?oc=5",
+          "time": "12/22 06:58"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "US stocks tick higher as Wall Street heads for a 4th straight gain",
-          "src": "Yahoo! Finance Canada",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZlAzaFBBcnFjNjVScmdGQTJzcjBaQ2FmVWcwSm9GVVRCcVhTMG5XdUlub3lKVEktVE9sS3FpbmZJU1ktV191WjZhSmZZY3JTTUkxSDVZcjVDZS1lUkVnVlJaTjhEcDM1QmtvWlhicld0ZC1HQ2t2NGo4TElqT3RmcUh6THJLUQ?oc=5",
-          "time": "12/22 05:23"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "US stocks roll to another gain and Wall Street’s longest winning streak since October",
-          "src": "KTVN",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTzJhOTBNQUtJSEpSeldacWw3MWJPUlVjeDM2RmZ5VVc5ekhXWkZ4a1NJSkhzcmwtWFAtTlNMMlUycHJqTzFqQ1VvMHY4TkZ3b0ZwbUx2a01yUjg3eHZsSHBBXzZzMHpxaGQ4QTFPSGU5WEhkNS1vV1R3eXBsdm11NEwwUlJOaS11TmpXZ25BQUxoSUd3VnpmYXdXMUxEU1JiRkF5Rl9kVUMwSlpFRGpkeHV2QUhuT1JvcTl5SnpEOGZ0Qm9xaVAyUmZ2T3Vnak0ycFE1T29leFV5Ym1wUnVScG8xb2xZUkdLdzJ5Y2REOEVTOEMxelV0NjJtTTBGSk0?oc=5",
+          "t": "US stocks roll to another gain and Wall Street’s longest winning streak since October - Union-Bulletin",
+          "src": "Union-Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSnNmSG9pQlhzVkZqWmJJV1RwREJ3SmU0MHhoSXNWczBERnpfUGtHQzJhd2psek1ldjl0WUtwSzR0SjdnUGlEMDBYUDlZZmxvRDFBUXNVODI4SzF6TnRBZGhiV2ZfUHMxUng0NGFTbUItazNHbTZSYXR1dGJMX19iVll2WER4OWVUVUQ0Q25YWFpFU1lHTWVyeE5mLXQ0Nmh3TFgybEhBUEhCZXpKdnNhTFhwNnMzWkQ1TzM3clNXSFNWRW5NeUVHVjlIVUNpOWlrN29DNmF2bzlhM3h1Uk5NdXBxTEsyM1J2cXVjMEdYNzlrcUdkOHZBMVRkcWpYdEttdFVhZlduc0E?oc=5",
           "time": "12/22 06:01"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Stock Market Today: Trump Demands Rate Cuts, but Fed Isn’t In the Mood",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3dKSFVFMEFUVFNfVmFLM2RmcHZEbkl6TUZtUEtPTFJQWmxhbEtkRjN1VFoweDA0QVJCbFZwZHY4aTlfQ1ZxOGloRndicG1QLUkwM2UxTXUtLWJrWDd2VFpoVG9DVVdRWHZ2US13MWFDeVkzSVZGdFhxRVFZbklyYVVPUzVyZjg3bDRCemo3NDkwbGk0azIyX0xvOGF4UmNVQ3lTUHVwUkN4U3hHUE44eg?oc=5",
-          "time": "12/21 23:15"
         }
       ],
       "indices": [
