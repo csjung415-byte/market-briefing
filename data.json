@@ -1,147 +1,49 @@
 {
-  "updated": "2026-12-22T19:30:55Z",
+  "updated": "2026-12-23T01:59:10Z",
   "markets": {
     "kr": {
-      "news": [
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "\"코스피 내년 4200까지 밀릴 수도…주식 늘릴 시점은 '이때'\" [2027 증시를 묻다]",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UMGZCYlhIYnZDM192dUJ3TVpobHpqdzFVamx0WlJpZG0yaTJ5NWtrOGg2ZjFGUHFrbF9JMmo5bldTRkpWZ0ZibzhVaEhjT1dLdnFTYU1jd2lYUQ?oc=5",
-          "time": "12/22 06:30"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피, 2.21% 내린 5,170선 마감…코스닥은 740선",
-          "src": "연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94ZFVNN3Z6dkdlaHpBYU9aWmVXSVFudHhqcnROMGk5QzMzdTNGbGhyR0gxUDc0SEtFLThaYy02cUVFSDFjNmZiN2t1YS10MUswOEVNUXRqUjVZZEx4ejdGMEJJajF5WjA?oc=5",
-          "time": "12/22 15:34"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[증시-마감] '산타랠리' 언제오나…'삼전닉스' 약세에 코스피 2%대 하락",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rMTBxNGJsWmZySm9DTHA3LWRkVWpuZWdvUmJOSkZ5eEFlNjN0X1I2QV90ZEI1WFlqeEcxN3o0SVo2NXMtMlh4ZXRuTnZKTUNybmZrOHE3RDVlRFF1VjRfekY5QVl3MnZVQkNNSVdIc3I?oc=5",
-          "time": "12/22 15:57"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "개미는 안샀고, 상위 1% 쟁였다…폭락장에도 189% 번 종목",
-          "src": "중앙일보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YVHhtQXhIRHlSR3E1RXF1TUdMUHJrYTNsUVRJYXpMSlY2TU1ueVp2aTNKVjFPYUhNLW5ZWi1PREpwUk8ybjhCX3JvSzk4dlcySlROQXV3?oc=5",
-          "time": "12/22 19:01"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "증시 출렁일수록 밤에도 주식 샀다⋯KRX 애프터마켓 100일",
-          "src": "이투데이",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wTDcwYjhJak5hczdzTEt2V0V0dVJwbXkxRTRWUDIxZlFUTnVhdWg5SFJseFh4R0ZSc2lSeXZiRmZkckdDTnVLNjQtckNfNV9PNURSbA?oc=5",
-          "time": "12/22 18:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "증권업 지수 코스피 앞질렀다…중소형 증권사 재평가 기대",
-          "src": "핀포인트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6aVlGdTBLWjJDaWQ5OU9SbVNUa1JKRUl2ZXM3dGktTXZXeEd1SVQ3M3RfYVZaTE5ISFl4Z2JCLVFJYlJ5anp6amlVSWtEejBNOXVPOVdGQ0otRUdWUDVRT1FHNEFMc1NsbUJvbkF0aVRvNmvSAXdBVV95cUxPTXIxNDhQU1RlVURTcTdqT3FWaUV0LW5UYkIzdDliVjVPUDNQSGtGWk1PRVo1NFhwelFDTDk2a0ZOMnloNEs5NGhpbkpOZHFsV2JfNHJMc0NyZGY0djBqS0l2M29iWmJLN0wxQTRUYmZqbV9iMWR1RQ?oc=5",
-          "time": "12/22 16:08"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5290.34,
-          "pct": 2.72
+          "value": 5208.77,
+          "pct": -1.54
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 759.19,
-          "pct": 1.64
+          "value": 736.28,
+          "pct": -3.02
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1337.49,
-          "pct": -0.37
+          "value": 1337.25,
+          "pct": 0.43
         }
       ]
     },
     "us": {
-      "news": [
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-          "time": "12/23 03:22"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street’s 2026 boom has given way to a rare market reversal not seen since 1987, when stocks plunged 33%",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYngtSG5EMWZNU3RHNG1fR0hiaW5oTVdyR19WeWg0ZjJtNEhqM3lvUEJuWGI3VnM1Zno4Q0pCZEpGalhmQ0tVcXlSRk45QUZrNEtuU3BqZ0Jwb0IwZEpsTktMNlpoZGVDS2NSNGs1WjdvVV9oQkNQVTRROUFoOXVIQzduS2pIX2IzalI2UG1WcVhVRGFDVHpn?oc=5",
-          "time": "12/22 20:15"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
-          "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQc29UNWkwUGw1d2NLWGYtRUJ6X0w1MVkyeHEtbzRmOXA3MmcxUGl0MklDVFB2T18wdUNrZ1RqR3l1dER4RWkwbkJNdGlrbzJVR205cHF4dG9oeUp0QkVBcFY1X3EwYWhHMnhGU05rNW1XNjZpM0tFaXJuYVBJbXI0bmpxOHFrV3BlYUlEeVBnZ0RXNEU1RWNabUdKWVVMMXc0REswWVVLYk9ETWRBWTM1d2lHOFVJQXlIMVZMa3BPcWZvMzhfTlhZbV9QOTlLQ0F1UlZTcXFBSXlwVFJocW80Uy1qWkxDS3U2OUdUbUpWM0hHWVZEa1V0d1ZmaEozb3c?oc=5",
-          "time": "12/23 03:04"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Arm Holdings Is Building Toward Its Next Big Stock Market Moment",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOREtRNEt4Y1kyekN4bjJfSko1Wm1KMEdTQVZnR01VSEtvM0FWYzF5RFNLUkZlcW9SRkEyTHUyYUxYZ055Rjd2QnhSYzdkUlVkUUY4NDlPdmt1dXF0Y1ZYS0t4R2RrcXdDTnJjZ09MeUFLUFZvVWZrRWRuQkxEcGZzT3hrOExlZ1l1SDEwTmE4X0ZOczRoNWttYWgyQy12RkdkaS1oYkZiclpUMlZ0?oc=5",
-          "time": "12/23 00:03"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Drops for Nvidia and other chip stocks threaten Wall Street's 4-day winning streak",
-          "src": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMkdBT214WEVZcmxna3QyU3lZcDZsa2NXZWY3dkhWNHRrTUV5aU1UcG5nOWtxaU8tcnQtVjZjbUdmMkdmTzRQOEc4dGNHUGI5Tm84R2xnM25Ncmlxb1Q2M2xLaWQ2bzVQeUNOM3RmYTZDMHo3OWlGV3FhOGhzMDF1Rzg5cUpkcEdnWENoV2pBMmhzMGVLYmR5amJiU01IZHluZG9qb1RERkwzbGNqZldMWW9sdDZzWV9sX1BHUzBzVmxha1U1VUxGTnZ5TXBqZlVqQnd4R2tsc0dxelAwd0ZtNkxyZzEwNldkUTktdTEzVFNPSWVjRW9jZzBzbERkWVk?oc=5",
-          "time": "12/23 00:10"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "AI and Rich Retirees Are Powering Britain’s Stock Market",
-          "src": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXEtWVpSd191YnZ4ZGRIWnJIc1FYR3RRanBxQjByS2pJMDFuSWJPVnJVVTdiSFk3dHpBQWlJQ0ZudUFIZXlqM2dsejdRZjkwaXh6bzYtNmhMRC14am9RRjg2VENMMlJaajRtYmEtdTdtS2kzQmhyTEFtTUN5LTdhdUwyWHZhcS00VnZlZDJNeVBBYkRqcklwQktCN1JlN05NMkN1MGRmbkg?oc=5",
-          "time": "12/23 04:22"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7305.52,
-          "pct": -0.59
+          "value": 7318.07,
+          "pct": -0.42
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24705.13,
-          "pct": -1.25
+          "value": 24745.98,
+          "pct": -1.08
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 49707.19,
-          "pct": -0.19
+          "value": 49781.23,
+          "pct": -0.04
         }
       ]
     }
