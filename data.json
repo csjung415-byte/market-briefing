@@ -1,147 +1,147 @@
 {
-  "updated": "2026-12-24T02:16:52Z",
+  "updated": "2026-12-24T19:02:25Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피, 美 증시 반등에 1.34% 상승한 5,293.32에 출발",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lM2pLcVRzNUlSenNCQWE3bDVucm5XY1V0ZFdYaDQwa1pRcXRpQVdRcF9VaEtBVUhzenJNbkRoTHJRZ1BPRURRY09lcEtaZGtHaHdrZVZ4RU9KSU03c1o5S2FfV3FuYlFhWi15aGJmUknSAXRBVV95cUxNODlkd1M5V0pnN1NzSzNfZWZqMHRYSDJ5TnpKWC1mSm00QXNwLWhBdUpJZ25jTFhfR1k4M3JsQ18xNkhYd09MWFVwb2dSR1ZrTmd0dEJibFNmLXlrMGR2SUcwcnNORkhSeGJTTURzVDkyemgyZw?oc=5",
-          "time": "12/24 09:03"
+          "t": "\"코스피 폭락떄 우린 폭식\"…아시아 증시서 '수수료 장사로 25조' 배불린 월가",
+          "src": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fSTFFcWVRbUUtZzRPWktWZnh3czJpMkxTa3FPaURUU01WWDBVYXZZMkN4eUNpUHBGSFFjdHpaZ2tobFRCM1V6dkxIR2lUUQ?oc=5",
+          "time": "12/24 16:04"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "[개장] 코스피 이틀째 상승… 美中 무역휴전 연장 효과",
-          "src": "IT조선",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52ODFGMnRrM1IyRkFkLWx0eFJHdENSNWx5VFF0dkJ4YS1TNE1md0I5WFdLVElmSl9uWklDcEt2X3Qwd2VKTUVPelRuVDk1OVEzTkI3OFNRYXNpTDlOWFNpVjdkX3hvV0FtNzZCUTBqbVrSAXRBVV95cUxOU3g2WmxkQ0gxb1FhTkdXbnBxVnM1aFVadXRXLTVHWEN5X24xNnhJeHBlWUxMVjhoYmtMOU9mMzNrejNaX2NaekpZN1ZITzI4Q3g3V2VGaDdPSmtVZUR0bnBhdXBoRHBBU3BPbjJnelpFRlNhNg?oc=5",
-          "time": "12/24 09:29"
-        },
-        {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "美 반도체주 반등에 코스피, 5300선 목전…삼전닉스 동반 상승",
-          "src": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MeFltNjJ0RTRINTFvN19Jd0VLVFlfaU5xUGRmbkl3bDI3azRKVi1YR2NabS1hdURYV3VXd255TXpTc2JiRkdnRFB1eGFvMGxFQlE?oc=5",
-          "time": "12/24 09:47"
+          "t": "[경제 헤드라인] 국민연금 국내주식 보유 폭 줄인다…코스피 다시 오르면 매물 쏟아질까",
+          "src": "데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uY3lwS3VNRzVRTmxyZDU4RE9ia18wZk41WjVpYkJKOW4tcDNBcWpvVjVrdnJoVFJlQm5BT3ZoeExzWmFzSThRWUZqWm1YTFptQlBUMWZDV2FCcUZFRDVrRXMzeEhNNzFFQkNoNmlB?oc=5",
+          "time": "12/25 00:05"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "13일 연속 팔던 외인 \"K주식 줍줍\" 돌변...코스피 2% 반등",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pbjVFRkZQYTFncnlKaHRBcXRfUmUwTjhaOW9sT19haDRrNWg5ekdJWE8yRmZmNmYza0I1bkt4TGhHRlVWdnlrLV9VOGdYLUsySnkyMkdaV3V6aFhsMG9OVjgtMTRRczZz0gFuQVVfeXFMUHZic3dKN0lzU3NsWk9QQnF0YzBzcFhSTUd2NlVKaWVnUEJfcWFrcnJoeHJpdENkWUpzc1ppY0pYR2ZfblNmMkFaQTdMcDlJdXVxLVJRR0NOdUl1OVgzU0pONUFGeHhhWjdMMHpPRUE?oc=5",
-          "time": "12/24 06:23"
+          "t": "또다시 ‘검은 금요일’ 맞은 국내 증시, 이번엔 이유가 뭐길래?",
+          "src": "네이버페이 머니스토리",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyOW04UTZld0RxN2NhdFV0Q2xxS1d0QWtZXzg2RWhIN1kzZHlhNzcyM0Nvb3lSTnppRHJOaFNhNkd3RnVPZFR2TzR1eWFhMnVrLUE?oc=5",
+          "time": "12/25 02:52"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "너도나도 `1만피` 외치더니…내년 4300~9000 전망에 개미들 `부글`",
-          "src": "매일신문",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42T3psQllRY0lyNHRnVm5RMDh0NkNWLVhicWoyam5XcXc4dUxvY0VfbmgtOEN4Nnp4bFBJMkZlMm5ZNlR5eWJ5Zm9TZVExREw5ZFBCU1JqNWJIRkRnallUaC13?oc=5",
-          "time": "12/24 09:59"
+          "t": "“코스피 4600 언저리가 바닥 아닐까…문제는 앞으로 반년”",
+          "src": "신동아",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1McnhNRFpuWlFCVmNhRFZoNGgxcklodTc5bHlLNzlwYWZjb1RvVVpxTnA4dHVIMVNUMHQ2dFFXc1FQWVhGWXdfZnVoV1hYUEsxLUt4WG03QUFWdFBnR0VBQktpbXJ4bTBuX1k1Wg?oc=5",
+          "time": "12/24 17:00"
         },
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "美 반도체주 훈풍에 코스피 5300선 눈앞…삼전닉스 1%대 상승 [이런국장 저런주식]",
+          "cat": "macro",
+          "catn": "시황",
+          "t": "코스피 추락에도 “이렇게 잘 벌 줄이야”…이자·수수료 장사로만 ‘25조’ 대박 났다는데",
           "src": "서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wWEU3ZW1YNnNLbjJ3eXFtcllmUUN3ejdVMEFrRFZYWVVuNXF5VDBRWDVXcjVqWHVGNFlxcTVKZjY1b3FvYkVrOGw2T1FERzNkSGfSAVNBVV95cUxOR2tjbENaUXRnZVE2ZzhXa0c3ZHhJeXl5ZVlBOXJuYUFzbzcwc01EQ1dzWnN6NzBFWGFZaVZJcmNSRXRfd2hzZE9TWEJxLXRPeXc2QQ?oc=5",
-          "time": "12/24 09:33"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JdFVCN0w5RWdZR1dQdmpmYUxvYllxdFliVE1VbThqQzQ1THczYWxEcUc0dktGMUdReEtuc3lPbFNUVDFYLU82V3FGVVhOR2g0V0HSAVNBVV95cUxNTWhXMGlWNDBaMmI4SFpIQmQxUEE0aEtPd2ViT3pQU29UYjJCeTlvbXRnaWRoejdOc3UxVDdFQklvSkJnUml1NTlETTZDWThkaGR3dw?oc=5",
+          "time": "12/24 19:32"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "미래대응기금 효과에 코스피 상승세 지속…기관 1조원대 순매수",
+          "src": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9menJxQjA3QVcyTWNPQkZ6eVFJUi1ZWTQ3dkZzMTFDMlNaanl4c0w5S2JlSUJVbnNCTjNwM1M3bUtKTUtOSEhzbGMzYTZVTlM0aThDUVFQbzBhUk4tUHNIWmt3TDVTOHRMUEFHbzlPZVU?oc=5",
+          "time": "12/24 14:59"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5282.59,
-          "pct": 2.11
+          "value": 5223.44,
+          "pct": 0.97
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 740.82,
-          "pct": -0.46
+          "value": 740.53,
+          "pct": -0.5
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1334.82,
-          "pct": -0.11
+          "value": 1333.37,
+          "pct": -0.22
         }
       ]
     },
     "us": {
       "news": [
         {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-          "time": "12/24 09:33"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-          "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPT3gycVJiUndNNGpzM1AtZGxoenpfd0ozQmxlRi1tdVUyMHFoTXExREJhVU96aEZWY0lVM29ieGlwemVYS01TSWJtNHNxOVpVZnBMYVR3eXBzMml3bHk2bzlhMFFxS0RCbHNqRms2OE5saUlxYjJFUC0yOGRYdm1YUUJpRE9YNDdlZ1ItamQwSkhobjNxdVNza2lMeEphYVU5WTZJOXBKcWVEY0Z4ZEp0elkxbl9keTNTQ0hOSUhuei1YZGFEOU1zNEQyU3NhYVhuWjBSd0dlTWFhRW4zeE5XRW51OA?oc=5",
-          "time": "12/24 07:06"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "The Next Big Stock Market Winner May Not Be Who You Think",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWUNaRzF5YldwWXZ2a3dqenVVUzcxalBCbDYyVmFuNFZuTEpTbndkb3FlUmxFZ1pqVDJhclFLLVQtXzhGQkQ4NnA4UXZnSTFVUkI4WnNYMzdrYXl4SmlJYS1TZFE4dTFfMTctQUs2WHVWSExoSWw1M2hqUW5DaW0wTXlibV9NbnhHMHlkejUySklSRGxLenF3OEN6NTRla3VjYk5v?oc=5",
-          "time": "12/24 02:04"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street drifts higher in its last full day of trading this week",
-          "src": "Idaho Press",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMWktNjJXOEluc0JBWUQ1TXNpbjk1NWtqYXBiU0pHODRURFcwWkM0SVBfeV9LNlNuYWtYYldZLXFUZG5RMnR0LTkxMDF3RElYQXgxV21mYXdxeTV4dGx4bkhkN1JacXQ0ODRtNC1zRUc1UWl2MEpLSnNCQWYyWGpsLWxvNHlhcUY4ajFiN2phXzVaLVd6clhZenY2RDNZUzd6OUx3bHo2c3ZXV2xxSEFxMGtGVVVqX1o0Zno0cWNUTUVfYnhBallHdVBJV0pyb2NPQVQ4ZVp4dE1WREU2VjlkbVZWWTJiTzhyUERWVzdvR1IyNWhz?oc=5",
-          "time": "12/24 04:39"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "US Stock Market today: Wall Street indexes S&P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' o",
-          "src": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNk9ILXNjclMwLVo5X1FTUmhrb0FPRmNQcmRpZDZMbVFBOWFXQURTdU1HbHZld1ZWdU5hb0x5SFdzc0lkXzNNUW5hY1BXbmdiY00wMXRQZTJOYS13N2V1TDg1cGEySTJQZGV6UFZscTZCbDVwVzlLZVhjbkJ0d3R0TzBvMW5iWWdIenlDR014YU1wdU05amFNZzdGOVNuOTVpSW52RFVNdDRVTWRxeDMyUXRXUDVMSndZaEFiVUFhcE9nb19TQmwtYjJuazhrQXNZZzFoSDRKdXVIa203bGF0QmJwdHdEMkVRT2FfbEo5NzM1YkxPLS1lWlBNRWRLaXpQellmZUVEYVlkWFFrT0pwMFZB0gGXAkFVX3lxTFBYYjVQMkdwc2xrQ29fY0ktT3pBaGdRUjh4dUVVVU1nZ2FiMkJmdlF4cll6cnlKUzdYcXBZM3lJZWpTam9lbDNzNERMaWpSUTdILVhTaXIya0V6VHlaN291UGJMbVJvekxOSzRKanprd3Q5Q1hvLXg5NGFyaG96bE5NaXFoSFFvM3B2MlRpRGFqTEJkVjUyZmpZbVpNekxiMXQxNVBBVU1GM0Rkdi1wLXJqVmxlOWVHbGxia0JKaW82U0hYOFJmMjdrbVI2ZHdwX29ZU3RicWpuWWs5X1lZYmtib1RjVDJKdUtLWk1wbXlHeVJNZkN0SEZWcU5LeC15UlRtSGE2SGlURzZSRExKZUM4b296R2NiNA?oc=5",
-          "time": "12/24 08:04"
-        },
-        {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "U.S. stock futures steady after Wall St gains on trade truce extension",
-          "src": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRGhvcTlIZUdpdEREUDVqeldzVnY2OFJib1BxRDdiWGx4NlF5WVh5SzZRcXd3djZwRzRfZk91dzJTeDdkU21LclRNajYxU3dXTGs3S21iLWZ0emFZb0UxZkJ0NklOREl0TkM3SzV5QlNWeDZoOThwS2tjekt2QVU2LVdPVVR1bUl4VDVidzZrYTZXcm5hV0pmRmV6Sk45bVREd185SUNFVjBtYS1KajdIZl9XSUtNNmhBeWg5ZGtHRmNYVjA?oc=5",
-          "time": "12/24 10:16"
+          "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+          "time": "12/25 03:02"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
+          "src": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ0tadHhLQ1Vfd05ibnRLNlVJam0yZFB0MW5qRHpIdHVzbkd6LU84bktWWklTZUN5aFM1VzQ3cnJ0ME0yVXJ1bTF1SHBINFpGVmNlckVJLTFodlcwMFRWMDdHcWZEdzFSMVI4STdoUmY1YUlsWVpFdURpN0ZuMEtlUUl3bW5XMnBkYWczWFRqVGUtRXJIV3hjdDZTeFBQRVJza3NBS21TLWFNRkRyZURTSFl1NzU?oc=5",
+          "time": "12/25 03:14"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period",
+          "src": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzVaVUQydTIxN3VqTmlfNHB3eXpCNnFMZzRqRHVNRWFSaGhJeXJtdk80eVZIMFlNdWdoRjFkOGxhalpDYkx6UUVpTHZ3eklIcTJpQllKTUlmZzkyYU9VQzRUOGRJZGg0NVI0SlM0MWFuRkdyMDdRbTZ3V0lvWk1XWENvaDNFMVItVkF6SnZRTW80SWd1Vms0SUF5RHcxNU9meU9nal9WXzJ1X0g2cTRjT0F6TDFXS0JKbWVIaExETQ?oc=5",
+          "time": "12/24 23:15"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
+          "src": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxtV0dXOFA5UWwxN05PaWNBczk2VmNJN3ZiSEhHbkUyUHZkeGlGVThVWFo0cldEVWhrSmFsaXZPNlVDY0RQZHM4NHJHUzJVM3RoVHRTRWhpbDVpaEhzQmZVZ2puU3QyNW1Ud1pranVoZEkxdVVCdXA2TzJNQnZlTV9uR3doV3l6RVo1eVZVeWFNTU9HbzIwSFU3YjlwME5FUGpSMU5sc2huY3JXbTVBMl85VzIyTGljdWZCN0NuU2FLLWN5V2V3RGFQY2F1Z2tNMGF3?oc=5",
+          "time": "12/25 02:08"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+          "src": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
+          "time": "12/24 19:30"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Is the stock market open on Christmas Eve and Christmas?",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdk5SVmtEb2tfVTNvNUVwc2pKdF9RWC0yVENrcDlxTTRpdXdaZGNaLWN4b2F1WjdTemU0WENwbVJYZjA4cXJMR2t6TlNRZkYwQjcza0Q4YjJvcUR4ZUNYVmhjNWxwX3dQc0tmcUZuemp0dFlFY3g3cUloUjFsOTZabUhjMkFwcUxqbTRtVExFd2QtVU1JTDA5dGlBcGFKNl9PYlBKMThSS0RkZkpNY1Q0NEFZbGZGX2hHeUtkdDNCZkpfSncxbEF5VWRhWQ?oc=5",
+          "time": "12/24 23:58"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7378.44,
-          "pct": 0.82
+          "value": 7430.93,
+          "pct": 0.71
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 25028.96,
-          "pct": 1.14
+          "value": 25187.15,
+          "pct": 0.63
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 50106.46,
-          "pct": 0.65
+          "value": 50539.15,
+          "pct": 0.86
         }
       ]
     }
