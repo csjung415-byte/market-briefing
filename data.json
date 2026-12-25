@@ -1,31 +1,129 @@
 {
-  "updated": "2026-12-25T02:12:51Z",
+  "updated": "2026-12-25T18:53:45Z",
   "markets": {
     "kr": {
-      "news": [],
+      "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "존 리 존리의부자학교 대표 “주식투자 유일한 목적은 노후준비… 직접투자보다 ETF에”",
+          "src": "주간조선",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VNVV6VkRzcGNFMEVHQll4TWlnZWNzQ3phdWFIWGdxNmtCSkxlT1Y2N2ZPSlJ4N1UzR3FubGthdFNmZC1WN0h1YzZQRExLRmtUbkhFekx1N3J1eGprc011aFdOaU5yeFN3bTlv?oc=5",
+          "time": "12/26 00:49"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+          "src": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1cmZVSFVzandXNjdZN2dKdWZfWWtHdnc3bFBUb0phOWdVaFNDVUt1aFNhYmFSZGtfZFBjT0x6YnFnTjhsYmgtZjZXMUFOZw?oc=5",
+          "time": "12/25 21:26"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[2026 증시결산·2027 전망] 9,000에서 5,000대로 추락한 코스피, 2027년 어디로 갈까?",
+          "src": "강릉뉴스",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16VHFOeW1ZeW12RGFuWkhDNlhTbzFjMmVxN2g0MVg1Tl9IRzc4T2J5eXJ2eUNfYWdzQnF5djNxSmYxVGZwX2lvTXpvUnZvTllHd0I4cmpJX0xWTlB6Mjh2WnhjWkMwYUx1OVhaYXFCcw?oc=5",
+          "time": "12/26 01:56"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "증권사 코스피 전망 줄줄이 빗나가…내년 최고 9,000선 제시",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94UEFwSEtFdDBITjRnSXBybW9OSlJrOWFPVVktQy1iVV9pZGtEWkZ0SC1jRW91Q1dDeW5URF9mMUE0Z0I0a2pkMWU5VVRhQWU4aEhFcmU5dWM5YVNwbXY0aUpHU2o4WjNxaGFDem53dnbSAXRBVV95cUxOTlg3WXhSUV9GaUwydWFrYS0wOHJYcjA4dlBpSHZ0QXFpN0hmVTZ3MmkwVEUtZDJpUmVpTF9GNmNnbFplNngzbkJLeDVKaXB2eG5ZUkljUERjOVhNV3FJT1pfei0xeWJ5TUdhMkNtOWJrckFqRw?oc=5",
+          "time": "12/25 12:10"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[증권가H] 증권가, 내년 코스피 최고 9000 전망 등",
+          "src": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0xWVVJfeW1Id3pOaU0zNzVTMDJVejVESUFienZWNWx6c084TmM3ZXVlUzhtTmVDdjkxNzlCU3kxR3Rfd3UyS2liY3I3R3E0RFp4VGpUZ0VzTmNvM1hYN0w5d2VjZHRYaFpN0gFvQVVfeXFMT1BBeEExWVl4SkxFWEZjVUIxQkxJQnlyVUt2UE5NeW1kMXo0M3hRRUlFZGpiNEIwNmFxNWZTa285YUlEUmMwdTdUdjF2T1AwNkJyeWxPZVVxM2pjd0tNbU1ZdVF2OTRaZUdlaVFQSzM4?oc=5",
+          "time": "12/25 23:20"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "존리 \"코스피 5만 못 갈 이유 없다\"…노후 준비하려면 주식 '장기 투자'",
+          "src": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOQXE1RjQ4dG1nTzhCaElPQVYxWnFCblV5RWdUb1QyTHBwR1dWN2JIdk1BXzRsQnNPNnRTZ1pGMzdvQkhqWlMwaENLd19FbHNJT0NlZ1dnak5vendpTGItdNIBeEFVX3lxTE9lTHBmb2owTHdvSExEeDhJTlNVTncyV2pyQXgtUVNaaTZmWFh4aDhsTHVDZ1ZyTTVYV3QxR0hPX0JxUmxvVmlnNmhXZUtuSm9TR3cwR1R6ZWlKMWlJVWkxQjc1WENlaFphSHdTZDZZR184WWNhS0puag?oc=5",
+          "time": "12/26 00:00"
+        }
+      ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5223.44,
-          "pct": 0.97
+          "value": 5246.43,
+          "pct": 0.44
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 740.53,
-          "pct": -0.5
+          "value": 737.23,
+          "pct": -0.45
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1333.06,
-          "pct": -0.24
+          "value": 1339.17,
+          "pct": 0.22
         }
       ]
     },
     "us": {
-      "news": [],
+      "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market",
+          "src": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDU4bGN5OV9tcXJrTHRYNmtJVmpTNEJhMkRGS0JRTUlKSl9haWpwNWJKbGdFYV9WNVI2TXQ2cjJUSERkRll2NmlWMVYxd2hnbHNaS1c0bmpINnN2NUlsT3Fua084bGo2dTRTNWYtaUR3VmNEeEZEeV8tZVZOYTh6UTBDNFd0MHM1S0VKUmJaY2V5N2Mybm5McTdiN2RQQ3ljdk5NX205QmhldmNjQS1hOVU1YVFsMjlmZ2xkU1lhUzl0dkZjVUJtMjNBWUhpREVlYzJXYVlyVmZmaXQwcS0yQ09yNA?oc=5",
+          "time": "12/25 22:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+          "src": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
+          "time": "12/26 03:01"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+          "time": "12/25 06:39"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd2xvdEdJYWxhYU5xZEk3QUNkTm9fbzNaUDRtZmhiMDdiRzhxVlM2Q3FqSDEzeTkwZXJxVDlLbVB3NHRFcmxlTDRGV0R4WURhWUZrS0VncU9nbE1MTTFmNGpOZHRpVDZ3Qk9ZQjdhVlp5bDJGcE9iTDRtSDU2RnNHR0VZeGZUcEp5VnI5SzNpU3NFUQ?oc=5",
+          "time": "12/25 19:32"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Is the stock market open on Christmas? Trading hours for 2026",
+          "src": "Bradenton Herald",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iRHhxZjV3Sm5jUFMxdXdmX1lxVmN1aWpaQkMxQnA0YVpWV0tzZjBqS1dRNkJtTFptTlp6TDhGTTRGV1k1dnFBTURlaHByZWlyU3FIdmtJbG9Cb1Y0eTBuTFlBQlZFMEtuRExaMm4tak5aYWFK?oc=5",
+          "time": "12/25 20:03"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
+          "src": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEktXzJTcTUyb3hmLTFNY2t5OEp4Y212MVp3OHBROXRKZ293VUo1b0dFYmMtNG14VjEtQ0h3RjRLRFZJYTJKZl9rbzJWMXppY21GYXVyemdVQ0dwNndSZ0dwQUNRR0lXS2dESXlUaTcyQ2ptSWV1b3J4eXlrM2RVMk5XT0NDQV9kdHROYk1RczAxRXVBRGtGXzVMRC1HZ3ZfQUFzQ1F1bXJ4UQ?oc=5",
+          "time": "12/25 22:55"
+        }
+      ],
       "indices": [
         {
           "name": "S&P 500",
