@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-26T02:04:21Z",
+  "updated": "2026-12-26T17:46:41Z",
   "markets": {
     "kr": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“주식 왜했나, 내가 밉네요”…예금 이자보다 못한 종목 얼마나 되나",
+          "src": "매일경제 마켓",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxNDlaRWo4V0lHQW9mcE9ZNkxPQy0tTzJzWjRVWTN0cVpSV25iMkNQZms5a2VwZUFTV3RWYll4M0RGUEFqS09RXzA2S2RKdW8xeHc?oc=5",
+          "time": "12/26 13:15"
+        },
         {
           "cat": "flow",
           "catn": "수급",
@@ -22,26 +30,18 @@
         {
           "cat": "flow",
           "catn": "수급",
-          "t": "코스피 외국인 비중 8개월 만에 최저…삼성전자 17년 만에 최저치",
-          "src": "서울경제TV",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iUXhkV3hDeTd2di1Za0txbndLTkJSMHNvY2FWUk5xcDlzRDdqckhSbFB3SVI4MUJMNzUtMzZuclFNZFkwZkpqc3gxQl9xWW5MYzREZHVDSDJlcno1UVkwUDA3WW8?oc=5",
-          "time": "12/26 09:03"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
-          "src": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JajFVWmswWmR5NUl5V3QzTkJBa2N5UU1hTDhLSWRNOVV1MWdHZnpPcWpwbWhWOWdhdzB1aXNSWGdrV0RZbC1EUDNoTkU5eUxFWXc?oc=5",
-          "time": "12/26 10:27"
+          "t": "외국인, 이달 코스피서 11조5000억원 팔았다⋯삼성전자 지분율 17년 만에 최저",
+          "src": "포커스온경제",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2R3BhZ3I1RlJPV2pMZTJVOUlyX2lUMXZJWGh4ci01NVh0NmhZV3FUQUg1Sm13cXYwRnhUMnpiTko2NTVkS2xpdE9tNDBxaXpRWGF5ckFFV1IzVHYtODNr?oc=5",
+          "time": "12/26 12:39"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "[2026 금융 결산①] 9000→5000…천당과 지옥 오간 '롤러코스피'",
-          "src": "뉴시안",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02TjNhWkVGRDFGamNkb0Nkb0NDNGxxTFprNDlJeTFaWHVfMm1Gdk92eldmYUVlSjZEZnUzNDBhck5Kc2NiTGppLThoY2ZZMWpwYWFVVWtiSHpIQUtWMHlOaFlEYVEzSVpqUGtISA?oc=5",
-          "time": "12/26 06:40"
+          "t": "9000피 땐 더 오른다고, 5000피 땐 싸다고…'매수' 권한 증권가",
+          "src": "더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oYTBQM2ZGcFJFR3pLaHl1a1dTN0M0ZHR5eTkxWFJScHdUMlJVZGEwTXNHempSZXU2NnJtX3dTTklnczcyRVFpYXR4OVE0UVRuWGlaQ0Z3WVBkd9IBVEFVX3lxTE5lUDZMU01YYkVzYUZid0JRSTgyTFllYXNyeXk0NEVma1ItbzNSR2dOVGUyNXY5dFM0ZkxHYnBRYmRqRTAtcmZlX3Joa0xTWGVqODBTYQ?oc=5",
+          "time": "12/27 00:00"
         },
         {
           "cat": "macro",
@@ -49,7 +49,7 @@
           "t": "외인 '팔자' 지속…코스피 보유 비중 8개월 만에 최저",
           "src": "전자신문",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlN2VuRnBiNGExWFZnMjlnMXhXRFVpZGtzMy1Lb253Uzg2ODlmbVZvTjhWSjNadWtwQVZMU0pqRWFkbzBHRmxkOHVVQnhzZw?oc=5",
-          "time": "12/26 09:51"
+          "time": "12/26 12:46"
         }
       ],
       "indices": [
@@ -68,8 +68,8 @@
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1336.25,
-          "pct": -0.01
+          "value": 1332.78,
+          "pct": -0.26
         }
       ]
     },
@@ -79,49 +79,49 @@
           "cat": "macro",
           "catn": "시황",
           "t": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control?",
-          "src": "www.stonex.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVwN3Vuck1UUW5fRF80d3YyOWNxdm9EQ3FTNy03aEtKNTJ2UTZwNWlSc1VROGdSM001SDViZ3JLRFh0VWtQN1NjdEEyWjR2R3NyemZ1NjFyelR5X21FZGxQOF85Z016eHhFMWxjVDZjX3ZyNm43QTQyc0tfV3NPbUxBMFpKTG1QUU9jSE84ajc4YVlpendpUjRNRlNwN0ZmdWpIQU1valN3bkREZGVzM0Zfc1lQU2ZtOTRSZjQ4em1ZV0x4N3hLMnBxZm1NQVVSZ2l5aFBiMmt5dw?oc=5",
-          "time": "12/25 22:20"
+          "src": "Forex.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0xWUWFuQnVVb0gtU3hDRW5WdldSSGQ2T1YwdE9IcW1fcUxVVEJLWGhIRzdMb3NxUUIxbUltdkVOUnR0YUhJTENIWGVLZmIwcW9Ib0dyM1dhVFB0Y1Y0SEJmRi10YnpZS21jNjE1U01NWGVacEpkMWZ6M2VnM3NEQmpLcHhvTmRsRlhyNWViNlJaMU9VYlRZS2x2eUpBR2hFX1ppZ2N2ZVAxT0NNZnBYc0NfZlA0WDVRR0E2Y19nTEQtNnU3ejdPTGk2X1poeFRSX3p3dmFmaTY?oc=5",
+          "time": "12/26 13:57"
         },
         {
           "cat": "macro",
-          "catn": "시황",
-          "t": "Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market",
-          "src": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSDU4bGN5OV9tcXJrTHRYNmtJVmpTNEJhMkRGS0JRTUlKSl9haWpwNWJKbGdFYV9WNVI2TXQ2cjJUSERkRll2NmlWMVYxd2hnbHNaS1c0bmpINnN2NUlsT3Fua084bGo2dTRTNWYtaUR3VmNEeEZEeV8tZVZOYTh6UTBDNFd0MHM1S0VKUmJaY2V5N2Mybm5McTdiN2RQQ3ljdk5NX205QmhldmNjQS1hOVU1YVFsMjlmZ2xkU1lhUzl0dkZjVUJtMjNBWUhpREVlYzJXYVlyVmZmaXQwcS0yQ09yNA?oc=5",
-          "time": "12/25 22:00"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+          "catn": "연준",
+          "t": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
           "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNDJaXzBxT0hndmJWdWVIWU1FUmZxRUZyNW1mcVRrZVhaNHZwLXVqenZIQWR3NFJ6cVUzUmZqZVNhYlB1bm9LTnBvaUpPVzBETXViRXhIT1JldHdidGwwRy1fUUU2aEZUZnR6b3NZSjJvekI3eWREaXVTTnhiZlhmZlFtQ0xCUUg4cEp2Zk5qQzBPb1drS3p6N3JqbzlzZ09reGxNY2R3dXQzTDByc1NNTW1LeTNLNDVselZ6LXNXbFdsNGo3U3hwRlNrTlF1WkhCNF9yb09YVTBzbzlDdW1V?oc=5",
-          "time": "12/26 10:00"
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcnI4Nk9uT3ZXeFBlcERtNnRDY0d4c2NmOVpPWjJOZnlITzFSRWhsVFlNemtIRmt5Sl9DOVJ2Z1phZnM5dnd5cFVyZk9xV2YzcW9rOGZYMHpmTTYxNnphRDY0a2ZCX2ZMQ1h4eXRJbmVfc0FYSjFvVzZtbjM3SFNLancxbzNIUUFRYXFZSWRmMEpJSE43ZFl4R213SEJEdi1LdFpOVklFVDU1cUNCWHFFOFZPUTdoRThmdVRDc1Vrc25vOXVxT1pVMlFCLVVEUmJ2R2h1b1pSbWhhMURjSzNTTkpYYzgtNWYyNE1kZjNR?oc=5",
+          "time": "12/27 02:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Analysts See 69% Upside for Coinbase Stock by 2027",
+          "src": "24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0hiQ3F2QWpMQ0tlVXVzcUNiSzY5YjZNXzJvaWpEazNqM1BteVZGRllZNnBWT3hXR2xpOHcwVkdfcDJVSmhlUWtndFp4MkhOU3czVy1kM0NQLXZaa1JrT1NJM3pmMld6X3A2NWtCRGV3ellmX0tVUDhIT2lVZ1BYMWpIOEY5ZDBzSVAyaWV5cHIydU5udzBiVQ?oc=5",
+          "time": "12/27 01:33"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It's Dragging the Whole Market Down",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckFpa2VOdTBieU9qYUhlOE1xUW8wUlFOSFEtcFN6N2NrdWEyM3VKV0JtbXMwZUplemw1aGhYSmdEXzZiYUtBdTJibU85QWF5NXVZaTNvMnJPd0lRaWNpZkNORnMxWXczaG9BMXZZellaQnZQTEg5bUhKRmthZUF5b05JdWtxZ3U1X2VhNE9mdUpHTzZlNTZQa01abG93LU0tRFFkcmExUng3ZHFZc3F0UThVaXhvOU42U1dINVVDa0haUTZkenZyX0psNWYzQQ?oc=5",
-          "time": "12/26 06:02"
+          "t": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXdHOWI3NUJFTUhTN2FicENSRlFzY0JSS2owdXNjb19NQ2lwWGx5ZUVMSm9yYS1LNTV0aGZhTWYtcWZBZXBUVTVHZk5ueWJHYTFLSU5QUWtaN1JuZ09TYXpMNmlOeDFWd3NQR2t3UDk5dk9iSHo5N2liTUJqZUswMWd5T2gtTHdMZUVwRnZqT29meDRhT3QtZGQ5ckdwYms?oc=5",
+          "time": "12/26 19:32"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Is the stock market open on Christmas? Trading hours for 2026",
-          "src": "Bradenton Herald",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iRHhxZjV3Sm5jUFMxdXdmX1lxVmN1aWpaQkMxQnA0YVpWV0tzZjBqS1dRNkJtTFptTlp6TDhGTTRGV1k1dnFBTURlaHByZWlyU3FIdmtJbG9Cb1Y0eTBuTFlBQlZFMEtuRExaMm4tak5aYWFK?oc=5",
-          "time": "12/25 20:03"
+          "t": "Will the S&P 500 Reach 8,500 or 9,000 in 2027? I Don't Care. These 3 Numbers Matter More.",
+          "src": "The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONWlIRGx6OGJwSFFUeHRSUGJTMktPcDNiVHNYekl0MHhCWi1lbkxoTjN0SUZnbVQ3YU1RQjNBUnpEZHE4U2cteHA3MGxGeGY2V19PS3VvT1JxcE1NTi1QbEMwdHNjTURRTEdhamh4b2xCTVhOd1pSdHFJa2xaaHdJa0FvNDRDXzlwdjFiVkJYZUN3Y2RtWlJweXdGakh2MThwSVlHRUs0NTloMVRaQ09ocTNrejRtUFROUTdvdlIxZ05UeUlPVzFZUC1mcldNbWotZm10UGd3T2ZlVExqdE1Va19xdzNhalh2LVIzeVhHa3FDRUpURWxlcWlQaw?oc=5",
+          "time": "12/27 01:51"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street Analysts Think Keysight (KEYS) Could Surge 25.96%: Read This Before Placing a Bet",
-          "src": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVEktXzJTcTUyb3hmLTFNY2t5OEp4Y212MVp3OHBROXRKZ293VUo1b0dFYmMtNG14VjEtQ0h3RjRLRFZJYTJKZl9rbzJWMXppY21GYXVyemdVQ0dwNndSZ0dwQUNRR0lXS2dESXlUaTcyQ2ptSWV1b3J4eXlrM2RVMk5XT0NDQV9kdHROYk1RczAxRXVBRGtGXzVMRC1HZ3ZfQUFzQ1F1bXJ4UQ?oc=5",
-          "time": "12/25 22:55"
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "[2026 Stock Market Record] October International Edition | The AI Growth Bill Comes Due… Cash-Flow Fears Shake Wall Street",
+          "src": "www.theconnectmoney.com",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrenRUcHh2T0NTYWs1YjBQRkx1aHFSWGc5b1Q1UTFhdy1pcDhMcWZTOWlaMHJwbmRQV1JLam9KazRkaU1PaHN6aUtqMVl0R1VMY0ctbnFaYVNOeXlFZkxKLQ?oc=5",
+          "time": "12/26 14:17"
         }
       ],
       "indices": [
