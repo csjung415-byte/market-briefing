@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-27T01:15:24Z",
+  "updated": "2026-12-27T18:09:48Z",
   "markets": {
     "kr": {
       "news": [
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "연봉 1억 직장인도 주식으로 9100만원 잃었다…외신이 조명한 한국 개미들의 눈물",
+          "src": "전자신문",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sMzg3ZXoxLWd0ZU5XNzYtbXdud3FQdFlCaTRIS3VaUFBfSUpFU3d0RkdLYmI5b1BMVWUyWmlMODNSM0s0RU1ndTY0U3J2Zw?oc=5",
+          "time": "12/27 13:51"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "성탄 연휴 끝낸 코스피, 올해 마지막 3거래일 5200선 지킬까",
+          "src": "전남일보|진일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsYnRlS2FVc3FsTTYxbDRvNENCZXZiVU1ra3NoNDl2LS1zblgtZkcwT05XQnh4RXJvemtfR3FhQVJKZFVmeDZrT3FSTzNmcHpNSEo3YUwtM3pEZTVka1k1X2Zrd1ZsekI0SHNjOWo5UQ?oc=5",
+          "time": "12/28 00:15"
+        },
         {
           "cat": "macro",
           "catn": "시황",
@@ -14,42 +30,26 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "“세계서 가장 뜨거웠던 증시”…FT·닛케이, 2026년 한국 증시 ‘롤러코스터’ 조명",
-          "src": "아시아투데이",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mejMtZFY5cjd5d2g5aWpEU0U2NTBiNXN1SFpqc1pUNFJUamJfY2tVdzI0RUd1eG5YeEJ0cmhtMlB3SmtrRVAxOWxzbWZMMWJwa0dMaUNfdE1CS19uNURkUTFDR29oM21peV9iMWpR?oc=5",
-          "time": "12/27 08:18"
+          "t": "'우리 아이도 주식 투자' 불장에 뛰어들더니…'깜짝 결과'",
+          "src": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtS1h1ZlFiUEdLeUFfVC1jQUV3MFNGcGVaZkk2NzVmeG5JWG0taHZ2SEtIUkxsMVdoX0xZdzd3cVB3SjNPUWIzWlktUWk0MTJyZEIzY3dJbkY4UQ?oc=5",
+          "time": "12/27 14:55"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "美 증시엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머니카페]",
+          "t": "“연봉 1억 직장인도 9100만원 날렸다”…외신이 조명한 한국 개미들의 ‘눈물’",
           "src": "서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16eURfUHM2bjgycHdhVTI0R1duUTQxZXhzSGY3Z096cG1ZQWp0NW5fd2pQWXJneWdidjJPQ3ViaHk4WjZBREFYNXVWTnpBZTJEUkHSAVNBVV95cUxPM01IWVJRNVkzVnVVZmJReWVDRF9PVVF4QzZaSTVBWVNtVTdacW93Mk5PVFYzYlJRTUJJR205Nks3MDdRcHJHSW82SVZSYko0ZnlEWQ?oc=5",
-          "time": "12/27 07:00"
-        },
-        {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "[마켓인사이트] 가시지 않는 美中 반도체 전운…코스피 향배는",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vaEhHTW1VbEp0a3poR2VHdWptMW43eTliVHpMaU9nam8wUW9welk2dzJzdnVKaFVUQ2lqVjdNZHN6VDdQNVdzbHVNZndIcDlGMVE?oc=5",
-          "time": "12/27 06:00"
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SZml3M2VGTHdJaGt6dzBrRXVQd21TdGV3ODhJQy1VX1dXSi16bFQwMHVQUF9EWm90dEFzUTVLOHFmMmNpOWxaQWhGa0ZCdFhxaUHSAVNBVV95cUxPR2VRM3lidXJwQU5sczZURnhJaVZMWWxyRWNmQ3hYM2pFUjA3U085XzR3UzBxSHc0cUZhWEIySkhOQ0w2d3BFSXRwS3lXOWFQbnQwMA?oc=5",
+          "time": "12/27 21:32"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "존 리 존리의부자학교 대표 “주식투자 유일한 목적은 노후준비… 직접투자보다 ETF에”",
+          "t": "존 리 \"주식투자 유일한 목적은 노후준비…직접투자보다 ETF에\"",
           "src": "주간조선",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00U0ZTVUZxYVVJU2VPZHVYU2FGb1dzTnBwTVNqbFpZSlVsMm1XU2lBdktVUFBBbGdSTm0wbUhzeGVxYWQ0TVQ3MGk4OUgzRlpPZVRPMEQ2SFczZjU5OEtVVE5BQXFLZ1RUcjlZ?oc=5",
           "time": "12/27 07:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdkdIQm1ZR2paTjBfcGE3bUhyZDRKWVdIclZIRWY3SW9VUUlRZzN0VjBnWGxSazQyY1lKS28xZkl0c05BalVBOFJZMWF0RHdnalFTaHRZRGZ4QQ?oc=5",
-          "time": "12/27 09:00"
         }
       ],
       "indices": [
@@ -78,50 +78,50 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control?",
-          "src": "www.stonex.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYVVwN3Vuck1UUW5fRF80d3YyOWNxdm9EQ3FTNy03aEtKNTJ2UTZwNWlSc1VROGdSM001SDViZ3JLRFh0VWtQN1NjdEEyWjR2R3NyemZ1NjFyelR5X21FZGxQOF85Z016eHhFMWxjVDZjX3ZyNm43QTQyc0tfV3NPbUxBMFpKTG1QUU9jSE84ajc4YVlpendpUjRNRlNwN0ZmdWpIQU1valN3bkREZGVzM0Zfc1lQU2ZtOTRSZjQ4em1ZV0x4N3hLMnBxZm1NQVVSZ2l5aFBiMmt5dw?oc=5",
-          "time": "12/26 14:56"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Is Wall Street too bullish for 2027?",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQM1VOTEx3bHhjTWdFWWtSWTRrX05iWnRwVlNVWDRpYk95djQ2ZmFZM1ViRFZpUzBiZkJRQ01EMThlNzJjV1dLeW1GLWRFR3dMTDVObEl4RllvZ3JiSXR0V0JpYzZybEVUSnNhQzRKNWtHTU1tTnpWZmc4cm5uS1k1UjVVcXBiRGZaNXRHdWRHYWppZzJCMVZ4bw?oc=5",
-          "time": "12/27 01:21"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.",
-          "src": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDRjbTZQZ2V3anJ2N1pTMnY1VUp2anBocjd5WTVQRDdUMHpVS2ZsQ184TmNtNU9TZXpYU1ZjWjdONnY5RjNUb1EwRUFFWlNEOFVyLWNyVm5sSkZEY3RtekxzZzdEQXpRVkIwZVRGUnd0b09SbGMzbzYwVHBJd2M0OUluWk5DanhDX3QtUTFBMFdTSVZSM29CRzlCdDNQQnA1eXRzQ2gyamJORGtFdWFxTWxXWGpTUkIyTGJEZE1B?oc=5",
-          "time": "12/27 02:20"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Analysts See 69% Upside for Coinbase Stock by 2027",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0hiQ3F2QWpMQ0tlVXVzcUNiSzY5YjZNXzJvaWpEazNqM1BteVZGRllZNnBWT3hXR2xpOHcwVkdfcDJVSmhlUWtndFp4MkhOU3czVy1kM0NQLXZaa1JrT1NJM3pmMld6X3A2NWtCRGV3ellmX0tVUDhIT2lVZ1BYMWpIOEY5ZDBzSVAyaWV5cHIydU5udzBiVQ?oc=5",
-          "time": "12/27 01:33"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.",
-          "src": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQb1RvcVYwbjVZcXhldFpKMUh0N0Njb2VGaWdQUUVMdnk3VTJTdXc1ZWd2dVUxV19kTW5rUEwxUkRNZjBLUTAxOUdiNjRTdmZFR3FfMUp5RVpwMzExazhsLThKWlJnT3NybzU5ZUZ3WTJaUm5UTUV4OWEySmJsdXUzQTVKTHdDUGZNbkw4QXFWV19pdHVpXzBJUm1UQ1ZzanZyMnBhM0doNkFueldJd3hvZlFHdGxjVWhxZUVfT3JBUnFpbGp3SUdMcDYzaUlGcWRoaWF6eTRrMjdDclFNQzRDZFNOOXhrOERXRGl2a28tN1JXb3JPMnRIQzZWYk9ScVNGM05xX3E3Q0dzMWxfdGhaZ3FnM2FDYnJ3bV9vNWdnYU9oWDdZZGk5dWxxekdBUQ?oc=5",
-          "time": "12/27 04:55"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell?",
+          "t": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market",
           "src": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUS1xSjU5MGQ5U3c5Q1kwZGtXM3dHczNqUm1hY2xGOU5tVVBTdHl2clg0TnBORkp2bHRTcHhIcXlfc2FLdHFfTkxlYW1DVnc4eDlmSFprMWxZSVdfbE1oOEdsbnhRX0Y5WFg4NlFDbmh2NWJidi1HMzdFbHZxVnRGOWE3MzhJMnlyODN3UnZud1ZVOTlCN1NSc01nd1Rjc3lv?oc=5",
-          "time": "12/26 19:12"
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMUNjaGhmNXlSUzc2NU85dUdCSDMxV3M2T2N1Z1NZTVV1dEdlbmgza1hPSkZNYmtPTlc1bEwwTUhvZXZjQmVibUJiVlhkeURoazlZN3M5QXZfN05LU0t6NUFKYl9WSzNqLW03bzlqeDVoWExBaHNvZUdnczAyRktBQ0d0bEVuNlI0M2FHNjlSZUliMVVVb0NxR3BTOWV4N2dxOVdCam94UHhUd24wMXE1Y2ZiUkZ4TDM5TFlqTUxyb2tzNUliWmZQZW9YRHRMVVdDU2Vwa0d4TjllQWFXNmg3VjdQZy16SWJYRmRB?oc=5",
+          "time": "12/28 00:53"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
+          "src": "Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
+          "time": "12/27 22:40"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street’s value stocks beat growth by widest margin in decades",
+          "src": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
+          "time": "12/27 14:01"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Stop Insulting Wall Street With A Pretense That It Craves ‘Easy Money’",
+          "src": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFUyYVV6QnBiOWlWMVJtQ3lqR3N2VjNjN1hIcGJPcGRJZ1h2M3FOZ05ocVdRRkpwMXh2Z1hMU2Q4M0VzSFVaX2Etel9obktObEhpY0M2T2ltMXNmVUU1TFpXYWxKbmZ4OU80WW5qa1F1bEFFSE5DNTNaXzRDLTFKanBCdkJCZjhQTmVYZS0wX1dLNjNYSno2SVFYSXNnd1o3aExiZVcwSGVZR3M5elR3dGxFY0dNSU5iR0NF?oc=5",
+          "time": "12/28 00:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+          "src": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXB3M1RCMlNoR0JGZ29CbF9kYzdnSlhUTFc1THFDclNONEcwbGNTc2NjSnVVWUMxVDVyUTczaTh2eFF0UmNTOEdzRDJfTGdMODA1YU03dF9TSGJ5MHZHVDZqd2RFT3dHTktvVlhZNWhFRWQxVjJEVjhzYTRSUXJaQVhldlhCRlRpQUhwZ2xOam5kOE10dEsxX29oTVZVNUdKSUJkY2w5ay03ZlNFRkJQWW0zSXdDX3pIVS01T3dR?oc=5",
+          "time": "12/27 23:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec",
+          "src": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnp4cXIwVml5dkJFa3JONi1kUTctcWwxVVZINlpGd3pvczBlaTg4VXVZX0t1TnUzTkNQR2hxcHRLUTNtMl9DYmhYc0Jjd2ZETVRsM0ltVmp0Y3hQSmlMbmRYdGhxZFN2Y0lBZ1FhTElfZ0h0QnBGWmRrdS03S2lUd1Rsd1RJbUROV0ttOGYxbXFKSzl5WERBSklNSlpNaXJnOHRMNDhIWk5kMXJmUDFpMkFVRlpKR2ZHdTJXeWYteGNaYnlGSV8xMlhsbWpsWk9LVXRIaWJ2RE9EYU9uTEl0NVFVOXpEbFk5WTVXRHVRQVR1OU02OHNsc01MWkxwdjdwUlBudlBBOEhjNDZ6WnE2ODRXaXYyQ1N6ZkhaSUF2ZXVMVWd5aHA5MEdrd212Yk9P0gG2AkFVX3lxTFBEVG8ySE1TREZyeENXZ3NuX0FWb05DYzR4Wmxrb1VoSUh6T3gzYU41M3BmNHQ3WEp2RmZFaTZDWWlZbW1zaHptMEtYbWVxbXJKRUtrRjVTNlhkZlRqQWVEX3pGTDFrNVZjU3dqeFZMMEJCM0pzVnVFOGp4RFNLZ2RFTEpxWDJnU2lYM3NfaU05d25qS2wyNXhvR0RIUmVJYlFQR0FwWVJUWEVwcWROX2wwb2EzLW1hdzdMdjBHeW5MSmxWWmRkd0JjSl9CWTE2Yy0yNmtkYXdGZGo2UmRIMEJmSk9JYUkySXo5TC1hUDBicktBSzVUZTQyUnMtSVBhNjdDaHYwS2dySW9UVVQ0bnU0NTVfNTJfV2NhNXlrT3ZDakJXWGQwV2RCenNXbVpKcEdSWmgxZWc?oc=5",
+          "time": "12/28 01:27"
         }
       ],
       "indices": [
