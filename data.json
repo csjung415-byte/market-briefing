@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-27T18:09:48Z",
+  "updated": "2026-12-28T01:57:39Z",
   "markets": {
     "kr": {
       "news": [
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "연봉 1억 직장인도 주식으로 9100만원 잃었다…외신이 조명한 한국 개미들의 눈물",
-          "src": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sMzg3ZXoxLWd0ZU5XNzYtbXdud3FQdFlCaTRIS3VaUFBfSUpFU3d0RkdLYmI5b1BMVWUyWmlMODNSM0s0RU1ndTY0U3J2Zw?oc=5",
-          "time": "12/27 13:51"
+          "cat": "flow",
+          "catn": "수급",
+          "t": "코스피, 외국인·기관 매도에 1%대 하락…5,200선 이탈",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LZWNhdllxTnd5RDFVV2F6dmMzOHM4UmgxblkwQ0E1eFJYN1RobzdFS29UUmhid3RCZlB5a0pyalRWa2V5b0dYejZVM2xGZDJWaDluWTZKcE1WTVluMExmcUt4VzFQcU5ScEp6dkEzZkTSAXRBVV95cUxNWUtBMFROcEtfSllqWm9udDN0c2tOcDdKaGU2ZGpTZkEtUlFTQXN2Zi1KX0I3RFBPUEJHcFkzRWNYTUM5RHFfNGN1ZTh6N2hOdk1aYWZTS3VXbjlycDNHbE94bjF5bFdWWlRtNFFrSjYxWnN4LQ?oc=5",
+          "time": "12/28 10:01"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "성탄 연휴 끝낸 코스피, 올해 마지막 3거래일 5200선 지킬까",
+          "t": "코스피, 장 초반 1%대 하락…5100선 등락 반복",
           "src": "전남일보|진일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsYnRlS2FVc3FsTTYxbDRvNENCZXZiVU1ra3NoNDl2LS1zblgtZkcwT05XQnh4RXJvemtfR3FhQVJKZFVmeDZrT3FSTzNmcHpNSEo3YUwtM3pEZTVka1k1X2Zrd1ZsekI0SHNjOWo5UQ?oc=5",
-          "time": "12/28 00:15"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tNzYwMFJmMGRFRGFkaFRCXzNLNFlkNk1VZFl5V25XamdNaHJvRGk2czBoWHQ0ekJNZVFHemFSdFJUdDd6UHhqOF9wTnNmR01jb3RsVWFOYXhHTEdZcTB5MHIySjNiWWJKMHpaM2FNWQ?oc=5",
+          "time": "12/28 09:49"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
+          "cat": "flow",
+          "catn": "수급",
+          "t": "대신증권 \"배당락은 일시적 조정…1월 증시는 외국인이 결정\"",
           "src": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VYy16TWFMMTdqczFMejVaN0plWVpZYkZsSzlVMGdGODVfRW5IRE1nNHUtTmpNVkFoVDdGbENtdFlpV1BzZEpTTWZEVk1odWJNTnlSZ1dWcEJZLW_SAWBBVV95cUxOUGtLSGJMLWVWYmRVZzNfMjZmS0poTkJCdnp0X2lRLS1RYS1qZlprcTlySzQ5MUdYb044emNPTGlsbWFCUExJREJILUtTNDdMaEtPYzhfa3VCdVQ5XzJWMEc?oc=5",
-          "time": "12/27 07:02"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tbmhZVkZTSU4wQXlGRmxzX21hcWhGSG0yZVlFVkFLeUhhUk1mcU92azJiUXJVeFB3ODc1US1zQzg3bEdmVTdDTlBTaUpVUjFtczRncDhqRzFpa3PSAWBBVV95cUxNd1c2OW01dkhac3NveEJZWmkySE9wcnZRTjd6RnV2SmN4Rms0RThia2pUUEluRElyOVQ0OTh3ZmZKSUQ1ajgybkVXcGxkQWxQQTBsaktibjVwUTVvb1RjZE0?oc=5",
+          "time": "12/28 08:37"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "[개장시황] 외국인·기관 '팔자'에 코스피 1.4%↓…코스닥도 약세",
+          "src": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qcFd3U3hvREhmSDJ3R3ZucGpTMHlaWC1DeDdsaEhKT3JkNjJUbm9JVmxneHJsZVZZNnpFQ295Y255Vy1Nb2ozVFh6cERJdk93c29PYWZTZEFCRUE1?oc=5",
+          "time": "12/28 09:34"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "기관, 과거 배당락 뒤엔 팔았다…코스피 폐장까지 이틀",
+          "src": "자본시장뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyRzVpSWlYODNBazRQXzNfZGJFRkY0LTN1TlZabE9QWk9jV0JsdE12RDhkVTUyWGNOeHhkTVRQaE04d0NvRVBfTWRSc0VPZmg3MXFrT3h1UkhLQTcxQnhvNF9ucW9BY0pv?oc=5",
+          "time": "12/28 09:00"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "'우리 아이도 주식 투자' 불장에 뛰어들더니…'깜짝 결과'",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtS1h1ZlFiUEdLeUFfVC1jQUV3MFNGcGVaZkk2NzVmeG5JWG0taHZ2SEtIUkxsMVdoX0xZdzd3cVB3SjNPUWIzWlktUWk0MTJyZEIzY3dJbkY4UQ?oc=5",
-          "time": "12/27 14:55"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "“연봉 1억 직장인도 9100만원 날렸다”…외신이 조명한 한국 개미들의 ‘눈물’",
-          "src": "서울경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SZml3M2VGTHdJaGt6dzBrRXVQd21TdGV3ODhJQy1VX1dXSi16bFQwMHVQUF9EWm90dEFzUTVLOHFmMmNpOWxaQWhGa0ZCdFhxaUHSAVNBVV95cUxPR2VRM3lidXJwQU5sczZURnhJaVZMWWxyRWNmQ3hYM2pFUjA3U085XzR3UzBxSHc0cUZhWEIySkhOQ0w2d3BFSXRwS3lXOWFQbnQwMA?oc=5",
-          "time": "12/27 21:32"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "존 리 \"주식투자 유일한 목적은 노후준비…직접투자보다 ETF에\"",
-          "src": "주간조선",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00U0ZTVUZxYVVJU2VPZHVYU2FGb1dzTnBwTVNqbFpZSlVsMm1XU2lBdktVUFBBbGdSTm0wbUhzeGVxYWQ0TVQ3MGk4OUgzRlpPZVRPMEQ2SFczZjU5OEtVVE5BQXFLZ1RUcjlZ?oc=5",
-          "time": "12/27 07:00"
+          "t": "“코스피 배당락에 60p 조정 예상…5,100대서 분할 매수”",
+          "src": "뉴스투데이",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uS2ZCUFVJSmpBdjM2NDk0V0h1M1g5SGRqcE45eGZwNTFYUDV6X19YOXhOWE5XOVM5VlhHOHVoOWtZWFFBMFJLdVBxTXVxNUFGb3dXNE1sS05mVkdsZkE?oc=5",
+          "time": "12/28 09:40"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5246.43,
-          "pct": 0.44
+          "value": 5164.15,
+          "pct": -1.57
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 737.23,
-          "pct": -0.45
+          "value": 737.7,
+          "pct": 0.06
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1332.78,
-          "pct": -0.26
+          "value": 1337.08,
+          "pct": 0.06
         }
       ]
     },
@@ -78,10 +78,34 @@
         {
           "cat": "macro",
           "catn": "시황",
+          "t": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control?",
+          "src": "Forex.com",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa0xWUWFuQnVVb0gtU3hDRW5WdldSSGQ2T1YwdE9IcW1fcUxVVEJLWGhIRzdMb3NxUUIxbUltdkVOUnR0YUhJTENIWGVLZmIwcW9Ib0dyM1dhVFB0Y1Y0SEJmRi10YnpZS21jNjE1U01NWGVacEpkMWZ6M2VnM3NEQmpLcHhvTmRsRlhyNWViNlJaMU9VYlRZS2x2eUpBR2hFX1ppZ2N2ZVAxT0NNZnBYc0NfZlA0WDVRR0E2Y19nTEQtNnU3ejdPTGk2X1poeFRSX3p3dmFmaTY?oc=5",
+          "time": "12/28 02:38"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
           "t": "If the Stock Market Crashes, History Says How Much Worse It Usually Gets After Wall Street Calls It a Bear Market",
           "src": "The Motley Fool",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMUNjaGhmNXlSUzc2NU85dUdCSDMxV3M2T2N1Z1NZTVV1dEdlbmgza1hPSkZNYmtPTlc1bEwwTUhvZXZjQmVibUJiVlhkeURoazlZN3M5QXZfN05LU0t6NUFKYl9WSzNqLW03bzlqeDVoWExBaHNvZUdnczAyRktBQ0d0bEVuNlI0M2FHNjlSZUliMVVVb0NxR3BTOWV4N2dxOVdCam94UHhUd24wMXE1Y2ZiUkZ4TDM5TFlqTUxyb2tzNUliWmZQZW9YRHRMVVdDU2Vwa0d4TjllQWFXNmg3VjdQZy16SWJYRmRB?oc=5",
           "time": "12/28 00:53"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Stocks Rise After U.S., China Extend Trade Truce",
+          "src": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+          "time": "12/28 03:20"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street’s value stocks beat growth by widest margin in decades",
+          "src": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
+          "time": "12/27 14:26"
         },
         {
           "cat": "earn",
@@ -94,34 +118,10 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "Wall Street’s value stocks beat growth by widest margin in decades",
-          "src": "Financial Times",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
-          "time": "12/27 14:01"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Stop Insulting Wall Street With A Pretense That It Craves ‘Easy Money’",
-          "src": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaFUyYVV6QnBiOWlWMVJtQ3lqR3N2VjNjN1hIcGJPcGRJZ1h2M3FOZ05ocVdRRkpwMXh2Z1hMU2Q4M0VzSFVaX2Etel9obktObEhpY0M2T2ltMXNmVUU1TFpXYWxKbmZ4OU80WW5qa1F1bEFFSE5DNTNaXzRDLTFKanBCdkJCZjhQTmVYZS0wX1dLNjNYSno2SVFYSXNnd1o3aExiZVcwSGVZR3M5elR3dGxFY0dNSU5iR0NF?oc=5",
-          "time": "12/28 00:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-          "src": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXB3M1RCMlNoR0JGZ29CbF9kYzdnSlhUTFc1THFDclNONEcwbGNTc2NjSnVVWUMxVDVyUTczaTh2eFF0UmNTOEdzRDJfTGdMODA1YU03dF9TSGJ5MHZHVDZqd2RFT3dHTktvVlhZNWhFRWQxVjJEVjhzYTRSUXJaQVhldlhCRlRpQUhwZ2xOam5kOE10dEsxX29oTVZVNUdKSUJkY2w5ay03ZlNFRkJQWW0zSXdDX3pIVS01T3dR?oc=5",
-          "time": "12/27 23:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "U.S. Stock Market: S&P 500, Nasdaq, Dow Jones set to be driven by key factors on last Monday of 2026, chec",
-          "src": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQnp4cXIwVml5dkJFa3JONi1kUTctcWwxVVZINlpGd3pvczBlaTg4VXVZX0t1TnUzTkNQR2hxcHRLUTNtMl9DYmhYc0Jjd2ZETVRsM0ltVmp0Y3hQSmlMbmRYdGhxZFN2Y0lBZ1FhTElfZ0h0QnBGWmRrdS03S2lUd1Rsd1RJbUROV0ttOGYxbXFKSzl5WERBSklNSlpNaXJnOHRMNDhIWk5kMXJmUDFpMkFVRlpKR2ZHdTJXeWYteGNaYnlGSV8xMlhsbWpsWk9LVXRIaWJ2RE9EYU9uTEl0NVFVOXpEbFk5WTVXRHVRQVR1OU02OHNsc01MWkxwdjdwUlBudlBBOEhjNDZ6WnE2ODRXaXYyQ1N6ZkhaSUF2ZXVMVWd5aHA5MEdrd212Yk9P0gG2AkFVX3lxTFBEVG8ySE1TREZyeENXZ3NuX0FWb05DYzR4Wmxrb1VoSUh6T3gzYU41M3BmNHQ3WEp2RmZFaTZDWWlZbW1zaHptMEtYbWVxbXJKRUtrRjVTNlhkZlRqQWVEX3pGTDFrNVZjU3dqeFZMMEJCM0pzVnVFOGp4RFNLZ2RFTEpxWDJnU2lYM3NfaU05d25qS2wyNXhvR0RIUmVJYlFQR0FwWVJUWEVwcWROX2wwb2EzLW1hdzdMdjBHeW5MSmxWWmRkd0JjSl9CWTE2Yy0yNmtkYXdGZGo2UmRIMEJmSk9JYUkySXo5TC1hUDBicktBSzVUZTQyUnMtSVBhNjdDaHYwS2dySW9UVVQ0bnU0NTVfNTJfV2NhNXlrT3ZDakJXWGQwV2RCenNXbVpKcEdSWmgxZWc?oc=5",
-          "time": "12/28 01:27"
+          "t": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
+          "src": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHJIUjN3M0FRLVUtOHVuQWkzbkxfWGpBZjhuc05SdlptdnZNdlVkTXpNUS02TTRDcE9RNGNEamw5SF9MSWc3RnFjblE1VzJTMFg0Zy1IRWJCY01GZ2xtRWVpRkVVYkVsNmV3RllLYzBiaDdGekhuZVc0UjFObjM4MDZVZVExUQ?oc=5",
+          "time": "12/27 19:45"
         }
       ],
       "indices": [
