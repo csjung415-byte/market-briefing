@@ -1,75 +1,75 @@
 {
-  "updated": "2026-12-28T22:49:34Z",
+  "updated": "2026-12-29T04:08:36Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "코스피에 삼전닉스 빼면 뭐가 남죠?…“대만의 호국신산은 여럿입니다”",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GcWxNRTRfei1xTkpzOGFIYVpHYXA3WnVWai1UY2YyYm93cFdnd3hYWER4b0dYTEJGU0FLQ0pjbUlDcTBaU2NUU0M5OFRtQmp2VFE?oc=5",
-          "time": "12/29 06:11"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[성공예감] 297% 오르고 48% 밀린 코스피…예외적 변동성, 계속될까? - 김학균 전무 (신영증권 리서치센터장)",
-          "src": "KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QdHk5dTJreWhFcURMenUtQmJkSTJPUzNTWlMxc3lqVXFXOC01SEJoeWJicFpoa1NJLTNmbXg2SlpDbzM2S3I5cTdSVl8xaWpUSmhnSzB5dDZKZlk?oc=5",
-          "time": "12/28 16:14"
+          "t": "‘롤러코스터 증시’에 개미 올해 29조 손실...코스피 7764 돼야 본전",
+          "src": "ESG경제",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBObzRraVE4eVByWGt4akh6ZW41X2o2d1EtVlZQZ2hrR0JuUmFWVkNDbjF3NUVDcVZHS0pwWDBFOW5VMk56YnZkay1aMGxnbUpNaHdjbzUwdUt0YmFrTU1UR2N6cEh5M1Q1dy1kTQ?oc=5",
+          "time": "12/29 10:30"
         },
         {
           "cat": "sector",
           "catn": "업종",
-          "t": "[주식] 코스피 2%대 하락 속 큐리옥스·바이오니아 18% 급등",
-          "src": "히트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ITFBJV0Zjd2NxRlV3VnNGR1lGQjMzaHpoRG5fc2Z0YTFJSEpIVktpV0JsbmIyTTdGVXdxdVZEeWJPUENYMFJBa2JDaktPU1QtSy1WMUNRSkd5LVU4Nl9GUzhHS0ZEbFBtN180?oc=5",
-          "time": "12/28 15:52"
+          "t": "코스피, 개인 매수세에 1%대 상승…반도체·방산주 강세",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQb2M5ZjJZX2ZSSHRtZ0h4bm02LVR2dUtrQXVOWFBvSjlVSTI1dXVsSXNqcVJESkZZM0xwa3dBOC1IQkxYRnR6anZoa2ZVY3dxS1VvN3d1bUFqQ2tFTTRPT1ZsWVlrSDRpalhtXzJEQUzSAXRBVV95cUxNX1JYejUtaFROcmZGYV8xdjVfNEdjZFR2M3ZUQlhZSWpYWjIzb1NncXVEN204d0ZLTktfYkxBLVRMWkJnVERUN2tSeGJ0S0FWV3QwM0hBV2JtekZNX01YTGR5WVpuTm50UlNnd2JWQWFlY2Q5Sw?oc=5",
+          "time": "12/29 11:55"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "올해 증시 폐장 D-1…코스피 시총 10위권 얼마나 바꼈나",
-          "src": "뉴시스",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YeS12X3dMUktsa0p1RW8zNnFQclJsQkxSV0dCN0dNY2ZPLXpUZkpDS09sa1V0SVZSUFlNSnlpY0JfdE44TF9oZWVLRmVZSEdMSHo2OWpMczVBbTRObmtiMzViYmxPWjBON1pNN2V2N3BTNTRsZE9Eb9IBeEFVX3lxTE5YeS12X3dMUktsa0p1RW8zNnFQclJsQkxSV0dCN0dNY2ZPLXpUZkpDS09sa1V0SVZSUFlNSnlpY0JfdE44TF9oZWVLRmVZSEdMSHo2OWpMczVBbTRObmtiMzViYmxPWjBON1pNN2V2N3BTNTRsZE9Ebw?oc=5",
-          "time": "12/29 06:00"
+          "t": "코스피 7,000 찍어도 “개미 본전 못찾아”…올해만 28.7조 날려",
+          "src": "경기일보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xNDNBT3VSY2YwSE12ajZLY0d3RUZLNWpXMzlYUUpvLTd2X3Z6c3JQV1l3VThreng2TVdWRldSYjk0aVBPczBUYW1ETEx6LW9XUFIwREF3Yy1kb1k?oc=5",
+          "time": "12/29 10:15"
         },
         {
-          "cat": "sector",
-          "catn": "업종",
-          "t": "[마감시황] 코스피, 삼성전자·SK하이닉스 약세에 2% 하락…코스닥 강보합",
-          "src": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFS1N4bENFak94eFBDR1J6S3pCSk5xSm43ai1kTUlfNXhoem5GaW9VTFR6M0xfbVRucy1RRUN0dlpXUDY4U0w3QmZGeUpkTkdJRHRLZ2pDTHlqNTd6?oc=5",
-          "time": "12/28 15:59"
+          "cat": "flow",
+          "catn": "수급",
+          "t": "개인 본전은 코스피 7764…순매수 92% 고점 전후 집중",
+          "src": "자본시장뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fbzlwaTdWMkNpSFl0emdxY1htX3BjZ2JkZDRrYWl1bjFVUnk5RUhrTHp0UWRJaXNwbTh0YUZ6Y21kY01NREdRa2R3LUwxTTBvOWMwUTVxLTBzYzJVeklrSEtkWkJXc1F5?oc=5",
+          "time": "12/29 09:45"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "\"다 청산당하고 증권사 앱도 안 열었다\"…퇴직금 2억 날리고 퇴근후 배달 뛰는 40대 [2026 코스피 연대기①]",
-          "src": "부산파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JVXVFS3A1b3Z4SlZEaV95alhhMVBuby1neG9rejlVekx4eXdvcFdrRm9IZkdfeWlXSnVON1llUkRXQk9tM0RUakg3eUJoRk5OQm1od0lRdm5rMnRO?oc=5",
-          "time": "12/29 05:00"
+          "t": "고점 매수 물린 개인…코스피 7764 넘어야 ‘원금 회복’",
+          "src": "파이낸셜포스트",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Edm5jM3JTTkkyX2lqYWJ3MlZXV2dmUWpCUnBHLUhNcWNyX0QwT1VNRFpJTnU5dmZ3TTE0N292Q3F4WGlMRVpEX0tiNmxCQXI1MDBLSTFOejVhaXJMa1Q1M1VQVmNETHZ1aVVYVkxsQmpmUURY?oc=5",
+          "time": "12/29 11:44"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "정부 ‘코스피 부양’ 역설… 올해 외국인 48조 쓸어갈때 개미는 울었다",
+          "src": "문화일보",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hWGttdWxsd0dDNG0tSWJrcGYzZ29ZeHRaQmh6eEhjNTFjVzVqVXRjX1g1Uk1feWdRZmdWRGxPVHdWSlhEVTN6Z1NGT1J0MUdN?oc=5",
+          "time": "12/29 11:46"
         }
       ],
       "indices": [
         {
           "name": "코스피",
           "code": "KOSPI",
-          "value": 5246.43,
-          "pct": 0.44
+          "value": 5218.85,
+          "pct": 1.55
         },
         {
           "name": "코스닥",
           "code": "KOSDAQ",
-          "value": 737.23,
-          "pct": -0.45
+          "value": 753.79,
+          "pct": 2.18
         },
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1338.41,
-          "pct": 0.16
+          "value": 1333.62,
+          "pct": 0.03
         }
       ]
     },
@@ -81,7 +81,7 @@
           "t": "Wall Street ends lower as Cuba attack dampens risk appetite",
           "src": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-          "time": "12/29 06:26"
+          "time": "12/29 10:46"
         },
         {
           "cat": "macro",
@@ -90,6 +90,14 @@
           "src": "The Journal Record",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZjdpak5oNEgtVml3N25CRmljMEY0VjRMcGJOYXBzei0zYWdweV9JclIzSmlscU55Q2xiZXdtQS0ySWJDX3R6ZFd0VWZpUl95YWcybjRTWlVLd1VZa2NUUU8tb0E5VmJpcm1DOG4tS3Zick5BLTZ0b0FVM1VRZk5QODJLWVZJdE1MZHRUZWxUc19wTTNJ?oc=5",
           "time": "12/29 03:29"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Asia’s stock markets climb, shrugging off US strikes on Cuba",
+          "src": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNengzckVvWGV2TWtIYUI5NUJkVm51dy1MVU1Ec2FGd2htMEVHbXZ3YVBtcEcxZlVtUk93MFAwWmJreXlta1k0b2NSckIwbEd4TWQ1XzBWdkdDd2lvUVl5bXRBdllLRnB0Zjk0cVNObExYeWZDeGk5bWNKaGNoc1FuNldBd2h3S1pZRkRELVV3enRka0J6WUN0RDhhSmM3MGRJdVkyZ2NR0gGrAUFVX3lxTE00Y1lrUUNPQTZEdzd0TWpwQWlDb201SW5uZ2tMY21yZF85VGtKUFlfa01xY3p5amhVT0ZseFFlVF9VSFNFMmtqcTFkZmFta0wzMkRtdTdqdExoOHUwMDE5YjUtSUJidU5OOWZPcmVSQTNmR3IxTlM4QWREa3I0azVBTjdZN0xCWmdVM2J6b0F0VkU3SWNpZEQ3Z2lDTV9vQVR2SklZalNvSUVZcw?oc=5",
+          "time": "12/29 11:38"
         },
         {
           "cat": "macro",
@@ -110,18 +118,10 @@
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "These Are The 10 S&P 500 Stocks That Analysts Like Most For 2027",
-          "src": "Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBQOWhUazBGRWhjTl9PdGZndWlDczZxeWtBZWlTTnB2TEtXWjdhVHN5LUNJb2FtRVVwdXBqUnlkczlmbjBrT0VWdnVyTjBjRTNCTG5HNGhndzZKSkowUFVnWG9POHJXaXk2cHhVQnd5WmhLbTVP?oc=5",
-          "time": "12/29 06:04"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "World’s Top-Performing Stock Markets In 2026 — Did Wall Street Keep Up?",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbEh0SkZjMjYyMkxsM011QzY4cTdjcWdnUHFOTmg1UHhUMHZtR0dJOUJyRzNaT2pOU0Z0aDdWeXM3THhVN3ZUVDBZc0F6ZkRrVHl3RnVJQzZGSlFKVERzcWdQR0lyR1NPcV9sUlVwdWNnWmFJdnhxTW15V2VBNkdfNnNXdThtM0VOSnNWeDMwcmtTdllCM2lqNGVXbmwwUDZOM2o3Q1M0YzVBdw?oc=5",
-          "time": "12/28 16:11"
+          "t": "US stock bull market under pressure as 2027 kicks off",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+          "time": "12/29 07:43"
         }
       ],
       "indices": [
