@@ -1,15 +1,39 @@
 {
-  "updated": "2026-12-30T19:47:14Z",
+  "updated": "2026-12-31T02:15:27Z",
   "markets": {
     "kr": {
       "news": [
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "롤러코스터 증시, 누가 웃고 누가 울었나…엇갈린 투자 성적표",
-          "src": "KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wZU5FTWFBVmpXSkd5VEd3VzV4QzQwN3h0UFdzVHNUOFZFaHdVd29ROXltZjlaV3BDVlJwclpUUURmYnM5SHBobXU1VEZhN2pYc0dObktWZmNZQXJqZW1vM2lrX0dvUQ?oc=5",
-          "time": "12/30 21:24"
+          "t": "\"내 주식만 떨어진 게 아니었다\"…코스피 23% 오를 때 10개 중 7개 하락",
+          "src": "산학뉴스",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UbHpXV3dKTEFUVDk1NjBITzU4djl1T3JLcmNDRkZFT1RWYV9MR1U5TFRqTU1ldFk4Vkw1VFRva21Zc05IWVl6Vnl5M2tWdUVhNmlZVFRYWUJmSGZyYXZFWUJMU1R4Wm1SU1BF?oc=5",
+          "time": "12/31 11:06"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "\"코스피는 23% 올랐다는데 내 주식은\"…10종목 중 7개 떨어졌다 [2026 코스피 연대기③]",
+          "src": "파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oWG1pVGhWc0xrTUJKLVdjT2tvc2l4V2VKWTFnVG8teVY0NmtyeURGMDZHdXNTWmRpY2dncHV1czVfMDVEbV9JTVdFTTlzeG0yRWtqYWV0QjVOUQ?oc=5",
+          "time": "12/31 06:40"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "[2026 증시 결산] 코스피 23% 올랐다는데 개미들은 왜 울었나…9000선의 환희와 5000선의 공포",
+          "src": "데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pNVlmNzJDM1N3ZDhuX2R3ODZXcC0xUGdNcDdKRzlvT0ZxME1mRktkSzFiTVF5SGp1V19UY2VscHJwQnhyRnFsVFBfSWdUdkNUU3ZkNEpGN0l0LVhWM1h6SVFnUVNHYzFsZXV4ZmdR?oc=5",
+          "time": "12/31 09:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "대신證 \"코스피 역사적 저평가…새해 초반 분위기 반전될 것\"",
+          "src": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CNC1aN3NSQUd5TkRmb2hPNnpNRmxRNV9RLUd6QzRVQ2ctSUYySGEzb3BFbllGMDhJbVdnNE1UNXBrLThna3RZcGZjRng2UjNoZ0dNTHd5a3lNREw0SDZfTnFKWnNjNU15eVdIZkdIZTI?oc=5",
+          "time": "12/31 08:33"
         },
         {
           "cat": "macro",
@@ -21,35 +45,11 @@
         },
         {
           "cat": "macro",
-          "catn": "시황",
-          "t": "'9천' 찍었던 코스피 5177.8로 마감...연간 상승률 22.9%",
-          "src": "YTN",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YRlBON2dQTVFTSzZSUHFlZ29DNkU4SEo5UXo1aUtKTjFXNjhCOEZzQy1RRGpac2p2eER1MEpnMlF4YnR1SktReWRMcDl4VG9MeGR2Z0h2NkJuSl9TbWVZb0p0aW5sajMxZTF0aFNmRHJQemkzQVE?oc=5",
-          "time": "12/30 22:20"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "'삼천닥' 외치며 기관 불렀는데…코스피로 더 쏠린 큰손들",
-          "src": "인베스트조선",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa1MzWE1jUjV4dFFVTUExQUNLc093djU4b0s5dGk1OTgzNFQ1SFVsNG9kUm5JbUxnTWU0bjlJejU4SW1Ec2JzTjJxSlFFN2I2V2xyYnZkZ2x5TENPck1aZHVWeFJjTEZfZUF2RlVTWC1LbmVYTzFhdDE2ZEU2Z2liTTFNRQ?oc=5",
-          "time": "12/30 15:41"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "“주식계좌만 봐도 웃음났는데” 9천피 누린 개미들…결국 피눈물 엔딩",
-          "src": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XU2V6WXFLcGljMkN0ZXRhQjdNRy1RdGRlYXNVdnRoZmZab0dWZkxEREpPMDZYakd6cXpwYWJCS0x4QTFMZ2taOW1CenNkWFFfQmc?oc=5",
-          "time": "12/30 20:02"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[증시-마감] 코스피, '개인 1조 매수'에도 하락…5,177.80에 2026년 마감",
-          "src": "연합인포맥스",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43TmNTa2VKN05Bd3pOSW1RRUhkRENSX25FREZoXzFlX3F2SjRwY2k3M0F0QnlfeHdiSkhjdnNsM2xxamVoa3dHZFJHWlhUTWI0dUYzZ05Zd3g5WVVTN2FibWhLWXdlc2M2WVlJenBVVWk?oc=5",
-          "time": "12/30 15:40"
+          "catn": "금리",
+          "t": "2027년 코스피 ‘4300~9천피’…반도체·금리 변수에 엇갈린 전망",
+          "src": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PQzFIdUNsVTJuWUN4Z2FGUE1DaGZDNHk4ZElWT3g4b1JxemVueV9uTzNhcFZxb1dmOWpveXg4Ml92QlJzSmVZZTVoeGhxaTdCa29aejJ0MGJIZ3l0TVRjMWVMeTNKZ1ljd21TbFNsWW3SAXRBVV95cUxOeTJWOFUtR3QyZXNOc25mbFFlSmVvSlpDdlVpU1NMM0Y4RGN4TUJxUmM5cC1QUFhSVkdKU3hUTExyeF80ZGZTeFZVTVREZGswMXlSbzAzRUpOT3AxZFB2OXByaXlTZ0xtS0liR1p4TDRqY2NaVA?oc=5",
+          "time": "12/31 09:41"
         }
       ],
       "indices": [
@@ -68,8 +68,8 @@
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1335.7,
-          "pct": -0.11
+          "value": 1331.35,
+          "pct": 0.06
         }
       ]
     },
@@ -77,71 +77,71 @@
       "news": [
         {
           "cat": "macro",
-          "catn": "연준",
-          "t": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-          "time": "12/31 01:13"
-        },
-        {
-          "cat": "macro",
           "catn": "시황",
-          "t": "Bulgaria's stock market beat Wall Street: How did the rest of Europe fare in 2026?",
-          "src": "Yahoo Finance Australia",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdi1sX0RwS2gwaUYtNTU3S2RCRWxBSXdzc1RNUTJiTXlqOWtFOE5RSVFWVG9RTHEzLVl5RnhNQ3E1OG9rMFF0RWpaZmhlR2NIZU5GWWZmUy1xc01LWEhDdktia1dDbWF2UUpQMkw4V2ZEVlVWTnJEZzJLSnZRZWcyYWVPNFVYVWgwVnc?oc=5",
-          "time": "12/31 01:55"
+          "t": "What is the \"Santa Claus rally\"?",
+          "src": "Marketplace.org",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejdDSVFJejd2dERmbDhfVER6OFJPTDRuTkZMeXJFMWlFdmpTWTBWdks1ZEM5LW1PNi05UmtMTlhXUHNBRDZndnEyTTAyeUd0SmJjZEY0U1BwN3Flc3cxUmFVR2xrNjJZV3VOVkJLX1J6Rzlwd3M0WlkzXzRKQWU5NnJ0b0QwalNSNlFwRTFCQ0U?oc=5",
+          "time": "12/31 08:28"
         },
         {
           "cat": "earn",
           "catn": "빅테크",
-          "t": "US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026",
+          "t": "Stocks drop as AI uncertainty mounts",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+          "time": "12/31 09:03"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "U.S. stock futures steady after Wall Street’s third straight decline",
+          "src": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMHdZSk9maUhETC1rSjh2cC14dUk4RHgxckltUFlVV05OMEs4dUMwTTFFSEl4bTdSSXhLMzhlTS1WT1VYYXcxODJvX2lPb29QVkpLOExoNkZvZGxLU3Y0dVBsRjU2SG10SU1jTmJOUlhXZWJaTl9jVUdKbHIzQUxWMjREdVdLaV9qby1rRi1XTVRpZldWNE5n?oc=5",
+          "time": "12/31 10:11"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+          "src": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODZSNG42amVNQUpZcTdmN0FRNHF1RmQ0YkN5QWNPcDBJUXRSbnRjcnR5b1oyTzE4TjZjSzVOS2ZhYndCNzJVaVBxVkRYb2Z3Tm1XY090TlJxSzRfTmZ5cW8wWUEtYjBOMERvNTV4dThJMldtZldHNDUyd0ZFNDJyd1NvSnBZT2lFam9qUTVR?oc=5",
+          "time": "12/31 06:14"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall",
+          "src": "Toledo Blade",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWpUdWJnc1pUellLOHM2VkxXU0lsLTR4R0h4cURoa2l0RktHbnZwNG9rZ3VBMUlIQ3VZNWZjdlNjRjlELVp4b0NucklIdkhCaTZxTl9JUndiU1VMR2tHVTd4WnZydWM4c0FJdVB5N1ZqMmVGVnNmNjExTkl6Q3laZ3ozV3lrQnNLWTA1cHRKUVhGSkNUcmJxQzdkZXdmWElXS2dYUmI1NndpY1RNUWhIbnBEdTVNcndJdEZERWJtTDl4Vzh4VmJIU25raXRIR1Z0Vk1KY0R1MA?oc=5",
+          "time": "12/31 08:28"
+        },
+        {
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day",
           "src": "Idaho State Journal",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNLThqbGl6cHBwVmtobHQ2bm1UQzdDWDRiT3hvODBqRnZpSzdHSWwtMWExR1JYVlJmcFotbjJtZTdCZGhBcmxtR2hPVENxM1h4aGRuVkRIV2kzQTJqUFl2b1ZvZHl2cU04VmVXaVh6QzUzMUt3ZW9rSWh6MFI4S1hMOUJVWTRRd0NjbHNHMnhKc2NfTlBzZU9tVUFqbTlDMlFmbk95WkprVjRoSng3S0tySVhISi1YSzBjelpHYVFWRWRZcnRyT2lWQXJLd2hpTVlaTTJqVjRQdXNQYmFpcXpDalBVQnFEZFJzZGhIazFSbEt3QUwtLXB0SVl3?oc=5",
-          "time": "12/31 02:22"
-        },
-        {
-          "cat": "macro",
-          "catn": "연준",
-          "t": "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades",
-          "src": "Eurasia Business News",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0tOTklWNHpiTWtmN0NMYlZsMlVSTlZaOTl2M0ZLWEVfT3ZReWpLdDZyN0NIZHFRczdOQXVQWXJXTTBEQ0lCRWlVZElMbThpUm1KVjlTampXX1RhV0VrZm8yNFU2VERyOVp3TDBXS284TmNWS1owMnRaUFhrVnBMMnNxZ3pkbE9YMExnYXNIUkF1bnFtdWRGMl9lWVRNSnVValM1YnN0cDdYZXBjQmNsZDB3TWh2azA5dF9QbncwdlV5dXRFaXNtX1Q3VDc5RkFuZ2lJYi1R?oc=5",
-          "time": "12/31 01:05"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPck1UTE5sQVdseWRGVVJPNUxwSXprdGIwb2tlMlNTVl9kMmtmbFJqYk5rS2owMXQxZjBObURpYjNIZDZBcTl4cWJ5UmdyeVVaLW95dGk4QU80S2YzUlBMT2RZWFVpOFppektublIxZk0zSHVwVFlMYkxBM01pYnVPdUQ5YllGYVcxRFVlRkdSdDI5cExVZC1zQTBCbXRySTgwbDN4Y29EdmhVdw?oc=5",
-          "time": "12/30 23:50"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "The Best WSB Surveys Of The Year",
-          "src": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TSzRGTVdmaE1ES1lKZ1FDM1U4WFYzdGdIODl2RjdlNG45S1FNTUFpSFVKWVRDMTg1ZzJkSS14NDh6NmFPSHJ1NTBmZGc0ZVFfTHlkN3lFSlVqcnZBLXY1UnNlX3JvZ0VJNkh4SHZjMjNGOEVIeE15d2pJdGJkQQ?oc=5",
-          "time": "12/30 22:51"
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUmVGYzlNWWtqa3BuUXl5NlNBdjJpaUtUcE1CbE9ram5KUURQMVpnTWsyd3FBajllc3Jhd2xzazZ3NnNJZklDVjltekxmWVBOdlIzWkN6UGt0ZFBwZG92Vk10enNaUmg5ZVo2cDg5dmdkNjd2Unk3QnhleHQ1a0VwazNiRmRZd1ZrQVJBVGJfRENzYVBpRDFES2dFVGRvN1pRd1k2bVJnOE5NTXBsd2oydWxzMnVUSlY3bVVrT2hubE00RWNtbFRGWXJkcEh0OEtlcGp4QUZSQ2FBUTBBMzhqUDFwNFVrRXBCYUFSdUFlRQ?oc=5",
+          "time": "12/31 06:19"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7310.75,
-          "pct": -1.12
+          "value": 7331.44,
+          "pct": -0.84
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24612.38,
-          "pct": -1.3
+          "value": 24729.82,
+          "pct": -0.83
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 49907.06,
-          "pct": -1.09
+          "value": 49962.51,
+          "pct": -0.98
         }
       ]
     }
