@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-31T20:02:22Z",
+  "updated": "2027-01-01T02:30:17Z",
   "markets": {
     "kr": {
       "news": [
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "올해 증시도 외국인 손에…연말 매도세 주춤, '사자' 전환 언제쯤?",
+          "src": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0VTh5QzhNOFNOVlBOMl9IOVlGZnFqbzNwUEU1d0Y4cFBnd2hUeE5Zei1rd2FFajJobDVqMDRJdFdGWGxGeG8tV0ptallsdkxsUHBFMUQ5WXlOXzTSAWBBVV95cUxPcVQzWDdya25XeWFkbk5uS2tDcnBkM3pkWDNUd2c0LXpvTWJqMUd2UmFkcjNWeVdyWk1kVnJQc00xV3kwTC1qSHVuOHBjTE95LW9DYVkxUWR1XzVjeWZrMnU?oc=5",
+          "time": "01/01 06:00"
+        },
+        {
+          "cat": "flow",
+          "catn": "수급",
+          "t": "외국인 ‘팔자’ 잦아든 코스피…올해는 돌아올까",
+          "src": "부산일보",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqYzRUM2xfenVLa0FtS202SURiR1BJcnZoWGNmWGFuS0lCS01uZnBtZDVyMkhJQV94cUVkSFV2MGdnck1jWkxJekF3SEpXMVgtYzlYT3dkR0RqS1ZTSHJRUmFhbC01T19sTzVmT0lqTFR3UUtu?oc=5",
+          "time": "01/01 09:36"
+        },
+        {
+          "cat": "sector",
+          "catn": "업종",
+          "t": "주식시장 다시 뛸까…반도체 벌고 주주환원 끌고 [2027 전망]",
+          "src": "시사오늘",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrU0lBQzJXMGFHYVMxblVUc0ViVzExWmxiR3dsRW5QV3h2TWdNa2Y5cUYwOVhUZjBoNlJybUdTb3VkUzJtM3ZYaFdSOVFkVUtuSUpkTWFYRnQwQ0VfdWFfR0swVXkyS0hEN19n?oc=5",
+          "time": "01/01 09:00"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "“12월 코스피 내리면 1월 코스닥 평균 7.9% 상승”…새해에도 통할까 [증시레이더]",
+          "src": "디지털데일리",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NTDVNX2M2Qm9DdEhoRWJLVWQ0RWdiMFh4MmJnSHpMSnJvRXk2d2NKQy02Q3dqVW9NRWJYUkE4NGhMbnUzRFBzN2NlaE52cV81bVY5d09tRjhJXzhsbnp4NU9R?oc=5",
+          "time": "01/01 09:00"
+        },
         {
           "cat": "macro",
           "catn": "시황",
           "t": "한동훈 ‘주식에 국민 피눈물’ 기우?…‘국민연금 축소’에도 반전 전망",
           "src": "JTBC",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51cXBpSkYwWnBoQ2ZydWk0QVZLdkNCWUUtdU9aMTE1Nks2MlZJQndORjIwZjFydUFZLXhUSWk3WE5lb2RvMnZZbFlybW5yZHpyeXc?oc=5",
-          "time": "01/01 00:45"
+          "time": "01/01 10:19"
         },
         {
           "cat": "macro",
           "catn": "시황",
-          "t": "올해 최고의 주식은···코스피는 ‘가온전선’·코스닥은 ‘대한광통신’",
-          "src": "시사저널e",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FQzdULVpQS1hVZWhkSW93UEtsZ0ZaOGdZZFZpSG9LdDZnRk5CTTdBVVZOMTM0MzdFcHFuV1l2cDlrc014MWpjd0ctSkR3VHUyMk04S2FtU3hqa0Y1LWxSb3J3ZV9pTzRFSUZaUzNER3pXZ9IBdkFVX3lxTE4wSUk2Z2t0MUdhb1JaalN5d3lBNUtPN005eEFXOENLZlVORzcyQ0hLSnZfQVFrWUYxTTg1UUFWN1o2NFVQNkptbTc4SGNvTGgtVXdPWDBZLUFIVEg5RzQwX2UwMHJvTFRZNlJjU0FsYlJVTFEyVFE?oc=5",
-          "time": "12/31 10:16"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "美 뉴욕증시 약세 여파…코스피·코스닥 장초반 약세",
-          "src": "머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDdkw0ZS1LaDJYVFlCdXUyOHcxTVN0dEkxSEhIcmlsOERFTE9obDVQUG54ZmlNR3FqUGFUQ3hQTE5vTXVHdFlfMVJWZlEtOEtaMHJvUUo0b3lUdmdXV1lpY1lKNGw3NkJE0gFuQVVfeXFMTS1tYzN4TTN3WENpLUkwb0s1Skt2SmNNeHlVVkk0aXRqRTR2aVV0QngwdjJiU0U5aTFhMWtBckZyRjhYUU1JeUd4N0VxZmJ5X0N4bThTY29Tb1JjT3dTMi1mVWlKd3ltWG5iU090anc?oc=5",
-          "time": "12/31 23:26"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "'삼전닉스 가즈아' 외치더니…코스피, 사상 최초 거래대금 '1경' 돌파",
-          "src": "한국경제",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ETnc0T1pCRmMwSU95bTFFNV8zYzNUY1VoYUh3cncycWRGdW41M3QxeHVKb2dSdG9MaWREWlVRWWFUanNaWlowWlFZX3YydG9wTWg1X0RueVloUQ?oc=5",
-          "time": "12/31 15:03"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "\"내 주식만 떨어진 게 아니었다\"…코스피 23% 오를 때 10개 중 7개 하락",
-          "src": "산학뉴스",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UbHpXV3dKTEFUVDk1NjBITzU4djl1T3JLcmNDRkZFT1RWYV9MR1U5TFRqTU1ldFk4Vkw1VFRva21Zc05IWVl6Vnl5M2tWdUVhNmlZVFRYWUJmSGZyYXZFWUJMU1R4Wm1SU1BF?oc=5",
-          "time": "12/31 11:06"
-        },
-        {
-          "cat": "macro",
-          "catn": "금리",
-          "t": "코스피, 금리·유가·AI 속도 조절론 부담 속 보합권 등락(종합)",
-          "src": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jdUJKSkRPNmVEWXBxQWdNV0piLXFPSjNUUEVvaExqRFZqSzdlSC1QNzgxdEpMcTJQSUdmeEtvbVo1YkV1LVZTZFRaQmExVmQ4N1E?oc=5",
-          "time": "12/31 18:47"
+          "t": "올해 주식시장 전망은 '극과 극'",
+          "src": "중소기업신문",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBraXFwTHdJQng2R0RlTzNDRjVpTEZsT0JRZFdMR2xacGtmVkNKWWI5M05xbVBVczEwUDRxOVZYZ0RJMmdBMko4eFpJM0k2blJkeWNPWjdxZWl2bDVoSGtqTlU3NGt1dUFzaC1lVVhB?oc=5",
+          "time": "01/01 10:00"
         }
       ],
       "indices": [
@@ -68,8 +68,8 @@
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1330.05,
-          "pct": -0.04
+          "value": 1333.61,
+          "pct": 0.23
         }
       ]
     },
@@ -77,19 +77,19 @@
       "news": [
         {
           "cat": "macro",
-          "catn": "연준",
-          "t": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-          "time": "01/01 02:14"
+          "catn": "시황",
+          "t": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
+          "src": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
+          "time": "01/01 07:30"
         },
         {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Stock market declines as Wall Street heads into year-end (SP500)",
-          "src": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVl9lVVdvZk12UV94bVhPNGhIMjk4eW1LRmVFdlRUOVBZaU5wNHJjdFlLaVFBVldibEVUSHo5RFVhSE5CbGppTkxXM3I1UGE3SzRvbGhsN3BpRmdIVk9oaDllamljLVQ1VlJUOTJMY1NndWlienJXWEdwQXYxLWlraTloQnZXaXN0?oc=5",
-          "time": "12/31 23:33"
+          "cat": "earn",
+          "catn": "빅테크",
+          "t": "US stocks stumble to end 2026, down for fourth straight day",
+          "src": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+          "time": "01/01 09:46"
         },
         {
           "cat": "macro",
@@ -97,23 +97,7 @@
           "t": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
           "src": "The New York Times",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQODZSNG42amVNQUpZcTdmN0FRNHF1RmQ0YkN5QWNPcDBJUXRSbnRjcnR5b1oyTzE4TjZjSzVOS2ZhYndCNzJVaVBxVkRYb2Z3Tm1XY090TlJxSzRfTmZ5cW8wWUEtYjBOMERvNTV4dThJMldtZldHNDUyd0ZFNDJyd1NvSnBZT2lFam9qUTVR?oc=5",
-          "time": "12/31 18:31"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-          "src": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWNLZmxHOGRBZ21COFhJZTN0S1poY2dzaDBxNEJfb0VoNWhabHhhQWlJWGdkR2JpUXdJYWFtRU4xN0tPVXo0QmgyUEhMd2tia3J5V2JTZ0J6amhqcUdoblFHcmE1M0hQUE9uRGlWejJKSmpMbXRGTExXLXB5V1Y1T1l5b3YwMEI1YTRPNkkyS2ZWMGtqbU9vbHI2ODU0aTF0bTA2WUhRakVCT2V3?oc=5",
-          "time": "01/01 00:02"
-        },
-        {
-          "cat": "fx",
-          "catn": "환율",
-          "t": "Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-          "src": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
-          "time": "01/01 02:57"
+          "time": "01/01 08:05"
         },
         {
           "cat": "macro",
@@ -122,26 +106,42 @@
           "src": "Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXZPRXU1LUdqX0s3ZE5fWUlwZ0I5SEJtVGVxLV9RRjYzcEhWZkp5VGZreXJ6My1xa0xZaWRBRXZtM0ZPTTRTZmh2WTBVbHBmb00xQ3JkclBQZTRZZlBrNU9fUUl1cVJyZjk1N1B3N05NTHdSbFZpN3VBMEFKaFlmVTRrOUFhQm1TN3hzVmJmeHNxaDRRRWF5dm9nbkRNRW5XT2FUV09DNzZvQ2N2VGFCaHY1QmltRjh6VU5ucFVEclRoR2VFMl9J?oc=5",
           "time": "01/01 00:45"
+        },
+        {
+          "cat": "macro",
+          "catn": "시황",
+          "t": "Wall Street ends 2026 with broad sell-off",
+          "src": "thebusinessjournal.com",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kOFhyd1Boc2ktSUVVYS1ic1VwRGpqNTJEdXV5NDNURkx2UktUWTh1WWJnazJjNUlIR01Lenl0aTJwNnQ0QWtIZVlHRjFsRXdrUE5IdkVLSnBvT1ZJc3lPcDh4eTNLM3lycFR5OFR4QQ?oc=5",
+          "time": "01/01 07:26"
+        },
+        {
+          "cat": "fx",
+          "catn": "환율",
+          "t": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+          "src": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+          "time": "01/01 05:09"
         }
       ],
       "indices": [
         {
           "name": "S&P 500",
           "code": "US500",
-          "value": 7253.06,
-          "pct": -1.07
+          "value": 7265.61,
+          "pct": -0.9
         },
         {
           "name": "나스닥",
           "code": "NASDAQ",
-          "value": 24440.18,
-          "pct": -1.17
+          "value": 24493.17,
+          "pct": -0.96
         },
         {
           "name": "다우",
           "code": "DOW",
-          "value": 49451.0,
-          "pct": -1.02
+          "value": 49520.78,
+          "pct": -0.88
         }
       ]
     }
