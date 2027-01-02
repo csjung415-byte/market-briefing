@@ -1,57 +1,8 @@
 {
-  "updated": "2027-01-01T20:12:57Z",
+  "updated": "2027-01-02T02:28:08Z",
   "markets": {
     "kr": {
-      "news": [
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "2027년 코스피 9000선 열리나…증권사 8곳 전망은 4300~9000",
-          "src": "전남일보|진일보",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCaTVkXy1kNXBnWFNxbVBCVzU0OUV6cjZia1JzelhVREJ1TG5aOWNoRU9QZ2JzWUNDZFhZZVhLWFVUSDZwY1NOTXZuOWZWb3gteDFPVENkMGJFd3hYb2pyRWtIODNpZUU1WGh0a2VvWQ?oc=5",
-          "time": "01/02 01:00"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
-          "src": "매일경제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LMTQxMnJJaWlnYWQtaWlEM0hOMnp2TkJiMFA2MUdlWHA4d1RPclczMlNua2pZbkpOdVNzaF9rTHZzUVZPRTBqZmhDZF9aZEhxT2c?oc=5",
-          "time": "01/01 14:08"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "코스피 지수 하락하자…‘대주주 기준’ 놓고, 민주당 내 ‘공방’",
-          "src": "JTBC",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41UUVNRW9hb0NEM1hENFBEMDFrSHlfZDVYNHpQU2FkUHM3c0s1VUM5cFpabWZQbVhKU0dVbHdzZlBYZUdyN1VlXzVNb0thOTJkVzQwWkxqOXdlN2xYVWxudGdjbkN0ZXpSYkxOUjIxbm5rbTVGT1c3ODNtTQ?oc=5",
-          "time": "01/01 23:21"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[한국증시] 12월 31일 국내 주식 휴장일…2027년 첫 개장일 및 거래 시간은?",
-          "src": "CBC뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9maGFsS3F0U01PWlJWMDhSVl83WTNDbk1ENUt1RlNTaUtWZ0VPVTFMaTB0aFBtODl0Wmprb29sOUVBZU1HQUxLcW9DNkRtSTgyeTNyRlhELU9YTldMNVVpVmRaNUtwZ0lh?oc=5",
-          "time": "01/01 18:44"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "[증시분석] 2027년 증시 개막…코스피 9,000 시대 열릴까, 다시 4,000대로 밀릴까",
-          "src": "강릉뉴스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBieUpZNVlWZW5CT0dhVmFqUkpSS25tUnVrNUF5Q1MwNV8wcmNGbTBnTV9USDh6N2FhOFE5eFVvWnF4WERpUG1QckFmcW9DNG5MZVpiNm05TjQ1ZGw3c1ZJVmFGcnBMel9SZDRUSDZCYw?oc=5",
-          "time": "01/01 21:58"
-        },
-        {
-          "cat": "flow",
-          "catn": "수급",
-          "t": "외국인 없이 코스피 6000 갈까…'최대 75조' 삼성전자 주주환원에 쏠린 눈",
-          "src": "더구루",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSOEFySC1kRExjZDZmS21jdjhjVDFROG4tYUtacVNfVG9DYUF3RmRFVFhuZFdRZmdTUEZObXVKZElnblJ6T1dHT3lxRnY4SFpEeEZNNUNtWDEzd1I3MW5FOHR4OA?oc=5",
-          "time": "01/02 00:00"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "코스피",
@@ -68,62 +19,13 @@
         {
           "name": "원/달러",
           "code": "USD/KRW",
-          "value": 1326.8,
-          "pct": -0.51
+          "value": 1333.61,
+          "pct": 0.23
         }
       ]
     },
     "us": {
-      "news": [
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "US stocks stumble to end 2026, down for fourth straight day",
-          "src": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-          "time": "01/01 09:46"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street sorta got 2026 right ... but also not really 🤨",
-          "src": "TKer by Sam Ro",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uc25DLUJUaUc1WmVOT3RyUEJoRmVWbWk0dE9TT2F6QTgtN1FXZERvUEQwYWNYWHdRZnBFWktFSjVRQW1sQmxwTzc2YjJ1dkt2RWs5YURmSkxjQnBnVVhFU1BCMWRoc3k5ZU44ckJUREl5LVRQalFaTGRxMEY?oc=5",
-          "time": "01/02 01:24"
-        },
-        {
-          "cat": "earn",
-          "catn": "빅테크",
-          "t": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
-          "src": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjZTbEZTcjduZnpnTnVyODZNMXlpT2M1MzJEbkdzX25sT1RNU1hIR2VZUmNsZ0JhM19BRVYyU0NMd0E5dW14NW9EUTZqMU9iel9fMUdGbXBSS3VQTHAzYkIwc3NBcGEyMm1aOTl6aUJEUldGYWhxaUN3S0otMm1LWE5MUFE4TlAyWnNybm8xblBHM2xCV2lv?oc=5",
-          "time": "01/02 01:26"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "10 Stock Market Predictions for 2027",
-          "src": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83LUpYUmVBekxBSjVLZEFkcmpHejhsSG1iaG1zb3hYZnlYclZsN1pnTTh2RUtVTWp0QmVkTjdPUDZKMUlwLXJVS0NkQjhmVTFyQVRQS0FUdnNQZFIyWlFNQzdrdGFONFVjLTJnc2hsekw5Zw?oc=5",
-          "time": "01/01 20:51"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
-          "src": "CNN",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FY3RIZHFpVTdUUW90TDVfMVNRV1hCSWRUMU5LdEhqSl8yNzB1N1hQQzBZY1hYLXAyeU9NQ3pDbm94MWFoaFMwSmhuS2l3X2FZa2hxWWhUV2M5U2duQUZ3TXdDeGRDem80YXRGektB?oc=5",
-          "time": "01/01 07:30"
-        },
-        {
-          "cat": "macro",
-          "catn": "시황",
-          "t": "Is the stock market open today? New Year's Day 2027 trading hours and reopening",
-          "src": "AgroLatam",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOalRhckVGRkhpQVJTOG54RE9PZUdyRlRsbjFyR3U3WV96OTZsMUtWa3BkcHlCSXMzVHpkcmpOWDNkYjZwTEFzYWhjWHZlYWhPa1lhNFdxU0ZxenJzWFJEN252NlZneTFJcTRvUUtwbDFwT09aVVg1ZTFFa2trOTlYY1JzZ1ZWN0h3UDNwbW1XbUo3NHRPOFZrWXJXOA?oc=5",
-          "time": "01/02 01:45"
-        }
-      ],
+      "news": [],
       "indices": [
         {
           "name": "S&P 500",
